@@ -5,30 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 78.159.240.11
-  port: 445
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 9a7c6ct.msk5.hopnode.icu
+  port: 443
   udp: true
   type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  servername: passport.yandex.ru
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  servername: 9a7c6ct.msk5.hopnode.icu
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
 rules:
 - MATCH,PROXIES

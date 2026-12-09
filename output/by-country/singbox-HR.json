@@ -5,28 +5,25 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "78.135.73.190",
+      "tag": "🇭🇷 克罗地亚 (Croatia) 01 - xiaohe",
+      "server": "45.95.169.35",
       "server_port": 443,
-      "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "direct-turkey.gamecenter-apple.info",
+        "server_name": "pages-q2dd.sagereef.org",
         "insecure": false,
         "alpn": [
-          "http/1.1"
+          "h2"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/2PDrNF7CCXQrRUSXflJ1Mw3l",
-        "headers": {
-          "Host": "direct-turkey.gamecenter-apple.info"
-        }
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
       }
     },
     {
@@ -34,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
+        "🇭🇷 克罗地亚 (Croatia) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
+        "🇭🇷 克罗地亚 (Croatia) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

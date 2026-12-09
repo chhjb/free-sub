@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  server: 45.145.56.45
+- name: 🇭🇷 克罗地亚 (Croatia) 01 - xiaohe
+  server: 45.95.169.35
   port: 443
   udp: true
   type: vless
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
   tls: true
-  servername: 45.145.56.78
+  servername: pages-q2dd.sagereef.org
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: ''
+    grpc-service-name: mobile.api.Event
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 01 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -1,0 +1,34 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
+  server: zibanabz.jonsonvip.ir
+  port: 8080
+  udp: true
+  type: vless
+  uuid: 0504538a-5bae-48f0-961c-122408c91595
+- name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
+  server: zibanabz.jonsonvip.ir
+  port: 8080
+  udp: true
+  type: vless
+  uuid: 28148d85-ca5a-4068-b3f4-25300ef37f7a
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
+rules:
+- MATCH,PROXIES
