@@ -1,3 +1,22 @@
+# free-sub
+
+自用免费节点测活订阅池（非 fork，Actions 可正常定时跑）。
+
+## 订阅链接（推荐）
+
+| 格式 | 链接 |
+|------|------|
+| Clash | https://raw.githubusercontent.com/chhjb/free-sub/main/output/clash.yaml |
+| Clash CDN | https://cdn.jsdelivr.net/gh/chhjb/free-sub@main/output/clash.yaml |
+| V2Ray/通用 | https://raw.githubusercontent.com/chhjb/free-sub/main/output/v2ray.txt |
+| Sing-Box | https://raw.githubusercontent.com/chhjb/free-sub/main/output/singbox.json |
+| 家宽精选 Clash | https://raw.githubusercontent.com/chhjb/free-sub/main/output/residential-clash.yaml |
+
+手动更新：仓库 Actions → **Update Subscriptions** → Run workflow。  
+默认每 6 小时 UTC 自动跑。
+
+---
+
 # 🚀 免费节点自动测活订阅池 (含真实家宽/住宅IP甄选)
 
 > 👤 **定制规范命名**: 所有订阅节点均重命名为 `国旗 地区 序号 (家宽) - xiaohe`
