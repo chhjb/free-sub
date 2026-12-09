@@ -1,0 +1,72 @@
+{
+  "updated": "2026-12-09 05:32:04 UTC",
+  "elapsed_sec": 389.0,
+  "fetched": 20992,
+  "candidates": 600,
+  "alive": 1815,
+  "unique": 170,
+  "residential": 0,
+  "by_type": {
+    "datacenter": 157,
+    "cdn": 3,
+    "unknown": 10
+  },
+  "by_proto": {
+    "vmess": 42,
+    "shadowsocks": 43,
+    "vless": 72,
+    "hysteria2": 11,
+    "trojan": 2
+  },
+  "top_countries": [
+    [
+      "US",
+      57
+    ],
+    [
+      "DE",
+      18
+    ],
+    [
+      "NL",
+      16
+    ],
+    [
+      "SG",
+      13
+    ],
+    [
+      "CA",
+      8
+    ],
+    [
+      "JP",
+      8
+    ],
+    [
+      "FR",
+      7
+    ],
+    [
+      "SE",
+      5
+    ],
+    [
+      "IT",
+      4
+    ],
+    [
+      "GB",
+      4
+    ]
+  ],
+  "feeds": {
+    "clash": "output/clash.yaml",
+    "clash_top": "output/clash-top.yaml",
+    "v2ray": "output/v2ray.txt",
+    "v2ray_top": "output/v2ray-top.txt",
+    "singbox": "output/singbox.json",
+    "singbox_top": "output/singbox-top.json",
+    "residential_clash": "output/residential-clash.yaml"
+  }
+}
