@@ -77,7 +77,7 @@ jobs:
         run: |
           REPO="${GITHUB_REPOSITORY}"
           p() { curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${REPO}@main/$1" || true; }
-          for f in status.json clash.yaml clash-top.yaml v2ray.txt v2ray-top.txt singbox.json singbox-top.json residential-clash.yaml; do
+          for f in status.json clash.yaml clash-top.yaml clash-asia.yaml v2ray.txt v2ray-top.txt v2ray-asia.txt singbox.json singbox-top.json singbox-asia.json residential-clash.yaml; do
             p "output/$f"
           done
           p README.md

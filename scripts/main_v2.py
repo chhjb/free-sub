@@ -83,6 +83,46 @@ SOURCE_REP_PATH = "output/source_reputation.json"
 DISCOVERED_PATH = "output/sources_discovered.json"
 MAX_DISCOVERED_SOURCES = 40
 URI_SOURCE_MAP = {}
+NODE_HISTORY_PATH = "output/node_history.json"
+ASIA_COUNTRIES = {"JP", "KR", "HK", "TW", "SG", "MY", "TH", "VN", "PH", "ID"}
+
+
+def load_sources_config() -> dict:
+    for path in (
+        os.path.join(BASEDIR, "config", "sources.json") if "BASEDIR" in dir() else "",
+        os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "sources.json"),
+        "config/sources.json",
+    ):
+        if not path:
+            continue
+        try:
+            if os.path.exists(path):
+                with open(path, "r", encoding="utf-8") as f:
+                    return json.load(f) or {}
+        except Exception as e:
+            print(f"[!] 读取源配置失败 {path}: {e}")
+    return {}
+
+
+def get_seed_urls() -> list:
+    cfg = load_sources_config()
+    seeds = cfg.get("seed_urls") or SOURCE_URLS
+    return [u for u in seeds if isinstance(u, str) and u.startswith("http")]
+
+
+def get_meta_lists() -> list:
+    cfg = load_sources_config()
+    metas = cfg.get("meta_lists") or META_SOURCE_LISTS
+    return [u for u in metas if isinstance(u, str) and u.startswith("http")]
+
+
+def get_asia_countries() -> set:
+    cfg = load_sources_config()
+    xs = cfg.get("asia_countries")
+    if isinstance(xs, list) and xs:
+        return {str(x).upper() for x in xs}
+    return set(ASIA_COUNTRIES)
+
 
 OUTPUT_DIR = "output"
 COUNTRY_DIR = os.path.join(OUTPUT_DIR, "by-country")
@@ -1012,9 +1052,16 @@ def _save_json(path, data):
 
 
 def extract_subscription_urls_from_text(text: str) -> list:
+    """从元列表抠订阅 URL（参考 aggregator 的 subscribe/link 形态）。"""
     if not text:
         return []
     urls = re.findall(r"https?://[^\s<>\"']+", text)
+    extra = re.findall(
+        r"https?://(?:[\w.-]+)(?::\d+)?/(?:api/v1/client/subscribe\?token=[\w-]+|link/[\w]+\?(?:sub|clash|mu)=\d|s/[\w]{16,})",
+        text,
+        flags=re.I,
+    )
+    urls.extend(extra)
     out, seen = [], set()
     for u in urls:
         u = u.rstrip(").,;'\"")
@@ -1028,9 +1075,12 @@ def extract_subscription_urls_from_text(text: str) -> list:
             )):
                 continue
         else:
-            if not any(k in low for k in ("sub", "v2ray", "clash", "node", "proxy", "vpn", ".txt", ".yaml")):
+            if not any(k in low for k in (
+                "sub", "v2ray", "clash", "node", "proxy", "vpn", ".txt", ".yaml",
+                "token=", "/link/", "subscribe",
+            )):
                 continue
-        if u not in seen and len(u) < 300:
+        if u not in seen and 12 < len(u) < 400:
             seen.add(u)
             out.append(u)
     return out
@@ -1040,14 +1090,14 @@ def discover_source_urls() -> list:
     """种子源 + 历史高分源 + 元列表新发现。"""
     rep = _load_json(SOURCE_REP_PATH, {})
     discovered_hist = _load_json(DISCOVERED_PATH, {"urls": []})
-    seeds = list(SOURCE_URLS)
+    seeds = list(get_seed_urls())
     ranked = sorted(
         ((u, (v or {}).get("score", 0)) for u, v in rep.items() if isinstance(v, dict)),
         key=lambda x: -x[1],
     )
     from_rep = [u for u, s in ranked if s > 0][:MAX_DISCOVERED_SOURCES]
     found = []
-    for meta in META_SOURCE_LISTS:
+    for meta in get_meta_lists():
         try:
             r = http_get(meta, timeout=25)
             if r.status_code != 200:
@@ -1067,16 +1117,17 @@ def discover_source_urls() -> list:
         merged.append(u)
     max_total = int(os.environ.get("MAX_SOURCE_URLS", "50"))
     if len(merged) > max_total:
-        seed_set = set(SOURCE_URLS)
+        seed_set = set(get_seed_urls())
         rest = [u for u in merged if u not in seed_set]
         rest_scored = sorted(rest, key=lambda u: -float((rep.get(u) or {}).get("score", 0)))
-        merged = list(SOURCE_URLS) + rest_scored[: max(0, max_total - len(SOURCE_URLS))]
+        seeds_now = get_seed_urls()
+        merged = list(seeds_now) + rest_scored[: max(0, max_total - len(seeds_now))]
     _save_json(DISCOVERED_PATH, {
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
         "count": len(merged),
         "urls": merged,
     })
-    print(f"[*] 本轮订阅源合计: {len(merged)}（种子 {len(SOURCE_URLS)} + 发现/声誉）")
+    print(f"[*] 本轮订阅源合计: {len(merged)}（种子 {len(get_seed_urls())} + 发现/声誉）")
     return merged
 
 
@@ -2337,6 +2388,44 @@ def make_node_name(item, idx, force_residential=False):
 
 
 
+
+def node_key(n: dict) -> str:
+    return f"{(n.get('server') or '').lower()}:{n.get('port')}:{n.get('proto')}"
+
+
+def load_node_history() -> dict:
+    return _load_json(NODE_HISTORY_PATH, {})
+
+
+def update_node_history(unique_nodes: list):
+    hist = load_node_history()
+    for k, v in list(hist.items()):
+        if isinstance(v, dict):
+            v["score"] = round(float(v.get("score", 0)) * 0.9, 3)
+    for n in unique_nodes:
+        k = node_key(n)
+        e = hist.setdefault(k, {"score": 0, "ok": 0, "last_lat": 0})
+        e["ok"] = int(e.get("ok", 0)) + 1
+        e["score"] = round(float(e.get("score", 0)) + 1.0, 3)
+        e["last_lat"] = int(n.get("latency_ms") or 0)
+        e["country"] = n.get("country")
+        e["proto"] = n.get("proto")
+    items = sorted(hist.items(), key=lambda x: -float((x[1] or {}).get("score", 0)))
+    _save_json(NODE_HISTORY_PATH, dict(items[:3000]))
+    return hist
+
+
+def history_bonus(n: dict, hist: dict) -> float:
+    sc = float((hist.get(node_key(n)) or {}).get("score") or 0)
+    if sc >= 5:
+        return 12
+    if sc >= 3:
+        return 8
+    if sc >= 1:
+        return 4
+    return 0
+
+
 def node_quality_score(n: dict) -> float:
     """越高越好。综合延迟、速度、协议、网络类型。"""
     lat = float(n.get("latency_ms") or 99999)
@@ -2435,10 +2524,11 @@ def is_quality_node(n: dict, strict: bool = False) -> bool:
     return True
 
 
-def select_premium(nodes: list, limit: int = 80, per_country: int = 6) -> list:
-    """精品池：严格门槛 + 质量分排序 + 国家均衡。"""
+def select_premium(nodes: list, limit: int = 80, per_country: int = 6, hist: dict = None) -> list:
+    """精品池：严格门槛 + 质量/历史分 + 国家均衡。"""
+    hist = hist or load_node_history()
     pool = [n for n in nodes if is_quality_node(n, strict=True)]
-    pool.sort(key=lambda x: (-node_quality_score(x), x.get("latency_ms", 99999)))
+    pool.sort(key=lambda x: (-(node_quality_score(x) + history_bonus(x, hist)), x.get("latency_ms", 99999)))
     picked, cc_count = [], {}
     for n in pool:
         cc = (n.get("country") or "XX").upper()
@@ -2449,6 +2539,14 @@ def select_premium(nodes: list, limit: int = 80, per_country: int = 6) -> list:
         if len(picked) >= limit:
             break
     return picked
+
+
+def select_asia(nodes: list, limit: int = 100, hist: dict = None) -> list:
+    hist = hist or load_node_history()
+    asia = get_asia_countries()
+    pool = [n for n in nodes if (n.get("country") or "").upper() in asia and is_quality_node(n, strict=False)]
+    pool.sort(key=lambda x: (-(node_quality_score(x) + history_bonus(x, hist)), x.get("latency_ms", 99999)))
+    return pool[:limit]
 
 
 def export_all(unique_nodes, residential, non_residential):
@@ -2489,6 +2587,15 @@ def export_all(unique_nodes, residential, non_residential):
     export_clash_yaml(top_proxies, os.path.join(OUTPUT_DIR, "clash-top.yaml"))
     export_singbox_json(top_sb, os.path.join(OUTPUT_DIR, "singbox-top.json"))
     print(f"[+] 精品 {len(top_nodes)} → clash-top.yaml / v2ray-top.txt / singbox-top.json")
+
+    asia_nodes = select_asia(unique_nodes, limit=int(os.environ.get("ASIA_N", "100")))
+    asia_links, asia_proxies, asia_sb = build_group(asia_nodes)
+    with open(os.path.join(OUTPUT_DIR, "v2ray-asia.txt"), "w", encoding="utf-8") as f:
+        f.write(base64.b64encode("\n".join(asia_links).encode()).decode())
+    export_clash_yaml(asia_proxies, os.path.join(OUTPUT_DIR, "clash-asia.yaml"))
+    export_singbox_json(asia_sb, os.path.join(OUTPUT_DIR, "singbox-asia.json"))
+    print(f"[+] 亚洲向 {len(asia_nodes)} → clash-asia.yaml / v2ray-asia.txt")
+
 
     # 2) 家宽总订阅
     res_links, res_proxies, res_sb = build_group(residential, force_res=True)
@@ -2859,6 +2966,10 @@ def main():
         update_source_reputation(unique_nodes)
     except Exception as e:
         print(f"[!] 更新源声誉失败: {e}")
+    try:
+        update_node_history(unique_nodes)
+    except Exception as e:
+        print(f"[!] 更新节点历史失败: {e}")
 
     # 统计报告
     elapsed = time.time() - t_start
@@ -2892,6 +3003,8 @@ def main():
             "v2ray_top": "output/v2ray-top.txt",
             "singbox": "output/singbox.json",
             "singbox_top": "output/singbox-top.json",
+            "clash_asia": "output/clash-asia.yaml",
+            "v2ray_asia": "output/v2ray-asia.txt",
             "residential_clash": "output/residential-clash.yaml",
         },
     }
