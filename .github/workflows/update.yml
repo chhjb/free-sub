@@ -34,7 +34,8 @@ jobs:
         run: python scripts/main_v2.py
         env:
           PYTHONUNBUFFERED: '1'
-          MAX_PROBE: '700'
+          MAX_PROBE: '800'
+          VERIFIED_N: '50'
           PREMIUM_N: '80'
           PREMIUM_PER_COUNTRY: '6'
           ASIA_N: '100'
@@ -88,9 +89,9 @@ jobs:
         run: |
           REPO="${GITHUB_REPOSITORY}"
           p() { curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${REPO}@main/$1" || true; }
-          for f in status.json links.txt clash.yaml clash-top.yaml clash-asia.yaml \
-                   v2ray.txt v2ray-top.txt v2ray-asia.txt \
-                   singbox.json singbox-top.json singbox-asia.json residential-clash.yaml; do
+          for f in status.json links.txt clash.yaml clash-top.yaml clash-asia.yaml clash-verified.yaml \
+                   v2ray.txt v2ray-top.txt v2ray-asia.txt v2ray-verified.txt \
+                   singbox.json singbox-verified.json singbox-top.json singbox-asia.json residential-clash.yaml; do
             p "output/$f"
           done
           echo "purge done"

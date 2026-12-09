@@ -107,7 +107,13 @@ def load_sources_config() -> dict:
 def get_seed_urls() -> list:
     cfg = load_sources_config()
     seeds = cfg.get("seed_urls") or SOURCE_URLS
-    return [u for u in seeds if isinstance(u, str) and u.startswith("http")]
+    priority = cfg.get("priority_seeds") or []
+    out, seen = [], set()
+    for u in list(priority) + list(seeds):
+        if isinstance(u, str) and u.startswith("http") and u not in seen:
+            seen.add(u)
+            out.append(u)
+    return out
 
 
 def get_meta_lists() -> list:
@@ -2596,6 +2602,33 @@ def export_all(unique_nodes, residential, non_residential):
     export_singbox_json(asia_sb, os.path.join(OUTPUT_DIR, "singbox-asia.json"))
     print(f"[+] 亚洲向 {len(asia_nodes)} → clash-asia.yaml / v2ray-asia.txt")
 
+    # 1c2) 严选 verified（对标 LeilaoMi verified：更严延迟/吞吐）
+    VERIFIED_N = int(os.environ.get("VERIFIED_N", "50"))
+    hist = load_node_history()
+    verified = []
+    for n in sorted(unique_nodes, key=lambda x: (-(node_quality_score(x) + history_bonus(x, hist)), x.get("latency_ms", 99999))):
+        if not is_quality_node(n, strict=True):
+            continue
+        lat = float(n.get("latency_ms") or 99999)
+        spd = float(n.get("speed_bps") or 0)
+        if lat > 900 or spd < 150_000:
+            continue
+        if node_quality_score(n) + history_bonus(n, hist) < 35:
+            continue
+        verified.append(n)
+        if len(verified) >= VERIFIED_N:
+            break
+    if not verified:
+        verified = select_premium(unique_nodes, limit=min(40, VERIFIED_N), hist=hist)
+        print(f"[!] verified 门槛过严，回退精品前 {len(verified)}")
+    v_links, v_proxies, v_sb = build_group(verified)
+    with open(os.path.join(OUTPUT_DIR, "v2ray-verified.txt"), "w", encoding="utf-8") as f:
+        f.write(base64.b64encode("\n".join(v_links).encode()).decode())
+    export_clash_yaml(v_proxies, os.path.join(OUTPUT_DIR, "clash-verified.yaml"))
+    export_singbox_json(v_sb, os.path.join(OUTPUT_DIR, "singbox-verified.json"))
+    print(f"[+] verified 严选 {len(verified)} → clash-verified.yaml / v2ray-verified.txt")
+
+
     # 纯文本快捷链接（客户端复制用）
     try:
         repo = os.environ.get("GITHUB_REPOSITORY", "chhjb/free-sub")
@@ -2942,7 +2975,21 @@ def main():
         def src_score(item):
             uri = item[0]
             src = URI_SOURCE_MAP.get(uri) or ""
-            return float((rep.get(src) or {}).get("score") or 0)
+            base = float((rep.get(src) or {}).get("score") or 0)
+            # 第一档上游额外加权，优先进入 MAX_PROBE
+            boost = 0.0
+            low = src.lower()
+            if "au1rxx/free-vpn-subscriptions" in low:
+                boost += 500
+            if "leilaomi/automerge" in low or "verified.txt" in low:
+                boost += 450
+            if "0xradikal" in low and "top100" in low:
+                boost += 400
+            if "0xradikal" in low:
+                boost += 200
+            if "ruk1ng001/freesub" in low or "mfuu/freeproxies" in low:
+                boost += 80
+            return base + boost
         candidates = sorted(candidates, key=src_score, reverse=True)
         print(f"[*] 候选过多 {len(candidates)} → 按源声誉优先截取 {max_probe} 做实测（MAX_PROBE）")
         candidates = candidates[:max_probe]
@@ -3033,6 +3080,8 @@ def main():
             "singbox_top": "output/singbox-top.json",
             "clash_asia": "output/clash-asia.yaml",
             "v2ray_asia": "output/v2ray-asia.txt",
+            "clash_verified": "output/clash-verified.yaml",
+            "v2ray_verified": "output/v2ray-verified.txt",
             "residential_clash": "output/residential-clash.yaml",
         },
     }
