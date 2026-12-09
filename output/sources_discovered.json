@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 08:56:06 UTC",
+  "updated": "2026-12-09 20:24:43 UTC",
   "count": 55,
   "urls": [
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
@@ -26,7 +26,9 @@
     "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/v2ray.txt",
     "https://www.ermao.net/sub/v2ray/ermao.net",
     "https://cdn.jsdelivr.net/gh/free18/v2ray@main/v.txt",
+    "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt",
     "https://raw.githubusercontent.com/10ium/telegram-configs-collector/main/security/tls",
+    "https://raw.githubusercontent.com/ishalumi/proxy-node-collector/main/output/nodes_base64.txt",
     "https://raw.githubusercontent.com/mehrtat/vless-collector/main/sub.txt",
     "https://nodesub.stairnode.com/2026/12/stair-20261209.yaml",
     "https://freenode.yoyapai.com/2026/12/09-yoyapai.com-clash-vpn-mian-feijiedian.yaml",
@@ -43,7 +45,6 @@
     "https://raw.githubusercontent.com/ts-sf/fly/main/clash",
     "https://github.com/free18/v2ray",
     "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml",
-    "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt",
     "https://github.com/snakem982/proxypool",
     "https://raw.githubusercontent.com/snakem982/proxypool/main/source/sing-box-2.json",
     "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
@@ -54,7 +55,6 @@
     "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/base64.txt",
     "https://raw.githubusercontent.com/dongchengjie/airport/refs/heads/main/subs/merged/tested_within.yaml",
     "https://github.com/ishalumi/proxy-node-collector",
-    "https://raw.githubusercontent.com/ishalumi/proxy-node-collector/main/output/nodes_base64.txt",
     "https://github.com/free-nodes/v2rayfree",
     "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub"
   ]
