@@ -34,9 +34,11 @@ jobs:
         run: python scripts/main_v2.py
         env:
           PYTHONUNBUFFERED: '1'
-          MAX_PROBE: '600'
+          MAX_PROBE: '700'
           PREMIUM_N: '80'
           PREMIUM_PER_COUNTRY: '6'
+          ASIA_N: '100'
+          MAX_SOURCE_URLS: '55'
 
       - name: Upload debug report
         uses: actions/upload-artifact@v4
@@ -44,8 +46,9 @@ jobs:
         with:
           name: run-report
           path: |
-            output/e2e_test_report.json
             output/status.json
+            output/source_reputation.json
+            output/sources_discovered.json
           retention-days: 7
           if-no-files-found: ignore
 
@@ -54,7 +57,15 @@ jobs:
           set -e
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A output/ README.md
+          git add -A output/ SUBSCRIBE.md
+          # 绝不回写空订阅：若关键文件过小则放弃提交
+          if [ -f output/clash.yaml ]; then
+            sz=$(wc -c < output/clash.yaml | tr -d ' ')
+            if [ "$sz" -lt 200 ]; then
+              echo "clash.yaml 过小，跳过提交以保留上次结果"
+              exit 0
+            fi
+          fi
           if git diff --staged --quiet; then
             echo "没有变动"
             exit 0
@@ -77,10 +88,11 @@ jobs:
         run: |
           REPO="${GITHUB_REPOSITORY}"
           p() { curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${REPO}@main/$1" || true; }
-          for f in status.json clash.yaml clash-top.yaml clash-asia.yaml v2ray.txt v2ray-top.txt v2ray-asia.txt singbox.json singbox-top.json singbox-asia.json residential-clash.yaml; do
+          for f in status.json links.txt clash.yaml clash-top.yaml clash-asia.yaml \
+                   v2ray.txt v2ray-top.txt v2ray-asia.txt \
+                   singbox.json singbox-top.json singbox-asia.json residential-clash.yaml; do
             p "output/$f"
           done
-          p README.md
           echo "purge done"
 
       - name: Job summary
@@ -93,5 +105,5 @@ jobs:
             else
               echo "- 无 status.json"
             fi
-            echo "- 推荐订阅: \`output/clash-top.yaml\` / \`output/v2ray-top.txt\`"
+            echo "- 推荐: \`clash-top.yaml\` / \`v2ray-top.txt\` / \`clash-asia.yaml\`"
           } >> "$GITHUB_STEP_SUMMARY"

@@ -2596,6 +2596,26 @@ def export_all(unique_nodes, residential, non_residential):
     export_singbox_json(asia_sb, os.path.join(OUTPUT_DIR, "singbox-asia.json"))
     print(f"[+] 亚洲向 {len(asia_nodes)} → clash-asia.yaml / v2ray-asia.txt")
 
+    # 纯文本快捷链接（客户端复制用）
+    try:
+        repo = os.environ.get("GITHUB_REPOSITORY", "chhjb/free-sub")
+        base = f"https://raw.githubusercontent.com/{repo}/main/output"
+        links = [
+            f"clash-top={base}/clash-top.yaml",
+            f"v2ray-top={base}/v2ray-top.txt",
+            f"singbox-top={base}/singbox-top.json",
+            f"clash-asia={base}/clash-asia.yaml",
+            f"v2ray-asia={base}/v2ray-asia.txt",
+            f"clash={base}/clash.yaml",
+            f"v2ray={base}/v2ray.txt",
+            f"singbox={base}/singbox.json",
+            f"status={base}/status.json",
+        ]
+        with open(os.path.join(OUTPUT_DIR, "links.txt"), "w", encoding="utf-8") as f:
+            f.write("\n".join(links) + "\n")
+    except Exception as e:
+        print(f"[!] 写 links.txt 失败: {e}")
+
 
     # 2) 家宽总订阅
     res_links, res_proxies, res_sb = build_group(residential, force_res=True)
@@ -2828,9 +2848,11 @@ export default {{
 2. **测活标准**：节点必须通过 ① 端口预检 ② sing-box 实际隧道 3 个 generate_204 探测 ③ 真实出口 IP 穿透获取 ④ Cloudflare 5MB 限时下载 (吞吐 ≥ 70KB/s) ⑤ TLS 证书校验非 MITM, 方可入库。
 3. **多客户端兼容**：Clash / v2rayN / sing-box 全格式订阅。
 """
-    with open(os.path.join(BASEDIR, "README.md"), "w", encoding="utf-8") as f:
+    # 不覆盖根 README（自用简洁说明）；运行态订阅索引写到 SUBSCRIBE.md
+    path = os.path.join(BASEDIR, "SUBSCRIBE.md")
+    with open(path, "w", encoding="utf-8") as f:
         f.write(readme)
-    print(f"[+] README.md 更新完毕: 总节点 {total_count}, 家宽 {res_count}")
+    print(f"[+] SUBSCRIBE.md 更新完毕: 总节点 {total_count}, 家宽 {res_count}")
 
 
 # ═══════════════════════════════════════════N═══════════════════════
@@ -2913,10 +2935,16 @@ def main():
     # 3. 端口预检
     candidates = prefilter_candidates(candidates)
 
-    # 3.5 控制实测规模（GitHub Actions 约 1 小时上限；可用 MAX_PROBE 覆盖）
+    # 3.5 控制实测规模：优先测「高声誉源」贡献的节点
     max_probe = int(os.environ.get("MAX_PROBE", "600"))
     if len(candidates) > max_probe:
-        print(f"[*] 候选过多 {len(candidates)} → 截取前 {max_probe} 做实测（MAX_PROBE）")
+        rep = _load_json(SOURCE_REP_PATH, {})
+        def src_score(item):
+            uri = item[0]
+            src = URI_SOURCE_MAP.get(uri) or ""
+            return float((rep.get(src) or {}).get("score") or 0)
+        candidates = sorted(candidates, key=src_score, reverse=True)
+        print(f"[*] 候选过多 {len(candidates)} → 按源声誉优先截取 {max_probe} 做实测（MAX_PROBE）")
         candidates = candidates[:max_probe]
 
     # 4. 真实测活 (只测去重后的代表节点)

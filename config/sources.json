@@ -20,12 +20,24 @@
     "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/v2ray.txt",
     "https://www.ermao.net/sub/v2ray/ermao.net",
     "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/v2ray/AllProtocols.txt",
-    "https://cdn.jsdelivr.net/gh/free18/v2ray@main/v.txt"
+    "https://cdn.jsdelivr.net/gh/free18/v2ray@main/v.txt",
+    "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml"
   ],
   "meta_lists": [
     "https://raw.githubusercontent.com/vincent20240707/free-v2ray-nodes/main/subscriptions.txt",
     "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/README.md"
   ],
-  "asia_countries": ["JP", "KR", "HK", "TW", "SG", "MY", "TH", "VN", "PH", "ID"],
+  "asia_countries": [
+    "JP",
+    "KR",
+    "HK",
+    "TW",
+    "SG",
+    "MY",
+    "TH",
+    "VN",
+    "PH",
+    "ID"
+  ],
   "notes": "Inspired by wzdnzd/aggregator: externalize sources, meta discovery, regional groups"
 }
