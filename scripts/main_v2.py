@@ -53,21 +53,26 @@ except ImportError as e:
 # ══════════════════════════════════════════════════════════════════
 
 SOURCE_URLS = [
-    "https://wild-cloud-9893.heleimail.workers.dev",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt",
+    # —— 实测出库型（优先）——
+    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
+    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-TW.txt",
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs_base64.txt",
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt",
+    "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray",
+    "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
+    "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
+    "https://raw.githubusercontent.com/freefq/free/master/v2",
+    "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2",
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_base64.txt",
     "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/all.txt",
     "https://raw.githubusercontent.com/10ium/HiN-VPN/main/subscription/base64/mix",
     "https://raw.githubusercontent.com/10ium/telegram-configs-collector/main/protocols/hysteria",
     "https://raw.githubusercontent.com/10ium/telegram-configs-collector/main/security/tls",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt",
-    "https://raw.githubusercontent.com/freefq/free/master/v2",
-    "https://open.heleimail.workers.dev/",
+    "https://raw.githubusercontent.com/clashv2ray-hub/v2rayfree/main/v2ray.txt",
+    "https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/main/v2ray.txt",
+    "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/v2ray.txt",
     "https://www.ermao.net/sub/v2ray/ermao.net",
-    # 增补常见公开池（失效会自动跳过）
-    "https://raw.githubusercontent.com/mfuu/v2ray/master/v2ray",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-    "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2",
-    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_base64.txt",
 ]
 
 OUTPUT_DIR = "output"
@@ -2205,6 +2210,16 @@ def export_all(unique_nodes, residential, non_residential):
     export_clash_yaml(all_proxies, os.path.join(OUTPUT_DIR, "clash.yaml"))
     export_singbox_json(all_sb, os.path.join(OUTPUT_DIR, "singbox.json"))
 
+    # 1b) 精选 Top（低延迟优先，默认 200，方便客户端少节点好用）
+    TOP_N = int(os.environ.get("TOP_N", "200"))
+    top_nodes = sorted(unique_nodes, key=lambda x: (x.get("latency_ms", 99999), -int(x.get("speed_bps") or 0)))[:TOP_N]
+    top_links, top_proxies, top_sb = build_group(top_nodes)
+    with open(os.path.join(OUTPUT_DIR, "v2ray-top.txt"), "w", encoding="utf-8") as f:
+        f.write(base64.b64encode("\n".join(top_links).encode()).decode())
+    export_clash_yaml(top_proxies, os.path.join(OUTPUT_DIR, "clash-top.yaml"))
+    export_singbox_json(top_sb, os.path.join(OUTPUT_DIR, "singbox-top.json"))
+    print(f"[+] 精选 Top{len(top_nodes)} → clash-top.yaml / v2ray-top.txt / singbox-top.json")
+
     # 2) 家宽总订阅
     res_links, res_proxies, res_sb = build_group(residential, force_res=True)
     with open(os.path.join(OUTPUT_DIR, "residential.txt"), "w", encoding="utf-8") as f:
@@ -2288,13 +2303,13 @@ def export_singbox_json(sb_nodes, filepath):
 # ═══════════════════════════════════════════N═══════════════════════
 
 def update_readme(total_count, res_count):
-    repo_name = os.environ.get("GITHUB_REPOSITORY", "hezhanleiok/freesub").strip()
+    repo_name = os.environ.get("GITHUB_REPOSITORY", "chhjb/free-sub").strip()
     cache_bust = ""
     # 私有化部署 Worker 脚本里的仓库参数 (默认值兜底)
     try:
         owner, repo = repo_name.split("/", 1)
     except ValueError:
-        owner, repo = "hezhanleiok", "freesub"
+        owner, repo = "chhjb", "free-sub"
 
     def count_file(path):
         if not os.path.exists(path):
@@ -2521,6 +2536,12 @@ def main():
     # 3. 端口预检
     candidates = prefilter_candidates(candidates)
 
+    # 3.5 控制实测规模（GitHub Actions 约 1 小时上限；可用 MAX_PROBE 覆盖）
+    max_probe = int(os.environ.get("MAX_PROBE", "600"))
+    if len(candidates) > max_probe:
+        print(f"[*] 候选过多 {len(candidates)} → 截取前 {max_probe} 做实测（MAX_PROBE）")
+        candidates = candidates[:max_probe]
+
     # 4. 真实测活 (只测去重后的代表节点)
     test_results = run_liveness_test(candidates)
 
@@ -2591,8 +2612,11 @@ def main():
         "top_countries": top_c,
         "feeds": {
             "clash": "output/clash.yaml",
+            "clash_top": "output/clash-top.yaml",
             "v2ray": "output/v2ray.txt",
+            "v2ray_top": "output/v2ray-top.txt",
             "singbox": "output/singbox.json",
+            "singbox_top": "output/singbox-top.json",
             "residential_clash": "output/residential-clash.yaml",
         },
     }
