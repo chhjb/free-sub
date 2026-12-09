@@ -2152,10 +2152,19 @@ def classify_and_export(test_results: list):
     non_residential = [n for n in unique_nodes if n not in residential]
     print(f"[*] 家宽/移动网络节点: {len(residential)} | 普通(机房/CDN): {len(non_residential)}")
 
-    # 排序: 家宽在前, 延迟升序
-    unique_nodes.sort(key=lambda x: (0 if x in residential else 1, x["latency_ms"]))
-    residential.sort(key=lambda x: x["latency_ms"])
-    non_residential.sort(key=lambda x: x["latency_ms"])
+    # 质量门槛（宽松）：去掉超高延迟/极低吞吐
+    before_q = len(unique_nodes)
+    unique_nodes = [n for n in unique_nodes if is_quality_node(n, strict=False)]
+    if len(unique_nodes) < before_q:
+        print(f"[*] 质量过滤(宽松): {before_q} → {len(unique_nodes)}")
+    residential = [n for n in residential if n in unique_nodes or is_quality_node(n, strict=False)]
+    residential = [n for n in unique_nodes if n.get("net_type") in ("residential", "mobile")]
+    non_residential = [n for n in unique_nodes if n not in residential]
+
+    # 排序: 质量分优先，其次家宽、延迟
+    unique_nodes.sort(key=lambda x: (-node_quality_score(x), 0 if x in residential else 1, x["latency_ms"]))
+    residential.sort(key=lambda x: (-node_quality_score(x), x["latency_ms"]))
+    non_residential.sort(key=lambda x: (-node_quality_score(x), x["latency_ms"]))
     # ★ 链式复测双跳失败的家宽 → 降级普通区 (v2rayN 链式场景不可靠)
     #    保留在总订阅/国家订阅里 (直连场景仍可用), 只是退出家宽专区
 
@@ -2186,6 +2195,121 @@ def make_node_name(item, idx, force_residential=False):
     return f"{flag} {cname} {idx:02d}{tag}{risk_tag} - xiaohe"
 
 
+
+def node_quality_score(n: dict) -> float:
+    """越高越好。综合延迟、速度、协议、网络类型。"""
+    lat = float(n.get("latency_ms") or 99999)
+    spd = float(n.get("speed_bps") or 0)
+    # 延迟分：0–500ms 线性 50→0，>2000 负分
+    if lat <= 200:
+        lat_s = 40
+    elif lat <= 500:
+        lat_s = 30
+    elif lat <= 1000:
+        lat_s = 18
+    elif lat <= 1800:
+        lat_s = 8
+    else:
+        lat_s = -20
+    # 速度分：>2MB/s 满分
+    mb = spd / (1024 * 1024)
+    if mb >= 2:
+        spd_s = 35
+    elif mb >= 0.8:
+        spd_s = 25
+    elif mb >= 0.25:
+        spd_s = 15
+    elif mb >= 0.05:
+        spd_s = 5
+    else:
+        spd_s = -15
+    proto = (n.get("proto") or "").lower()
+    ob = n.get("outbound") or {}
+    proto_s = 0
+    if proto == "hysteria2":
+        proto_s = 12
+    elif proto == "vless":
+        tls = ob.get("tls") or {}
+        if tls.get("reality"):
+            proto_s = 14
+        elif tls.get("enabled") or ob.get("flow"):
+            proto_s = 8
+        else:
+            proto_s = 2
+    elif proto == "trojan":
+        proto_s = 8
+    elif proto == "tuic":
+        proto_s = 10
+    elif proto == "shadowsocks":
+        proto_s = 4
+    elif proto == "vmess":
+        # 无 TLS 的 vmess 降权
+        if ob.get("tls") or (isinstance(ob.get("transport"), dict) and False):
+            proto_s = 3
+        else:
+            proto_s = -5
+    net = n.get("net_type") or ""
+    net_s = 8 if net == "residential" else (3 if net == "mobile" else 0)
+    fraud = n.get("fraud_score", -1)
+    fraud_s = 0
+    if isinstance(fraud, (int, float)) and fraud >= 0:
+        if fraud >= 75:
+            fraud_s = -40
+        elif fraud >= 50:
+            fraud_s = -15
+        elif fraud >= 25:
+            fraud_s = -5
+    return lat_s + spd_s + proto_s + net_s + fraud_s
+
+
+def is_quality_node(n: dict, strict: bool = False) -> bool:
+    """出库质量门槛。strict=True 用于精品/Top。"""
+    if n.get("mitm_risk") or n.get("is_stalled"):
+        return False
+    lat = float(n.get("latency_ms") or 99999)
+    spd = float(n.get("speed_bps") or 0)
+    fraud = n.get("fraud_score", -1)
+    if isinstance(fraud, (int, float)) and fraud >= 80:
+        return False
+    if strict:
+        if lat > 1200:
+            return False
+        if spd < 80_000:  # ~80KB/s 最低吞吐
+            return False
+        if node_quality_score(n) < 25:
+            return False
+        # 精品优先有加密特征的协议
+        proto = (n.get("proto") or "").lower()
+        ob = n.get("outbound") or {}
+        if proto == "vmess" and not (ob.get("tls") or ob.get("security") in ("tls", "reality")):
+            # 裸 vmess 不要进精品
+            return False
+    else:
+        if lat > 2500:
+            return False
+        if spd < 20_000:
+            return False
+        if node_quality_score(n) < 5:
+            return False
+    return True
+
+
+def select_premium(nodes: list, limit: int = 80, per_country: int = 6) -> list:
+    """精品池：严格门槛 + 质量分排序 + 国家均衡。"""
+    pool = [n for n in nodes if is_quality_node(n, strict=True)]
+    pool.sort(key=lambda x: (-node_quality_score(x), x.get("latency_ms", 99999)))
+    picked, cc_count = [], {}
+    for n in pool:
+        cc = (n.get("country") or "XX").upper()
+        if cc_count.get(cc, 0) >= per_country:
+            continue
+        picked.append(n)
+        cc_count[cc] = cc_count.get(cc, 0) + 1
+        if len(picked) >= limit:
+            break
+    return picked
+
+
 def export_all(unique_nodes, residential, non_residential):
     ensure_directories()
 
@@ -2210,15 +2334,20 @@ def export_all(unique_nodes, residential, non_residential):
     export_clash_yaml(all_proxies, os.path.join(OUTPUT_DIR, "clash.yaml"))
     export_singbox_json(all_sb, os.path.join(OUTPUT_DIR, "singbox.json"))
 
-    # 1b) 精选 Top（低延迟优先，默认 200，方便客户端少节点好用）
-    TOP_N = int(os.environ.get("TOP_N", "200"))
-    top_nodes = sorted(unique_nodes, key=lambda x: (x.get("latency_ms", 99999), -int(x.get("speed_bps") or 0)))[:TOP_N]
+    # 1b) 精品订阅（严格质量 + 国家均衡，默认最多 80）
+    PREMIUM_N = int(os.environ.get("PREMIUM_N", os.environ.get("TOP_N", "80")))
+    PER_CC = int(os.environ.get("PREMIUM_PER_COUNTRY", "6"))
+    top_nodes = select_premium(unique_nodes, limit=PREMIUM_N, per_country=PER_CC)
+    if not top_nodes:
+        # 门槛过严时回退：宽松质量池里按分数取前 N
+        top_nodes = sorted(unique_nodes, key=lambda x: (-node_quality_score(x), x.get("latency_ms", 99999)))[:PREMIUM_N]
+        print(f"[!] 精品门槛无节点，回退质量排序 Top{len(top_nodes)}")
     top_links, top_proxies, top_sb = build_group(top_nodes)
     with open(os.path.join(OUTPUT_DIR, "v2ray-top.txt"), "w", encoding="utf-8") as f:
         f.write(base64.b64encode("\n".join(top_links).encode()).decode())
     export_clash_yaml(top_proxies, os.path.join(OUTPUT_DIR, "clash-top.yaml"))
     export_singbox_json(top_sb, os.path.join(OUTPUT_DIR, "singbox-top.json"))
-    print(f"[+] 精选 Top{len(top_nodes)} → clash-top.yaml / v2ray-top.txt / singbox-top.json")
+    print(f"[+] 精品 {len(top_nodes)} → clash-top.yaml / v2ray-top.txt / singbox-top.json")
 
     # 2) 家宽总订阅
     res_links, res_proxies, res_sb = build_group(residential, force_res=True)
@@ -2607,6 +2736,7 @@ def main():
         "alive": len(test_results),
         "unique": len(unique_nodes),
         "residential": len(residential),
+        "quality_note": "premium=clash-top (strict latency/speed/proto); full=clash.yaml (loose filter)",
         "by_type": by_type,
         "by_proto": by_proto,
         "top_countries": top_c,

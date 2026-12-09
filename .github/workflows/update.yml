@@ -35,7 +35,8 @@ jobs:
         env:
           PYTHONUNBUFFERED: '1'
           MAX_PROBE: '600'
-          TOP_N: '200'
+          PREMIUM_N: '80'
+          PREMIUM_PER_COUNTRY: '6'
 
       - name: Upload debug report
         uses: actions/upload-artifact@v4
