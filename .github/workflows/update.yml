@@ -41,6 +41,9 @@ jobs:
           ASIA_N: '100'
           MAX_SOURCE_URLS: '55'
 
+      - name: Self check outputs
+        run: python scripts/self_check.py
+
       - name: Upload debug report
         uses: actions/upload-artifact@v4
         if: always()
@@ -50,6 +53,7 @@ jobs:
             output/status.json
             output/source_reputation.json
             output/sources_discovered.json
+            output/links.txt
           retention-days: 7
           if-no-files-found: ignore
 
@@ -59,11 +63,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A output/ SUBSCRIBE.md
-          # 绝不回写空订阅：若关键文件过小则放弃提交
           if [ -f output/clash.yaml ]; then
             sz=$(wc -c < output/clash.yaml | tr -d ' ')
             if [ "$sz" -lt 200 ]; then
-              echo "clash.yaml 过小，跳过提交以保留上次结果"
+              echo "clash.yaml 过小，跳过提交"
               exit 0
             fi
           fi
@@ -91,7 +94,7 @@ jobs:
           p() { curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${REPO}@main/$1" || true; }
           for f in status.json links.txt clash.yaml clash-top.yaml clash-asia.yaml clash-verified.yaml \
                    v2ray.txt v2ray-top.txt v2ray-asia.txt v2ray-verified.txt \
-                   singbox.json singbox-verified.json singbox-top.json singbox-asia.json residential-clash.yaml; do
+                   singbox.json singbox-top.json singbox-asia.json singbox-verified.json residential-clash.yaml; do
             p "output/$f"
           done
           echo "purge done"
@@ -103,8 +106,6 @@ jobs:
             echo "## free-sub"
             if [ -f output/status.json ]; then
               python3 -c "import json;s=json.load(open('output/status.json'));print(f\"- 更新: **{s.get('updated')}**\");print(f\"- 节点: **{s.get('unique')}** / 家宽 {s.get('residential')}\");print(f\"- 耗时: {s.get('elapsed_sec')}s\")"
-            else
-              echo "- 无 status.json"
             fi
-            echo "- 推荐: \`clash-top.yaml\` / \`v2ray-top.txt\` / \`clash-asia.yaml\`"
+            echo "- 优先: \`clash-verified.yaml\` → \`clash-top.yaml\` → \`clash-asia.yaml\`"
           } >> "$GITHUB_STEP_SUMMARY"

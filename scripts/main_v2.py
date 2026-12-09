@@ -1206,7 +1206,15 @@ def update_source_reputation(unique_nodes: list):
             q = 10
         entry["score"] = round(float(entry.get("score", 0)) + max(q, 5) / 10.0, 2)
     items = sorted(rep.items(), key=lambda x: -float((x[1] or {}).get("score", 0)))
-    rep = dict(items[:120])
+    # 连续低分且 fetched=0 的源降权清理
+    cleaned = []
+    for u, v in items:
+        sc = float((v or {}).get("score", 0))
+        fetched = int((v or {}).get("fetched") or 0)
+        if sc < -5 and fetched == 0:
+            continue
+        cleaned.append((u, v))
+    rep = dict(cleaned[:120])
     _save_json(SOURCE_REP_PATH, rep)
     print("[*] 源声誉 Top:")
     for u, v in items[:8]:
@@ -2390,7 +2398,7 @@ def make_node_name(item, idx, force_residential=False):
     # Scamalytics 风控分: 高风险节点名内标注 (R分数), 低危不标 (保持简洁)
     fraud = item.get("fraud_score", -1)
     risk_tag = f" R{fraud}" if 0 <= fraud < 75 and fraud >= 40 else (" ⚠R" if fraud >= 75 else "")
-    return f"{flag} {cname} {idx:02d}{tag}{risk_tag} - xiaohe"
+    return f"{flag} {cname} {idx:02d}{tag}{risk_tag}"
 
 
 
@@ -2530,18 +2538,25 @@ def is_quality_node(n: dict, strict: bool = False) -> bool:
     return True
 
 
-def select_premium(nodes: list, limit: int = 80, per_country: int = 6, hist: dict = None) -> list:
-    """精品池：严格门槛 + 质量/历史分 + 国家均衡。"""
+def select_premium(nodes: list, limit: int = 80, per_country: int = 6, hist: dict = None,
+                   per_proto: int = 0) -> list:
+    """精品池：严格门槛 + 质量/历史分 + 国家/协议均衡。"""
     hist = hist or load_node_history()
     pool = [n for n in nodes if is_quality_node(n, strict=True)]
     pool.sort(key=lambda x: (-(node_quality_score(x) + history_bonus(x, hist)), x.get("latency_ms", 99999)))
-    picked, cc_count = [], {}
+    picked, cc_count, proto_count = [], {}, {}
+    # per_proto=0 表示不限制；默认按 limit 自动软限制
+    soft_proto = per_proto if per_proto > 0 else max(8, limit // 4)
     for n in pool:
         cc = (n.get("country") or "XX").upper()
+        pr = (n.get("proto") or "x").lower()
         if cc_count.get(cc, 0) >= per_country:
+            continue
+        if proto_count.get(pr, 0) >= soft_proto and len(picked) > limit // 3:
             continue
         picked.append(n)
         cc_count[cc] = cc_count.get(cc, 0) + 1
+        proto_count[pr] = proto_count.get(pr, 0) + 1
         if len(picked) >= limit:
             break
     return picked
@@ -2605,7 +2620,7 @@ def export_all(unique_nodes, residential, non_residential):
     # 1c2) 严选 verified（对标 LeilaoMi verified：更严延迟/吞吐）
     VERIFIED_N = int(os.environ.get("VERIFIED_N", "50"))
     hist = load_node_history()
-    verified = []
+    verified, v_cc = [], {}
     for n in sorted(unique_nodes, key=lambda x: (-(node_quality_score(x) + history_bonus(x, hist)), x.get("latency_ms", 99999))):
         if not is_quality_node(n, strict=True):
             continue
@@ -2615,7 +2630,11 @@ def export_all(unique_nodes, residential, non_residential):
             continue
         if node_quality_score(n) + history_bonus(n, hist) < 35:
             continue
+        cc = (n.get("country") or "XX").upper()
+        if v_cc.get(cc, 0) >= 5:
+            continue
         verified.append(n)
+        v_cc[cc] = v_cc.get(cc, 0) + 1
         if len(verified) >= VERIFIED_N:
             break
     if not verified:
@@ -2634,6 +2653,9 @@ def export_all(unique_nodes, residential, non_residential):
         repo = os.environ.get("GITHUB_REPOSITORY", "chhjb/free-sub")
         base = f"https://raw.githubusercontent.com/{repo}/main/output"
         links = [
+            f"clash-verified={base}/clash-verified.yaml",
+            f"v2ray-verified={base}/v2ray-verified.txt",
+            f"singbox-verified={base}/singbox-verified.json",
             f"clash-top={base}/clash-top.yaml",
             f"v2ray-top={base}/v2ray-top.txt",
             f"singbox-top={base}/singbox-top.json",
@@ -2669,6 +2691,9 @@ def export_all(unique_nodes, residential, non_residential):
     by_cc = {}
     for n in non_residential:
         by_cc.setdefault(n["country"], []).append(n)
+    # 只导出节点最多的前 20 国，控制仓库体积
+    top_ccs = sorted(by_cc.keys(), key=lambda c: -len(by_cc[c]))[:20]
+    by_cc = {c: by_cc[c] for c in top_ccs}
     for cc, lst in by_cc.items():
         l, p, s = build_group(lst)
         with open(os.path.join(COUNTRY_DIR, f"{cc}.txt"), "w", encoding="utf-8") as f:
@@ -2733,158 +2758,33 @@ def export_singbox_json(sb_nodes, filepath):
 # ═══════════════════════════════════════════N═══════════════════════
 
 def update_readme(total_count, res_count):
-    repo_name = os.environ.get("GITHUB_REPOSITORY", "chhjb/free-sub").strip()
-    cache_bust = ""
-    # 私有化部署 Worker 脚本里的仓库参数 (默认值兜底)
-    try:
-        owner, repo = repo_name.split("/", 1)
-    except ValueError:
-        owner, repo = "chhjb", "free-sub"
+    """写简短 SUBSCRIBE.md，不覆盖 README.md。"""
+    repo = os.environ.get("GITHUB_REPOSITORY", "chhjb/free-sub").strip()
+    base = f"https://raw.githubusercontent.com/{repo}/main/output"
+    cdn = f"https://cdn.jsdelivr.net/gh/{repo}@main/output"
+    ts = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    body = f"""# 订阅索引（自动生成）
 
-    def count_file(path):
-        if not os.path.exists(path):
-            return 0
-        try:
-            with open(path, "r", encoding="utf-8") as f:
-                c = f.read().strip()
-                if not c:
-                    return 0
-                decoded = base64.b64decode(c).decode("utf-8", errors="ignore")
-                return len([ln for ln in decoded.splitlines() if ln.strip()])
-        except Exception:
-            return 0
+更新: **{ts}** · 节点 **{total_count}** · 家宽 **{res_count}**
 
-    res_counts, normal_counts = {}, {}
-    for d, store in ((RESIDENTIAL_COUNTRY_DIR, res_counts), (COUNTRY_DIR, normal_counts)):
-        if os.path.exists(d):
-            for fn in os.listdir(d):
-                if fn.endswith(".txt"):
-                    cnt = count_file(os.path.join(d, fn))
-                    if cnt > 0:
-                        store[fn[:-4]] = cnt
+## 推荐顺序
 
-    def table_rows(counts, sub):
-        rows = []
-        for cc in sorted(counts, key=lambda x: counts[x], reverse=True):
-            flag = get_country_flag(cc)
-            name = COUNTRY_NAMES.get(cc, cc)
-            cnt = counts[cc]
-            v2 = f"[CDN 直链](https://cdn.jsdelivr.net/gh/{repo_name}@main/output/{sub}/{cc}.txt) · [Raw 直链](https://raw.githubusercontent.com/{repo_name}/main/output/{sub}/{cc}.txt)"
-            cl = f"[CDN 直链](https://cdn.jsdelivr.net/gh/{repo_name}@main/output/{sub}/clash-{cc}.yaml) · [Raw 直链](https://raw.githubusercontent.com/{repo_name}/main/output/{sub}/clash-{cc}.yaml)"
-            sb = f"[CDN 直链](https://cdn.jsdelivr.net/gh/{repo_name}@main/output/{sub}/singbox-{cc}.json) · [Raw 直链](https://raw.githubusercontent.com/{repo_name}/main/output/{sub}/singbox-{cc}.json)"
-            rows.append(f"| {flag} {name} | {cnt} | {v2} | {cl} | {sb} |")
-        return "\n".join(rows) if rows else "| 暂无可用节点 | 0 | - | - | - |"
+| 档位 | Raw | jsDelivr |
+|------|-----|----------|
+| verified Clash | {base}/clash-verified.yaml | {cdn}/clash-verified.yaml |
+| verified v2ray | {base}/v2ray-verified.txt | {cdn}/v2ray-verified.txt |
+| top Clash | {base}/clash-top.yaml | {cdn}/clash-top.yaml |
+| top v2ray | {base}/v2ray-top.txt | {cdn}/v2ray-top.txt |
+| asia Clash | {base}/clash-asia.yaml | {cdn}/clash-asia.yaml |
+| 全量 Clash | {base}/clash.yaml | {cdn}/clash.yaml |
+| 全量 v2ray | {base}/v2ray.txt | {cdn}/v2ray.txt |
+| status | {base}/status.json | {cdn}/status.json |
 
-    res_table = table_rows(res_counts, "residential-by-country")
-    normal_table = table_rows(normal_counts, "by-country")
-
-    readme = f"""# 🚀 免费节点自动测活订阅池 (含真实家宽/住宅IP甄选)
-
-> 👤 **定制规范命名**: 所有订阅节点均重命名为 `国旗 地区 序号 (家宽) - xiaohe`
-> ⚡ **真实可用保障**: 所有节点由 `sing-box v{SINGBOX_VERSION}` 内核建立实际代理隧道, 完成真实 HTTPS 双向传输握手 + 出口 IP 穿透验证 + Cloudflare 限速下载断流检测 + TLS 证书校验 (MITM 劫持识别), 拒绝虚假通畅、断流节点与高危劫持节点。
-> 🛡️ **全协议支持**: VLESS (Reality/Vision) · VMESS · Trojan · Shadowsocks · Hysteria2 · TUIC · AnyTLS
-
----
-
-## 📌 全部节点总订阅链接
-
-| 客户端 / 格式类型 | 节点总数 | 免翻 CDN 订阅直链 (国内直连) | 官方原生 Raw 直链 (开启代理) |
-| :--- | :---: | :--- | :--- |
-| 🚀 **Clash (YAML 格式)** | `{total_count}` | [免翻 CDN 直链](https://cdn.jsdelivr.net/gh/{repo_name}@main/output/clash.yaml) | [官方 Raw 直链](https://raw.githubusercontent.com/{repo_name}/main/output/clash.yaml) |
-| ⚡ **V2RayN (Base64 格式)** | `{total_count}` | [免翻 CDN 直链](https://cdn.jsdelivr.net/gh/{repo_name}@main/output/v2ray.txt) | [官方 Raw 直链](https://raw.githubusercontent.com/{repo_name}/main/output/v2ray.txt) |
-| 📦 **sing-box (JSON 格式)** | `{total_count}` | [免翻 CDN 直链](https://cdn.jsdelivr.net/gh/{repo_name}@main/output/singbox.json) | [官方 Raw 直链](https://raw.githubusercontent.com/{repo_name}/main/output/singbox.json) |
-
----
-
-## 🏠 按照家宽分类节点订阅 (住宅 IP 专区)
-
-> 家宽判定六重信号: ① ip-api.com `hosting` 字段 ② `mobile` 移动网络字段 ③ Cloudflare/主流 CDN Anycast 网段比对 ④ MaxMind GeoLite2 ASN 白/黑名单 (覆盖 60+ 国家主流民用运营商) ⑤ rDNS/ISP 名称特征 ⑥ Scamalytics 风控评分复核 (fraud ≥75 降级、≥90 剔除)。排除所有云主机/数据中心/CDN 任播, 保留真实民用宽带与移动网络。
-
-| 家宽地区 | 节点数 | V2RayN 专属订阅 | Clash 专属订阅 | sing-box 专属订阅 |
-| :--- | :---: | :---: | :---: | :---: |
-{res_table}
-
----
-
-## 🗺️ 按照国家分类节点订阅 (非家宽/数据中心节点)
-
-| 地区/国家 | 节点数 | V2RayN 专属订阅 | Clash 专属订阅 | sing-box 专属订阅 |
-| :--- | :---: | :---: | :---: | :---: |
-{normal_table}
-
----
-
-## 🔒 私有仓库（Private）无感免翻订阅方案 (基于 Cloudflare Workers)
-
-> 如果你希望将本 GitHub 仓库设置为 **Private (私有仓库)** 保护节点资产，外部客户端无法直接拉取原生 Raw 或公共 CDN 链接，可以通过以下 Cloudflare Worker 搭建轻量级私密网关反代：
-
-### 1. 获取 GitHub 永久个人令牌 (PAT)
-1. 进入 GitHub -> **Settings** -> **Developer Settings** -> **Personal access tokens (classic)**。
-2. 点击 **Generate new token (classic)**，勾选 `repo` 权限，有效期设为 `No expiration`（永不过期）。
-3. 复制保存生成的以 `ghp_` 开头的 Token。
-
-### 2. 部署 Cloudflare Worker
-登录 Cloudflare Dashboard，创建一个新的 Worker，复制以下脚本粘贴并部署（把 `OWNER`/`REPO`/`GITHUB_TOKEN` 改成你自己的）：
-
-```javascript
-export default {{
-  async fetch(request) {{
-    const GITHUB_TOKEN = "ghp_你的GitHub永久访问令牌";
-    const OWNER = "{owner}";
-    const REPO = "{repo}";
-    const BRANCH = "main";
-
-    const url = new URL(request.url);
-    const filePath = "output" + url.pathname;
-    const ghUrl = "https://raw.githubusercontent.com/" + OWNER + "/" + REPO + "/" + BRANCH + "/" + filePath;
-
-    const res = await fetch(ghUrl, {{
-      headers: {{
-        "Authorization": "token " + GITHUB_TOKEN,
-        "User-Agent": "Cloudflare-Worker"
-      }}
-    }});
-
-    if (!res.ok) {{
-      return new Response("Not Found", {{ status: 404 }});
-    }}
-
-    return new Response(await res.text(), {{
-      headers: {{
-        "Content-Type": "text/plain; charset=utf-8",
-        "Cache-Control": "no-cache"
-      }}
-    }});
-  }}
-}}
-```
-
-### 3. 私有订阅链接映射方式
-部署后 Worker 会分配一个专属域名（例如 `my-sub.yourname.workers.dev`），你的客户端可以直接无感订阅：
-* **总 V2RayN 订阅**: `https://你的域名.workers.dev/v2ray.txt`
-* **总 Clash 订阅**: `https://你的域名.workers.dev/clash.yaml`
-* **总 sing-box 订阅**: `https://你的域名.workers.dev/singbox.json`
-* **台湾家宽 V2RayN**: `https://你的域名.workers.dev/residential-by-country/TW.txt`
-* **香港家宽 Clash**: `https://你的域名.workers.dev/residential-by-country/clash-HK.yaml`
-* **日本家宽 sing-box**: `https://你的域名.workers.dev/residential-by-country/singbox-JP.json`
-
----
-
-## ⭐ 项目热度
-
-[![Star History Chart](https://api.star-history.com/svg?repos={repo_name}&type=Date)](https://star-history.com/#{repo_name}&Date)
-
----
-
-## 🛠️ 项目使用说明
-1. **自动更新机制**：GitHub Actions 每 6 小时全自动运行并刷新上述全部订阅与数据。
-2. **测活标准**：节点必须通过 ① 端口预检 ② sing-box 实际隧道 3 个 generate_204 探测 ③ 真实出口 IP 穿透获取 ④ Cloudflare 5MB 限时下载 (吞吐 ≥ 70KB/s) ⑤ TLS 证书校验非 MITM, 方可入库。
-3. **多客户端兼容**：Clash / v2rayN / sing-box 全格式订阅。
+客户端请开启自动测速。详细说明见仓库 README。
 """
-    # 不覆盖根 README（自用简洁说明）；运行态订阅索引写到 SUBSCRIBE.md
     path = os.path.join(BASEDIR, "SUBSCRIBE.md")
     with open(path, "w", encoding="utf-8") as f:
-        f.write(readme)
+        f.write(body)
     print(f"[+] SUBSCRIBE.md 更新完毕: 总节点 {total_count}, 家宽 {res_count}")
 
 
