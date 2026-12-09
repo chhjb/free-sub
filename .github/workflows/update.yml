@@ -2,71 +2,95 @@ name: Update Subscriptions
 
 on:
   schedule:
-    # 每天在 UTC 时间 0:00, 6:00, 12:00, 18:00 自动触发更新
     - cron: '0 */6 * * *'
-  workflow_dispatch: # 支持手动点击运行
+  workflow_dispatch:
+
+concurrency:
+  group: free-sub-update
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 55
     permissions:
       contents: write
 
     steps:
-      - name: Checkout Code
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
           cache-dependency-path: scripts/requirements.txt
 
       - name: Install Dependencies
-        run: |
-          pip install -r scripts/requirements.txt
+        run: pip install -r scripts/requirements.txt
 
-      - name: Run Real-Prober and Classifier (sing-box v1.14 全协议)
-        run: |
-          python scripts/main_v2.py
+      - name: Run probe pipeline
+        run: python scripts/main_v2.py
         env:
-          # 便于 ip-api 等识别限速; GitHub runner 出口为美国 Azure
           PYTHONUNBUFFERED: '1'
 
-      - name: Upload test artifacts (调试用, 7天保留)
+      - name: Upload debug report
         uses: actions/upload-artifact@v4
         if: always()
         with:
           name: run-report
           path: |
             output/e2e_test_report.json
+            output/status.json
           retention-days: 7
           if-no-files-found: ignore
 
-      - name: Commit and Push Results
+      - name: Commit and push
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A output/ README.md
           if git diff --staged --quiet; then
-            echo "没有节点变动与内容更新。"
-          else
-            git commit -m "Auto Update: $(date -u '+%Y-%m-%d %H:%M:%S') UTC"
-            git push
+            echo "没有节点变动"
+            exit 0
           fi
+          git commit -m "Auto Update: $(date -u '+%Y-%m-%d %H:%M:%S') UTC"
+          for i in 1 2 3 4; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
 
-      - name: Purge jsDelivr CDN (post-push)
+      - name: Purge jsDelivr CDN
         if: success()
         run: |
           REPO="${GITHUB_REPOSITORY}"
           p() { curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${REPO}@main/$1" || true; }
           p README.md
+          p output/status.json
           for f in v2ray.txt clash.yaml singbox.json residential.txt residential-clash.yaml residential-singbox.json; do
             p "output/$f"
           done
-          find output/residential-by-country output/by-country -type f 2>/dev/null | while read -r f; do
-            p "$f"; sleep 0.2
-          done
-          echo "[+] jsDelivr CDN purge done (after push)"
+          echo "[+] jsDelivr purge done"
+
+      - name: Job summary
+        if: always()
+        run: |
+          {
+            echo "## free-sub 更新"
+            if [ -f output/status.json ]; then
+              python3 - <<'PY'
+          import json
+          s=json.load(open("output/status.json"))
+          print(f"- 更新时间: **{s.get('updated')}**")
+          print(f"- 去重后节点: **{s.get('unique')}** （家宽 {s.get('residential')}）")
+          print(f"- 耗时: {s.get('elapsed_sec')}s")
+          print(f"- 协议: `{s.get('by_proto')}`")
+          PY
+            else
+              echo "- 无 status.json（可能本轮未写出新订阅）"
+            fi
+            echo ""
+            echo "订阅: \`output/clash.yaml\` / \`output/v2ray.txt\`"
+          } >> "$GITHUB_STEP_SUMMARY"

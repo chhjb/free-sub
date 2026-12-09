@@ -13,7 +13,7 @@
 | 家宽精选 Clash | https://raw.githubusercontent.com/chhjb/free-sub/main/output/residential-clash.yaml |
 
 手动更新：仓库 Actions → **Update Subscriptions** → Run workflow。  
-默认每 6 小时 UTC 自动跑。
+默认每 6 小时 UTC 自动跑。运行摘要见 `output/status.json`。
 
 ---
 

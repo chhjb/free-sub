@@ -63,6 +63,11 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/freefq/free/master/v2",
     "https://open.heleimail.workers.dev/",
     "https://www.ermao.net/sub/v2ray/ermao.net",
+    # 增补常见公开池（失效会自动跳过）
+    "https://raw.githubusercontent.com/mfuu/v2ray/master/v2ray",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
+    "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2",
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_base64.txt",
 ]
 
 OUTPUT_DIR = "output"
@@ -2560,23 +2565,50 @@ def main():
     total, res = export_all(unique_nodes, residential, non_residential)
     update_readme(total, res)
 
-
     # 统计报告
     elapsed = time.time() - t_start
-    print("\n===== 运行报告 =====")
-    print(f"总耗时: {elapsed:.0f}s | 抓取 {len(raw_nodes)} → 解析成功 {len(candidates)} → 真活 {len(test_results)} → 去重后 {len(unique_nodes)} → 家宽 {len(residential)}")
     by_type = {}
     for n in unique_nodes:
         by_type[n["net_type"]] = by_type.get(n["net_type"], 0) + 1
-    print(f"节点类型分布: {by_type}")
     by_proto = {}
     for n in unique_nodes:
         by_proto[n["proto"]] = by_proto.get(n["proto"], 0) + 1
-    print(f"协议分布(出库): {by_proto}")
     by_country = {}
     for n in unique_nodes:
         by_country[n["country"]] = by_country.get(n["country"], 0) + 1
     top_c = sorted(by_country.items(), key=lambda x: -x[1])[:10]
+
+    status = {
+        "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
+        "elapsed_sec": round(elapsed, 1),
+        "fetched": len(raw_nodes),
+        "candidates": len(candidates),
+        "alive": len(test_results),
+        "unique": len(unique_nodes),
+        "residential": len(residential),
+        "by_type": by_type,
+        "by_proto": by_proto,
+        "top_countries": top_c,
+        "feeds": {
+            "clash": "output/clash.yaml",
+            "v2ray": "output/v2ray.txt",
+            "singbox": "output/singbox.json",
+            "residential_clash": "output/residential-clash.yaml",
+        },
+    }
+    try:
+        ensure_directories()
+        with open(os.path.join(OUTPUT_DIR, "status.json"), "w", encoding="utf-8") as f:
+            json.dump(status, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+        print(f"[+] 已写 output/status.json")
+    except Exception as e:
+        print(f"[!] 写 status.json 失败: {e}")
+
+    print("\n===== 运行报告 =====")
+    print(f"总耗时: {elapsed:.0f}s | 抓取 {len(raw_nodes)} → 解析成功 {len(candidates)} → 真活 {len(test_results)} → 去重后 {len(unique_nodes)} → 家宽 {len(residential)}")
+    print(f"节点类型分布: {by_type}")
+    print(f"协议分布(出库): {by_proto}")
     print(f"国家 Top10: {top_c}")
 
 
