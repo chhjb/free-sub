@@ -1,0 +1,1430 @@
+{
+  "9.247.23.209:443:vless": {
+    "score": 3.0,
+    "ok": 3,
+    "last_lat": 497,
+    "country": "DE",
+    "proto": "vless"
+  },
+  "104.164.82.74:443:vless": {
+    "score": 3.0,
+    "ok": 3,
+    "last_lat": 538,
+    "country": "US",
+    "proto": "vless"
+  },
+  "67.220.73.178:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 60,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "135.148.42.13:8388:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 91,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "38.64.138.135:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 95,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "40.160.86.43:8388:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 98,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "38.22.17.139:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 110,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "45.86.51.18:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 111,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "38.22.17.214:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 112,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "185.215.132.9:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 112,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "15.204.247.244:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 113,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "98.98.79.198:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 142,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "15.204.246.107:8888:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 145,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "200.102.179.179:8388:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 149,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "193.151.160.18:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 154,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "149.40.57.138:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 157,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "138.197.141.58:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 160,
+    "country": "CA",
+    "proto": "shadowsocks"
+  },
+  "162.251.62.31:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 167,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "185.215.132.18:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 177,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "38.99.82.34:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 192,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "38.128.66.32:52014:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 162,
+    "country": "US",
+    "proto": "vless"
+  },
+  "38.145.220.193:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 182,
+    "country": "US",
+    "proto": "vless"
+  },
+  "207.244.243.12:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 188,
+    "country": "US",
+    "proto": "vless"
+  },
+  "169.40.42.202:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 189,
+    "country": "US",
+    "proto": "vless"
+  },
+  "3.16.50.88:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 373,
+    "country": "US",
+    "proto": "hysteria2"
+  },
+  "198.247.124.187:23456:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 408,
+    "country": "US",
+    "proto": "hysteria2"
+  },
+  "146.103.102.187:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 476,
+    "country": "NL",
+    "proto": "hysteria2"
+  },
+  "67.220.85.46:18000:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 112,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "38.128.66.249:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 145,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "162.251.60.97:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 148,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "172.111.36.244:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 154,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "172.111.36.123:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 167,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "134.195.196.211:18000:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 183,
+    "country": "CA",
+    "proto": "vmess"
+  },
+  "38.107.226.140:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 212,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "51.222.136.236:8882:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 225,
+    "country": "CA",
+    "proto": "shadowsocks"
+  },
+  "172.111.36.123:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 230,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "79.110.53.169:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 256,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "38.121.43.18:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 258,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "167.88.63.39:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 270,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "108.181.133.138:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 291,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "23.150.152.38:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 329,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "38.83.114.83:52014:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 207,
+    "country": "US",
+    "proto": "vless"
+  },
+  "169.40.42.231:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 213,
+    "country": "US",
+    "proto": "vless"
+  },
+  "38.125.120.177:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 216,
+    "country": "US",
+    "proto": "vless"
+  },
+  "38.91.106.247:52014:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 217,
+    "country": "US",
+    "proto": "vless"
+  },
+  "38.121.43.108:52014:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 219,
+    "country": "US",
+    "proto": "vless"
+  },
+  "38.91.101.196:52014:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 222,
+    "country": "US",
+    "proto": "vless"
+  },
+  "192.255.149.219:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 225,
+    "country": "US",
+    "proto": "vless"
+  },
+  "xray1-direct-mci1-fs-ce.freesocks.work:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 232,
+    "country": "US",
+    "proto": "vless"
+  },
+  "104.16.66.53:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 232,
+    "country": "US",
+    "proto": "vless"
+  },
+  "172.235.50.209:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 253,
+    "country": "US",
+    "proto": "vless"
+  },
+  "149.40.57.135:52014:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 260,
+    "country": "US",
+    "proto": "vless"
+  },
+  "185.95.231.156:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 261,
+    "country": "IL",
+    "proto": "vless"
+  },
+  "216.167.119.178:40410:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 268,
+    "country": "US",
+    "proto": "vless"
+  },
+  "172.235.32.253:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 307,
+    "country": "US",
+    "proto": "vless"
+  },
+  "18.144.176.31:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 312,
+    "country": "US",
+    "proto": "vless"
+  },
+  "169.40.42.163:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 319,
+    "country": "US",
+    "proto": "vless"
+  },
+  "172.64.155.42:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 326,
+    "country": "US",
+    "proto": "vless"
+  },
+  "169.40.42.74:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 356,
+    "country": "US",
+    "proto": "vless"
+  },
+  "169.40.42.168:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 385,
+    "country": "US",
+    "proto": "vless"
+  },
+  "mild-wolf.nyc.boxd.sh:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 390,
+    "country": "US",
+    "proto": "vless"
+  },
+  "169.40.42.35:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 463,
+    "country": "US",
+    "proto": "vless"
+  },
+  "169.40.42.89:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 467,
+    "country": "US",
+    "proto": "vless"
+  },
+  "47.89.232.46:8443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 581,
+    "country": "US",
+    "proto": "hysteria2"
+  },
+  "promo.betust.net:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 718,
+    "country": "US",
+    "proto": "hysteria2"
+  },
+  "31.58.118.183:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 722,
+    "country": "DE",
+    "proto": "hysteria2"
+  },
+  "172.111.36.126:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 205,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "38.91.107.84:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 222,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "38.64.138.135:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 223,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "169.197.141.159:443:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 241,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "67.220.74.188:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 242,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "38.91.100.16:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 244,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "2.56.124.160:660:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 251,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "167.88.63.39:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 255,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "38.91.107.57:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 276,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "167.88.63.37:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 278,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "84.17.41.2:18000:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 287,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "38.143.66.142:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 326,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "162.251.62.42:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 327,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "38.22.17.197:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 352,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "67.220.74.197:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 357,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "169.197.142.22:18000:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 359,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "172.111.36.253:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 372,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "38.91.107.188:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 378,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "23.150.152.65:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 399,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "162.251.62.35:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 436,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "23.162.200.198:18000:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 437,
+    "country": "CA",
+    "proto": "vmess"
+  },
+  "38.64.138.187:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 466,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "38.22.17.89:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 466,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "138.199.43.159:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 332,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "167.17.64.175:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 356,
+    "country": "FR",
+    "proto": "shadowsocks"
+  },
+  "82.38.31.157:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 379,
+    "country": "NL",
+    "proto": "shadowsocks"
+  },
+  "82.38.31.189:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 382,
+    "country": "NL",
+    "proto": "shadowsocks"
+  },
+  "leviko-de8824.shopingggg.ir:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 383,
+    "country": "DE",
+    "proto": "shadowsocks"
+  },
+  "82.38.31.212:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 385,
+    "country": "NL",
+    "proto": "shadowsocks"
+  },
+  "82.38.31.186:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 391,
+    "country": "NL",
+    "proto": "shadowsocks"
+  },
+  "193.29.139.234:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 392,
+    "country": "NL",
+    "proto": "shadowsocks"
+  },
+  "109.201.152.181:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 403,
+    "country": "NL",
+    "proto": "shadowsocks"
+  },
+  "47.91.91.123:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 414,
+    "country": "DE",
+    "proto": "shadowsocks"
+  },
+  "82.38.31.165:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 436,
+    "country": "NL",
+    "proto": "shadowsocks"
+  },
+  "23.162.152.22:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 438,
+    "country": "FR",
+    "proto": "shadowsocks"
+  },
+  "15.204.246.111:5498:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 468,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "64.83.0.161:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 202,
+    "country": "US",
+    "proto": "hysteria2"
+  },
+  "qvk5au-nl.happy-cozy.com:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 529,
+    "country": "NL",
+    "proto": "vless"
+  },
+  "129.225.181.46:8443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 611,
+    "country": "JP",
+    "proto": "hysteria2"
+  },
+  "172.235.51.71:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 619,
+    "country": "US",
+    "proto": "vless"
+  },
+  "169.40.42.229:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 647,
+    "country": "US",
+    "proto": "vless"
+  },
+  "tr-bur-01.theunknows.com:444:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 745,
+    "country": "TR",
+    "proto": "hysteria2"
+  },
+  "202.146.222.54:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 762,
+    "country": "HK",
+    "proto": "hysteria2"
+  },
+  "160.187.100.109:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 784,
+    "country": "TW",
+    "proto": "hysteria2"
+  },
+  "202.146.222.89:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 786,
+    "country": "HK",
+    "proto": "hysteria2"
+  },
+  "152.69.231.175:50160:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 799,
+    "country": "KR",
+    "proto": "hysteria2"
+  },
+  "132.226.226.189:50160:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 818,
+    "country": "KR",
+    "proto": "hysteria2"
+  },
+  "202.146.222.29:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 879,
+    "country": "HK",
+    "proto": "hysteria2"
+  },
+  "13.212.58.68:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 932,
+    "country": "SG",
+    "proto": "hysteria2"
+  },
+  "172.111.38.246:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 444,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "6eceedt.tr2.safetunn.shop:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 772,
+    "country": "TR",
+    "proto": "vless"
+  },
+  "38.128.66.241:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 519,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "66.163.125.149:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 685,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "108.181.121.170:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 554,
+    "country": "ES",
+    "proto": "shadowsocks"
+  },
+  "185.135.86.175:9094:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 558,
+    "country": "LV",
+    "proto": "shadowsocks"
+  },
+  "91.201.65.122:9002:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 571,
+    "country": "IT",
+    "proto": "shadowsocks"
+  },
+  "149.88.107.47:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 604,
+    "country": "SG",
+    "proto": "shadowsocks"
+  },
+  "68.183.235.122:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 661,
+    "country": "SG",
+    "proto": "shadowsocks"
+  },
+  "leviko-at4270.shopingggg.ir:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 667,
+    "country": "AT",
+    "proto": "shadowsocks"
+  },
+  "149.88.106.73:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 671,
+    "country": "SG",
+    "proto": "shadowsocks"
+  },
+  "128.1.186.73:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 805,
+    "country": "SG",
+    "proto": "shadowsocks"
+  },
+  "68.183.227.45:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 818,
+    "country": "SG",
+    "proto": "shadowsocks"
+  },
+  "68.183.227.236:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 826,
+    "country": "SG",
+    "proto": "shadowsocks"
+  },
+  "68.183.227.4:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 857,
+    "country": "SG",
+    "proto": "shadowsocks"
+  },
+  "8.209.106.54:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 889,
+    "country": "DE",
+    "proto": "shadowsocks"
+  },
+  "62.210.91.10:23576:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 508,
+    "country": "FR",
+    "proto": "vless"
+  },
+  "82.118.19.153:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 548,
+    "country": "DE",
+    "proto": "vless"
+  },
+  "134.195.199.16:52014:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 564,
+    "country": "CH",
+    "proto": "vless"
+  },
+  "88.216.130.52:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 576,
+    "country": "SE",
+    "proto": "vless"
+  },
+  "172.99.189.133:52014:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 581,
+    "country": "FR",
+    "proto": "vless"
+  },
+  "178.104.236.189:8455:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 607,
+    "country": "DE",
+    "proto": "vless"
+  },
+  "167.17.64.42:52014:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 612,
+    "country": "FR",
+    "proto": "vless"
+  },
+  "103.137.215.121:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 621,
+    "country": "JP",
+    "proto": "vless"
+  },
+  "195.206.235.74:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 629,
+    "country": "NL",
+    "proto": "vless"
+  },
+  "150.40.126.39:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 648,
+    "country": "RS",
+    "proto": "vless"
+  },
+  "45.95.169.35:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 705,
+    "country": "HR",
+    "proto": "vless"
+  },
+  "158.101.151.157:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 723,
+    "country": "JP",
+    "proto": "vless"
+  },
+  "45.95.169.31:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 748,
+    "country": "HR",
+    "proto": "vless"
+  },
+  "ee-tcp.h1.vpnprime.ru:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 802,
+    "country": "NL",
+    "proto": "vless"
+  },
+  "142.249.63.51:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 816,
+    "country": "SG",
+    "proto": "vless"
+  },
+  "46.250.250.149:2053:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 820,
+    "country": "GB",
+    "proto": "vless"
+  },
+  "163.128.98.245:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 838,
+    "country": "SG",
+    "proto": "vless"
+  },
+  "45.95.169.44:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 848,
+    "country": "HR",
+    "proto": "vless"
+  },
+  "47.84.226.221:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 870,
+    "country": "SG",
+    "proto": "vless"
+  },
+  "66.90.116.78:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 872,
+    "country": "SG",
+    "proto": "vless"
+  },
+  "138.124.86.230:48115:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 926,
+    "country": "SE",
+    "proto": "vless"
+  },
+  "oracle.585456.xyz:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 931,
+    "country": "JP",
+    "proto": "vless"
+  },
+  "3ac64dg.msk5.hopnode.icu:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 978,
+    "country": "RU",
+    "proto": "vless"
+  },
+  "baza221.wba-pn.ru:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 985,
+    "country": "NL",
+    "proto": "vless"
+  },
+  "151.245.106.49:2053:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 991,
+    "country": "KR",
+    "proto": "vless"
+  },
+  "66.90.116.144:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1084,
+    "country": "SG",
+    "proto": "hysteria2"
+  },
+  "129.146.77.248:39495:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 239,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "8.216.17.86:6666:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 439,
+    "country": "JP",
+    "proto": "shadowsocks"
+  },
+  "23.162.152.127:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 542,
+    "country": "FR",
+    "proto": "vmess"
+  },
+  "62.60.217.179:7777:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 559,
+    "country": "DE",
+    "proto": "vmess"
+  },
+  "149.7.16.228:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 566,
+    "country": "GB",
+    "proto": "vmess"
+  },
+  "138.199.55.230:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 572,
+    "country": "SE",
+    "proto": "vmess"
+  },
+  "91.134.35.72:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 584,
+    "country": "FR",
+    "proto": "vmess"
+  },
+  "168.138.43.75:80:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 600,
+    "country": "JP",
+    "proto": "vmess"
+  },
+  "154.47.19.225:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 608,
+    "country": "AT",
+    "proto": "vmess"
+  },
+  "149.88.23.202:18000:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 613,
+    "country": "SG",
+    "proto": "vmess"
+  },
+  "186.190.215.4:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 615,
+    "country": "CH",
+    "proto": "vmess"
+  },
+  "188.166.81.135:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 628,
+    "country": "NL",
+    "proto": "vmess"
+  },
+  "103.14.27.207:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 676,
+    "country": "BR",
+    "proto": "vmess"
+  },
+  "161.33.20.255:8880:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 678,
+    "country": "JP",
+    "proto": "vmess"
+  },
+  "129.154.61.196:800:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 707,
+    "country": "KR",
+    "proto": "vmess"
+  },
+  "149.88.23.207:18000:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 789,
+    "country": "SG",
+    "proto": "vmess"
+  },
+  "149.88.107.51:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 812,
+    "country": "SG",
+    "proto": "vmess"
+  },
+  "172.64.145.93:443:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1595,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "159.89.87.21:28190:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 253,
+    "country": "US",
+    "proto": "vless"
+  },
+  "64.90.20.188:8388:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 586,
+    "country": "HK",
+    "proto": "shadowsocks"
+  },
+  "130.49.189.158:43558:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 612,
+    "country": "RU",
+    "proto": "shadowsocks"
+  },
+  "23.166.88.127:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1688,
+    "country": "CH",
+    "proto": "shadowsocks"
+  },
+  "177.1.187.187:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 520,
+    "country": "DE",
+    "proto": "vless"
+  },
+  "sc-thenetherlands1.09vpn.com:80:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 729,
+    "country": "NL",
+    "proto": "vless"
+  },
+  "46.250.240.80:2053:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1027,
+    "country": "GB",
+    "proto": "vless"
+  },
+  "163.128.98.104:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1035,
+    "country": "SG",
+    "proto": "vless"
+  },
+  "lond-1.turbo-tunnel.com:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1041,
+    "country": "GB",
+    "proto": "vless"
+  },
+  "149.88.106.72:52014:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1048,
+    "country": "SG",
+    "proto": "vless"
+  },
+  "154.64.249.76:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1141,
+    "country": "HK",
+    "proto": "vless"
+  },
+  "194.61.31.126:2053:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1147,
+    "country": "IN",
+    "proto": "vless"
+  },
+  "8.211.175.236:8443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1448,
+    "country": "JP",
+    "proto": "hysteria2"
+  },
+  "194.62.97.201:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1483,
+    "country": "ES",
+    "proto": "vless"
+  },
+  "8.211.56.98:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 595,
+    "country": "DE",
+    "proto": "shadowsocks"
+  },
+  "leviko-nl3664.shopingggg.ir:8443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 536,
+    "country": "NL",
+    "proto": "vless"
+  },
+  "95.174.68.188:14430:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1091,
+    "country": "AE",
+    "proto": "vless"
+  },
+  "103.106.229.177:21002:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1120,
+    "country": "CA",
+    "proto": "vless"
+  },
+  "nl-egl-1.opentun.net:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1421,
+    "country": "NL",
+    "proto": "vless"
+  },
+  "aisplay.ais.co.th:80:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1660,
+    "country": "TH",
+    "proto": "vless"
+  },
+  "leviko-sg7036.shopingggg.ir:20003:trojan": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1482,
+    "country": "DE",
+    "proto": "trojan"
+  },
+  "192.9.250.241:443:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 651,
+    "country": "CA",
+    "proto": "vmess"
+  },
+  "38.207.142.92:3443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1423,
+    "country": "HK",
+    "proto": "shadowsocks"
+  },
+  "54.64.16.147:8087:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1644,
+    "country": "JP",
+    "proto": "shadowsocks"
+  },
+  "154.40.137.87:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 2240,
+    "country": "US",
+    "proto": "vless"
+  },
+  "aws-hk.nekocloud.pw:54321:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1085,
+    "country": "JP",
+    "proto": "vless"
+  },
+  "103.106.229.177:21004:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1190,
+    "country": "CA",
+    "proto": "vless"
+  },
+  "103.106.229.177:21001:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1211,
+    "country": "CA",
+    "proto": "vless"
+  },
+  "104.26.0.1:8443:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1417,
+    "country": "US",
+    "proto": "vmess"
+  }
+}

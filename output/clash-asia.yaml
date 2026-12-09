@@ -1,0 +1,481 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇯🇵 日本 (Japan) 01
+  server: 103.137.215.121
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇯🇵 日本 (Japan) 02
+  server: 158.101.151.157
+  port: 443
+  udp: true
+  type: vless
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 03
+  server: 142.249.63.51
+  port: 443
+  udp: true
+  type: vless
+  uuid: e627a516-1933-4eb0-aab9-8bc5083ddc7c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0D-2QEVYRsETU6kMLm5O89Y01P8hiXqCaaOGxvzyeD4
+    short-id: 75f8e8aa8cebf3d9
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 04
+  server: 163.128.98.245
+  port: 443
+  udp: true
+  type: vless
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+    short-id: f85930b7b7fd1b57
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇸🇬 新加坡 (Singapore) 05
+  server: 47.84.226.221
+  port: 443
+  udp: true
+  type: vless
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
+    short-id: e1c483f9d4437d42
+  servername: www.samsung.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 06
+  server: 66.90.116.78
+  port: 443
+  udp: true
+  type: vless
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 07
+  server: 151.245.106.49
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  tls: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  servername: www.cloudflare.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 08
+  server: 129.225.181.46
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  sni: 129.225.181.46
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 09
+  server: 202.146.222.54
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 10
+  server: 160.187.100.109
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 160.187.100.109
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 11
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/clashv8
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 12
+  server: 152.69.231.175
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: off,kr
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 13
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: www.bing.com,kr
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 14
+  server: 202.146.222.29
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 15
+  server: 13.212.58.68
+  port: 443
+  udp: true
+  type: hysteria2
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  sni: vpn-sg-001.fastervpn.world
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 16
+  server: oracle.585456.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
+  tls: true
+  servername: oracle.585456.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /oracle-ws
+    headers:
+      Host: oracle.585456.xyz
+- name: 🇸🇬 新加坡 (Singapore) 17
+  server: 149.88.107.47
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 18
+  server: 68.183.235.122
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 19
+  server: 149.88.106.73
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 20
+  server: 128.1.186.73
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 21
+  server: 68.183.227.45
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 22
+  server: 68.183.227.236
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 23
+  server: 68.183.227.4
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 24
+  server: 163.128.98.104
+  port: 443
+  udp: true
+  type: vless
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+    short-id: 147ee475565ba91c
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 25
+  server: 149.88.106.72
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 26
+  server: 149.88.107.51
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 27
+  server: 66.90.116.144
+  port: 443
+  udp: true
+  type: hysteria2
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  sni: app.streamru30.net
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 28
+  server: 154.64.249.76
+  port: 443
+  udp: true
+  type: vless
+  uuid: 906814df-0fa2-4c20-b061-d5c1a2131bdb
+  flow: xtls-rprx-vision
+  tls: true
+  servername: liangyan.top
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 29
+  server: 8.216.17.86
+  port: 6666
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 30
+  server: 168.138.43.75
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
+- name: 🇸🇬 新加坡 (Singapore) 31
+  server: 149.88.23.202
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇯🇵 日本 (Japan) 32
+  server: 161.33.20.255
+  port: 8880
+  udp: true
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇰🇷 韩国 (South Korea) 33
+  server: 129.154.61.196
+  port: 800
+  udp: true
+  type: vmess
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 34
+  server: 149.88.23.207
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇭🇰 中国香港 (Hong Kong) 35
+  server: 64.90.20.188
+  port: 8388
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: WmpsNv9xvciLOghDncxbkA==
+- name: 🇯🇵 日本 (Japan) 36
+  server: 8.211.175.236
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: 8.211.175.236
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 37
+  server: aws-hk.nekocloud.pw
+  port: 54321
+  udp: true
+  type: vless
+  uuid: 5156b999-b946-4d6f-a17f-91df2d1101dc
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs
+    short-id: 28b45d31
+  servername: download-porter.hoyoverse.com
+  client-fingerprint: ios
+- name: 🇹🇭 泰国 (Thailand) 38
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  network: ws
+  ws-opts:
+    path: /zaya
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+- name: 🇭🇰 中国香港 (Hong Kong) 39
+  server: 38.207.142.92
+  port: 3443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+- name: 🇯🇵 日本 (Japan) 40
+  server: 54.64.16.147
+  port: 8087
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: fuckfuckxjpgfw
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇯🇵 日本 (Japan) 01
+  - 🇯🇵 日本 (Japan) 02
+  - 🇸🇬 新加坡 (Singapore) 03
+  - 🇸🇬 新加坡 (Singapore) 04
+  - 🇸🇬 新加坡 (Singapore) 05
+  - 🇸🇬 新加坡 (Singapore) 06
+  - 🇰🇷 韩国 (South Korea) 07
+  - 🇯🇵 日本 (Japan) 08
+  - 🇭🇰 中国香港 (Hong Kong) 09
+  - 🇹🇼 中国台湾 (Taiwan) 10
+  - 🇭🇰 中国香港 (Hong Kong) 11
+  - 🇰🇷 韩国 (South Korea) 12
+  - 🇰🇷 韩国 (South Korea) 13
+  - 🇭🇰 中国香港 (Hong Kong) 14
+  - 🇸🇬 新加坡 (Singapore) 15
+  - 🇯🇵 日本 (Japan) 16
+  - 🇸🇬 新加坡 (Singapore) 17
+  - 🇸🇬 新加坡 (Singapore) 18
+  - 🇸🇬 新加坡 (Singapore) 19
+  - 🇸🇬 新加坡 (Singapore) 20
+  - 🇸🇬 新加坡 (Singapore) 21
+  - 🇸🇬 新加坡 (Singapore) 22
+  - 🇸🇬 新加坡 (Singapore) 23
+  - 🇸🇬 新加坡 (Singapore) 24
+  - 🇸🇬 新加坡 (Singapore) 25
+  - 🇸🇬 新加坡 (Singapore) 26
+  - 🇸🇬 新加坡 (Singapore) 27
+  - 🇭🇰 中国香港 (Hong Kong) 28
+  - 🇯🇵 日本 (Japan) 29
+  - 🇯🇵 日本 (Japan) 30
+  - 🇸🇬 新加坡 (Singapore) 31
+  - 🇯🇵 日本 (Japan) 32
+  - 🇰🇷 韩国 (South Korea) 33
+  - 🇸🇬 新加坡 (Singapore) 34
+  - 🇭🇰 中国香港 (Hong Kong) 35
+  - 🇯🇵 日本 (Japan) 36
+  - 🇯🇵 日本 (Japan) 37
+  - 🇹🇭 泰国 (Thailand) 38
+  - 🇭🇰 中国香港 (Hong Kong) 39
+  - 🇯🇵 日本 (Japan) 40
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇯🇵 日本 (Japan) 01
+  - 🇯🇵 日本 (Japan) 02
+  - 🇸🇬 新加坡 (Singapore) 03
+  - 🇸🇬 新加坡 (Singapore) 04
+  - 🇸🇬 新加坡 (Singapore) 05
+  - 🇸🇬 新加坡 (Singapore) 06
+  - 🇰🇷 韩国 (South Korea) 07
+  - 🇯🇵 日本 (Japan) 08
+  - 🇭🇰 中国香港 (Hong Kong) 09
+  - 🇹🇼 中国台湾 (Taiwan) 10
+  - 🇭🇰 中国香港 (Hong Kong) 11
+  - 🇰🇷 韩国 (South Korea) 12
+  - 🇰🇷 韩国 (South Korea) 13
+  - 🇭🇰 中国香港 (Hong Kong) 14
+  - 🇸🇬 新加坡 (Singapore) 15
+  - 🇯🇵 日本 (Japan) 16
+  - 🇸🇬 新加坡 (Singapore) 17
+  - 🇸🇬 新加坡 (Singapore) 18
+  - 🇸🇬 新加坡 (Singapore) 19
+  - 🇸🇬 新加坡 (Singapore) 20
+  - 🇸🇬 新加坡 (Singapore) 21
+  - 🇸🇬 新加坡 (Singapore) 22
+  - 🇸🇬 新加坡 (Singapore) 23
+  - 🇸🇬 新加坡 (Singapore) 24
+  - 🇸🇬 新加坡 (Singapore) 25
+  - 🇸🇬 新加坡 (Singapore) 26
+  - 🇸🇬 新加坡 (Singapore) 27
+  - 🇭🇰 中国香港 (Hong Kong) 28
+  - 🇯🇵 日本 (Japan) 29
+  - 🇯🇵 日本 (Japan) 30
+  - 🇸🇬 新加坡 (Singapore) 31
+  - 🇯🇵 日本 (Japan) 32
+  - 🇰🇷 韩国 (South Korea) 33
+  - 🇸🇬 新加坡 (Singapore) 34
+  - 🇭🇰 中国香港 (Hong Kong) 35
+  - 🇯🇵 日本 (Japan) 36
+  - 🇯🇵 日本 (Japan) 37
+  - 🇹🇭 泰国 (Thailand) 38
+  - 🇭🇰 中国香港 (Hong Kong) 39
+  - 🇯🇵 日本 (Japan) 40
+rules:
+- MATCH,PROXIES

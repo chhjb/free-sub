@@ -1,62 +1,64 @@
 {
-  "updated": "2026-12-09 05:59:38 UTC",
-  "elapsed_sec": 350.3,
-  "fetched": 21040,
-  "candidates": 600,
-  "alive": 1695,
-  "unique": 146,
-  "residential": 0,
+  "updated": "2026-12-09 09:02:09 UTC",
+  "elapsed_sec": 366.0,
+  "fetched": 23770,
+  "candidates": 800,
+  "alive": 2617,
+  "unique": 208,
+  "residential": 1,
   "quality_note": "premium=clash-top (strict latency/speed/proto); full=clash.yaml (loose filter)",
   "by_type": {
-    "datacenter": 135,
-    "cdn": 1,
-    "unknown": 10
+    "datacenter": 189,
+    "cdn": 2,
+    "unknown": 16,
+    "mobile": 1
   },
   "by_proto": {
-    "shadowsocks": 39,
-    "vless": 60,
-    "hysteria2": 16,
-    "vmess": 31
+    "shadowsocks": 58,
+    "vless": 80,
+    "hysteria2": 18,
+    "vmess": 51,
+    "trojan": 1
   },
   "top_countries": [
     [
       "US",
-      54
-    ],
-    [
-      "NL",
-      17
-    ],
-    [
-      "DE",
-      10
-    ],
-    [
-      "JP",
-      8
+      96
     ],
     [
       "SG",
+      18
+    ],
+    [
+      "NL",
+      16
+    ],
+    [
+      "DE",
+      13
+    ],
+    [
+      "JP",
+      10
+    ],
+    [
+      "CA",
       8
     ],
     [
       "FR",
-      5
-    ],
-    [
-      "CA",
-      5
-    ],
-    [
-      "GB",
-      4
+      7
     ],
     [
       "HK",
-      4
+      6
     ],
     [
       "KR",
+      4
+    ],
+    [
+      "GB",
       4
     ]
   ],
@@ -67,6 +69,10 @@
     "v2ray_top": "output/v2ray-top.txt",
     "singbox": "output/singbox.json",
     "singbox_top": "output/singbox-top.json",
+    "clash_asia": "output/clash-asia.yaml",
+    "v2ray_asia": "output/v2ray-asia.txt",
+    "clash_verified": "output/clash-verified.yaml",
+    "v2ray_verified": "output/v2ray-verified.txt",
     "residential_clash": "output/residential-clash.yaml"
   }
 }

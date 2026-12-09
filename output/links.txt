@@ -1,0 +1,12 @@
+clash-verified=https://raw.githubusercontent.com/chhjb/free-sub/main/output/clash-verified.yaml
+v2ray-verified=https://raw.githubusercontent.com/chhjb/free-sub/main/output/v2ray-verified.txt
+singbox-verified=https://raw.githubusercontent.com/chhjb/free-sub/main/output/singbox-verified.json
+clash-top=https://raw.githubusercontent.com/chhjb/free-sub/main/output/clash-top.yaml
+v2ray-top=https://raw.githubusercontent.com/chhjb/free-sub/main/output/v2ray-top.txt
+singbox-top=https://raw.githubusercontent.com/chhjb/free-sub/main/output/singbox-top.json
+clash-asia=https://raw.githubusercontent.com/chhjb/free-sub/main/output/clash-asia.yaml
+v2ray-asia=https://raw.githubusercontent.com/chhjb/free-sub/main/output/v2ray-asia.txt
+clash=https://raw.githubusercontent.com/chhjb/free-sub/main/output/clash.yaml
+v2ray=https://raw.githubusercontent.com/chhjb/free-sub/main/output/v2ray.txt
+singbox=https://raw.githubusercontent.com/chhjb/free-sub/main/output/singbox.json
+status=https://raw.githubusercontent.com/chhjb/free-sub/main/output/status.json
