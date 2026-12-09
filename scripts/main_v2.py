@@ -75,6 +75,15 @@ SOURCE_URLS = [
     "https://www.ermao.net/sub/v2ray/ermao.net",
 ]
 
+# 元列表：内容多为「订阅 URL 清单」，用于自动发现新源
+META_SOURCE_LISTS = [
+    "https://raw.githubusercontent.com/vincent20240707/free-v2ray-nodes/main/subscriptions.txt",
+]
+SOURCE_REP_PATH = "output/source_reputation.json"
+DISCOVERED_PATH = "output/sources_discovered.json"
+MAX_DISCOVERED_SOURCES = 40
+URI_SOURCE_MAP = {}
+
 OUTPUT_DIR = "output"
 COUNTRY_DIR = os.path.join(OUTPUT_DIR, "by-country")
 RESIDENTIAL_COUNTRY_DIR = os.path.join(OUTPUT_DIR, "residential-by-country")
@@ -982,13 +991,105 @@ def extract_nodes_from_text(text: str) -> set:
     return results
 
 
+def _load_json(path, default):
+    try:
+        if os.path.exists(path):
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+    except Exception:
+        pass
+    return default
+
+
+def _save_json(path, data):
+    try:
+        ensure_directories()
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    except Exception as e:
+        print(f"[!] 写 {path} 失败: {e}")
+
+
+def extract_subscription_urls_from_text(text: str) -> list:
+    if not text:
+        return []
+    urls = re.findall(r"https?://[^\s<>\"']+", text)
+    out, seen = [], set()
+    for u in urls:
+        u = u.rstrip(").,;'\"")
+        low = u.lower()
+        if any(x in low for x in ("github.com/", "gitlab.com/", "jsdelivr.net/",
+                                    "raw.githubusercontent.com/", "cdn.jsdelivr.net/",
+                                    "ghproxy", "workers.dev", "pages.dev")):
+            if not any(k in low for k in (
+                ".txt", ".yaml", ".yml", ".json", "/sub", "v2ray", "clash", "singbox",
+                "base64", "subscribe", "subscription", "config", "nodes", "proxy",
+            )):
+                continue
+        else:
+            if not any(k in low for k in ("sub", "v2ray", "clash", "node", "proxy", "vpn", ".txt", ".yaml")):
+                continue
+        if u not in seen and len(u) < 300:
+            seen.add(u)
+            out.append(u)
+    return out
+
+
+def discover_source_urls() -> list:
+    """种子源 + 历史高分源 + 元列表新发现。"""
+    rep = _load_json(SOURCE_REP_PATH, {})
+    discovered_hist = _load_json(DISCOVERED_PATH, {"urls": []})
+    seeds = list(SOURCE_URLS)
+    ranked = sorted(
+        ((u, (v or {}).get("score", 0)) for u, v in rep.items() if isinstance(v, dict)),
+        key=lambda x: -x[1],
+    )
+    from_rep = [u for u, s in ranked if s > 0][:MAX_DISCOVERED_SOURCES]
+    found = []
+    for meta in META_SOURCE_LISTS:
+        try:
+            r = http_get(meta, timeout=25)
+            if r.status_code != 200:
+                print(f"[!] 元列表失败 {meta} → HTTP {r.status_code}")
+                continue
+            got = extract_subscription_urls_from_text(r.text)
+            print(f"[+] 元列表 {meta} → 发现 {len(got)} 个候选源")
+            found.extend(got)
+        except Exception as e:
+            print(f"[!] 元列表异常 {meta}: {str(e)[:80]}")
+    hist = discovered_hist.get("urls") or []
+    merged, seen = [], set()
+    for u in seeds + from_rep + found + hist:
+        if not u or u in seen:
+            continue
+        seen.add(u)
+        merged.append(u)
+    max_total = int(os.environ.get("MAX_SOURCE_URLS", "50"))
+    if len(merged) > max_total:
+        seed_set = set(SOURCE_URLS)
+        rest = [u for u in merged if u not in seed_set]
+        rest_scored = sorted(rest, key=lambda u: -float((rep.get(u) or {}).get("score", 0)))
+        merged = list(SOURCE_URLS) + rest_scored[: max(0, max_total - len(SOURCE_URLS))]
+    _save_json(DISCOVERED_PATH, {
+        "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
+        "count": len(merged),
+        "urls": merged,
+    })
+    print(f"[*] 本轮订阅源合计: {len(merged)}（种子 {len(SOURCE_URLS)} + 发现/声誉）")
+    return merged
+
+
 def fetch_raw_nodes() -> list:
+    global URI_SOURCE_MAP
+    URI_SOURCE_MAP = {}
     nodes = set()
+    source_hit = {}
+    urls = discover_source_urls()
     print("[*] 抓取全部订阅源 ...")
 
     def _fetch(url):
         last_err = None
-        # 重试 2 次 (网络抖动/GFW 间歇性重置; 退避 3s)
         for attempt in range(3):
             try:
                 r = http_get(url, timeout=30)
@@ -1003,16 +1104,56 @@ def fetch_raw_nodes() -> list:
         return url, set(), last_err
 
     with ThreadPoolExecutor(MAX_WORKERS_FETCH) as ex:
-        futs = [ex.submit(_fetch, u) for u in SOURCE_URLS]
+        futs = [ex.submit(_fetch, u) for u in urls]
         for f in as_completed(futs):
             url, got, err = f.result()
             if err:
                 print(f"[!] 拉取失败 {url} → {err}")
+                source_hit[url] = {"fetched": 0, "error": err}
             else:
                 print(f"[+] {url} → {len(got)} 节点")
-            nodes.update(got)
+                source_hit[url] = {"fetched": len(got), "error": None}
+                for uri in got:
+                    if uri not in URI_SOURCE_MAP:
+                        URI_SOURCE_MAP[uri] = url
+                    nodes.add(uri)
     print(f"[*] 初始抓取总量: {len(nodes)}")
+    fetch_raw_nodes.source_hit = source_hit
     return list(nodes)
+
+
+def update_source_reputation(unique_nodes: list):
+    """按本轮存活节点回写源得分，自动偏向贡献优质节点的源。"""
+    rep = _load_json(SOURCE_REP_PATH, {})
+    for u, v in list(rep.items()):
+        if isinstance(v, dict):
+            v["score"] = round(float(v.get("score", 0)) * 0.85, 2)
+            v["runs"] = int(v.get("runs", 0)) + 1
+    hit = getattr(fetch_raw_nodes, "source_hit", {}) or {}
+    for url, info in hit.items():
+        entry = rep.setdefault(url, {"score": 0, "alive": 0, "fetched": 0, "runs": 0, "last": ""})
+        entry["fetched"] = int(info.get("fetched") or 0)
+        entry["last"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+        if info.get("error"):
+            entry["score"] = round(float(entry.get("score", 0)) - 2, 2)
+    for n in unique_nodes:
+        uri = n.get("raw") or ""
+        src = URI_SOURCE_MAP.get(uri)
+        if not src:
+            continue
+        entry = rep.setdefault(src, {"score": 0, "alive": 0, "fetched": 0, "runs": 0, "last": ""})
+        entry["alive"] = int(entry.get("alive", 0)) + 1
+        try:
+            q = node_quality_score(n)
+        except Exception:
+            q = 10
+        entry["score"] = round(float(entry.get("score", 0)) + max(q, 5) / 10.0, 2)
+    items = sorted(rep.items(), key=lambda x: -float((x[1] or {}).get("score", 0)))
+    rep = dict(items[:120])
+    _save_json(SOURCE_REP_PATH, rep)
+    print("[*] 源声誉 Top:")
+    for u, v in items[:8]:
+        print(f"    {float((v or {}).get('score', 0)):6.1f}  alive={(v or {}).get('alive')}  {u[:90]}")
 
 
 # ═══════════════════════════════════════════N═══════════════════════
@@ -2714,6 +2855,10 @@ def main():
         return
     total, res = export_all(unique_nodes, residential, non_residential)
     update_readme(total, res)
+    try:
+        update_source_reputation(unique_nodes)
+    except Exception as e:
+        print(f"[!] 更新源声誉失败: {e}")
 
     # 统计报告
     elapsed = time.time() - t_start
