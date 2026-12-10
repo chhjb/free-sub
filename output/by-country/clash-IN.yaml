@@ -5,7 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01
-  server: 178.212.35.198
+  server: starlink-fin1.251313.xyz
+  port: 443
+  udp: true
+  type: hysteria2
+  password: G56238Q0EQESm3j5LFzql2DR
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+- name: 🇮🇳 印度 (India) 02
+  server: 13.140.56.100
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
+- name: 🇮🇳 印度 (India) 03
+  server: in.smrtai.top
   port: 443
   udp: true
   type: vless
@@ -15,8 +34,8 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 02
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 04
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -35,6 +54,8 @@ proxy-groups:
   - AUTO
   - 🇮🇳 印度 (India) 01
   - 🇮🇳 印度 (India) 02
+  - 🇮🇳 印度 (India) 03
+  - 🇮🇳 印度 (India) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +63,7 @@ proxy-groups:
   proxies:
   - 🇮🇳 印度 (India) 01
   - 🇮🇳 印度 (India) 02
+  - 🇮🇳 印度 (India) 03
+  - 🇮🇳 印度 (India) 04
 rules:
 - MATCH,PROXIES

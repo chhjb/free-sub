@@ -1,63 +1,64 @@
 {
-  "updated": "2026-12-09 20:30:38 UTC",
-  "elapsed_sec": 359.0,
-  "fetched": 23502,
+  "updated": "2026-12-10 14:10:00 UTC",
+  "elapsed_sec": 662.9,
+  "fetched": 69762,
   "candidates": 800,
-  "alive": 2244,
-  "unique": 201,
-  "residential": 0,
+  "alive": 3118,
+  "unique": 126,
+  "residential": 1,
   "quality_note": "premium=clash-top (strict latency/speed/proto); full=clash.yaml (loose filter)",
   "by_type": {
-    "datacenter": 188,
-    "unknown": 13
+    "datacenter": 115,
+    "unknown": 10,
+    "residential": 1
   },
   "by_proto": {
-    "shadowsocks": 68,
-    "vless": 83,
-    "hysteria2": 14,
-    "trojan": 2,
-    "vmess": 34
+    "shadowsocks": 28,
+    "vless": 57,
+    "hysteria2": 12,
+    "vmess": 27,
+    "trojan": 2
   },
   "top_countries": [
     [
       "US",
-      76
-    ],
-    [
-      "SG",
-      21
-    ],
-    [
-      "JP",
-      17
-    ],
-    [
-      "NL",
-      15
+      38
     ],
     [
       "DE",
-      9
+      13
     ],
     [
-      "GB",
-      9
+      "NL",
+      8
     ],
     [
       "FR",
+      8
+    ],
+    [
+      "GB",
       7
     ],
     [
-      "CH",
+      "SG",
       7
+    ],
+    [
+      "JP",
+      5
     ],
     [
       "CA",
-      6
+      4
     ],
     [
-      "KR",
-      3
+      "SE",
+      4
+    ],
+    [
+      "IN",
+      4
     ]
   ],
   "feeds": {

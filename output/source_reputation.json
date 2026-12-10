@@ -1,394 +1,471 @@
 {
   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt": {
-    "score": 1437.59,
-    "alive": 262,
-    "fetched": 1795,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "score": 1669.35,
+    "alive": 334,
+    "fetched": 1748,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs_base64.txt": {
-    "score": 1094.46,
-    "alive": 223,
-    "fetched": 10099,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "score": 1203.99,
+    "alive": 275,
+    "fetched": 10041,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt": {
-    "score": 103.97,
+    "score": 88.37,
     "alive": 17,
     "fetched": 100,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/all.txt": {
-    "score": 64.08,
+    "score": 54.47,
     "alive": 14,
-    "fetched": 878,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
-  },
-  "https://raw.githubusercontent.com/10ium/HiN-VPN/main/subscription/base64/mix": {
-    "score": 38.94,
-    "alive": 8,
-    "fetched": 630,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
-  },
-  "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_base64.txt": {
-    "score": 37.49,
-    "alive": 8,
-    "fetched": 4350,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 728,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/v2ray.txt": {
-    "score": 30.48,
+    "score": 33.81,
+    "alive": 9,
+    "fetched": 685,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://raw.githubusercontent.com/10ium/HiN-VPN/main/subscription/base64/mix": {
+    "score": 33.1,
     "alive": 8,
-    "fetched": 687,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 611,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_base64.txt": {
+    "score": 31.87,
+    "alive": 8,
+    "fetched": 4334,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt": {
-    "score": 27.31,
+    "score": 23.21,
     "alive": 6,
-    "fetched": 358,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 62,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt": {
-    "score": 10.71,
+    "score": 9.1,
     "alive": 2,
-    "fetched": 247,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 314,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/10ium/telegram-configs-collector/main/security/tls": {
-    "score": 8.96,
+    "score": 7.62,
     "alive": 2,
     "fetched": 2067,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/ishalumi/proxy-node-collector/main/output/nodes_base64.txt": {
-    "score": 5.87,
+    "score": 4.99,
     "alive": 1,
-    "fetched": 1340,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 1459,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://cdn.jsdelivr.net/gh/free18/v2ray@main/v.txt": {
-    "score": 5.7,
+    "score": 4.84,
     "alive": 1,
-    "fetched": 247,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 314,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/mehrtat/vless-collector/main/sub.txt": {
-    "score": 5.64,
+    "score": 4.79,
     "alive": 2,
-    "fetched": 52,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 35,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt": {
+    "score": 4.7,
+    "alive": 1,
+    "fetched": 822,
+    "runs": 0,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray": {
-    "score": 2.17,
+    "score": 1.84,
     "alive": 1,
-    "fetched": 12,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 33,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 67,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 66,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/freefq/free/master/v2": {
     "score": 0.0,
     "alive": 0,
     "fetched": 15,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-TW.txt": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 31,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 33,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 10,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 5,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/10ium/telegram-configs-collector/main/protocols/hysteria": {
     "score": 0.0,
     "alive": 0,
     "fetched": 14,
-    "runs": 2,
+    "runs": 3,
     "last": "2026-12-09 05:59:38 UTC"
   },
   "https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/main/v2ray.txt": {
     "score": 0.0,
     "alive": 0,
     "fetched": 45,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/clashv2ray-hub/v2rayfree/main/v2ray.txt": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/clash-20261209.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
+    "runs": 3,
     "last": "2026-12-09 20:30:38 UTC"
   },
   "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/clashv2ray-hub/v2rayfree/refs/heads/main/v2ray.txt": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://cdn.jsdelivr.net/gh/free18/v2ray@main/c.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
+    "runs": 3,
     "last": "2026-12-09 20:30:38 UTC"
   },
   "https://nodesub.stairnode.com/2026/12/stair-20261209.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
+    "runs": 3,
     "last": "2026-12-09 20:30:38 UTC"
   },
   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/python-net-dev/anytls-vless-reality-hysteria2-tuic-ss/refs/heads/main/.github/links/clash.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://www.ermao.net/sub/v2ray/ermao.net": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 358,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 62,
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/Komeiji6/Clash-config/main/cmfa-merged-config.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 3,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://radarhub.top/clash.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
+    "runs": 3,
     "last": "2026-12-09 20:30:38 UTC"
   },
   "https://leidahub.top/clash.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
+    "runs": 3,
     "last": "2026-12-09 20:30:38 UTC"
   },
   "https://freenode.yoyapai.com/2026/12/09-yoyapai.com-clash-vpn-mian-feijiedian.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
+    "runs": 3,
     "last": "2026-12-09 20:30:38 UTC"
   },
   "https://tizimap.net/dingyue/clash": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
+    "runs": 3,
     "last": "2026-12-09 20:30:38 UTC"
   },
   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-SG.txt": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 221,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 229,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-JP.txt": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 144,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 142,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://cdn.jsdelivr.net/gh/LeilaoMi/AutoMergePublicNodes-Optimized@main/output/verified.txt": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 33,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 29,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-HK.txt": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 99,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 84,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/verified.txt": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 33,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 29,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 631,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 25,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/ts-sf/fly/main/clash": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 60,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 62,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/snakem982/proxypool/main/source/sing-box-2.json": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 300,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 345,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/base64.txt": {
     "score": 0.0,
     "alive": 0,
-    "fetched": 18,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "fetched": 7,
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://raw.githubusercontent.com/dongchengjie/airport/refs/heads/main/subs/merged/tested_within.yaml": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 1,
+    "runs": 2,
     "last": "2026-12-09 20:30:38 UTC"
   },
   "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub": {
     "score": 0.0,
     "alive": 0,
     "fetched": 61,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://github.com/free18/v2ray": {
     "score": 0.0,
     "alive": 0,
     "fetched": 4,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://github.com/snakem982/proxypool": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 1,
-    "last": "2026-12-09 20:30:38 UTC"
+    "runs": 2,
+    "last": "2026-12-10 14:10:00 UTC"
   },
   "https://github.com/ishalumi/proxy-node-collector": {
     "score": 0.0,
     "alive": 0,
     "fetched": 0,
-    "runs": 1,
+    "runs": 2,
     "last": "2026-12-09 20:30:38 UTC"
   },
   "https://github.com/free-nodes/v2rayfree": {
     "score": 0.0,
     "alive": 0,
     "fetched": 29,
-    "runs": 1,
+    "runs": 2,
     "last": "2026-12-09 20:30:38 UTC"
   },
-  "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/clash/mix.yaml": {
-    "score": -1.44,
+  "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_RAW.txt": {
+    "score": 0,
+    "alive": 0,
+    "fetched": 97,
+    "runs": 0,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt": {
+    "score": 0,
+    "alive": 0,
+    "fetched": 2000,
+    "runs": 0,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix": {
+    "score": 0,
+    "alive": 0,
+    "fetched": 299,
+    "runs": 0,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://raw.githubusercontent.com/learnLi/free-nodes/output/list.meta.cn.yml": {
+    "score": 0,
     "alive": 0,
     "fetched": 0,
-    "runs": 2,
+    "runs": 0,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://radarhub.top/v2ray.txt": {
+    "score": 0,
+    "alive": 0,
+    "fetched": 500,
+    "runs": 0,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt": {
+    "score": 0,
+    "alive": 0,
+    "fetched": 1080,
+    "runs": 0,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://node.nodefree.me/2026/12/20261210.txt": {
+    "score": 0,
+    "alive": 0,
+    "fetched": 14,
+    "runs": 0,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/mix.txt": {
+    "score": 0,
+    "alive": 0,
+    "fetched": 48404,
+    "runs": 0,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/clash/mix.yaml": {
+    "score": -1.22,
+    "alive": 0,
+    "fetched": 0,
+    "runs": 3,
     "last": "2026-12-09 05:59:38 UTC"
+  },
+  "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2": {
+    "score": -2.0,
+    "alive": 0,
+    "fetched": 0,
+    "runs": 0,
+    "last": "2026-12-10 14:10:00 UTC"
+  },
+  "https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/All_Configs_base64_Sub.txt": {
+    "score": -2.0,
+    "alive": 0,
+    "fetched": 0,
+    "runs": 0,
+    "last": "2026-12-10 14:10:00 UTC"
   }
 }
