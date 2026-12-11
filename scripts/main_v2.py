@@ -2507,7 +2507,7 @@ def node_quality_score(n: dict) -> float:
 
 
 def is_quality_node(n: dict, strict: bool = False) -> bool:
-    """出库质量门槛。strict=True 用于精品/Top。"""
+    """出库质量门槛。strict=True 用于精品/Top（更严，贴近国内客户端可用性）。"""
     if n.get("mitm_risk") or n.get("is_stalled"):
         return False
     lat = float(n.get("latency_ms") or 99999)
@@ -2516,17 +2516,19 @@ def is_quality_node(n: dict, strict: bool = False) -> bool:
     if isinstance(fraud, (int, float)) and fraud >= 80:
         return False
     if strict:
-        if lat > 1200:
+        # CI 在海外测通 ≠ 国内可用：收紧延迟/吞吐，减少「测活过但客户端一半挂」
+        if lat > 900:
             return False
-        if spd < 80_000:  # ~80KB/s 最低吞吐
+        if spd < 120_000:  # ~120KB/s
             return False
-        if node_quality_score(n) < 25:
+        if node_quality_score(n) < 30:
             return False
-        # 精品优先有加密特征的协议
         proto = (n.get("proto") or "").lower()
         ob = n.get("outbound") or {}
         if proto == "vmess" and not (ob.get("tls") or ob.get("security") in ("tls", "reality")):
-            # 裸 vmess 不要进精品
+            return False
+        # 裸 SS 且延迟高：国内常不可用，严格档直接剔除
+        if proto in ("shadowsocks", "ss") and lat > 600 and spd < 250_000:
             return False
     else:
         if lat > 2500:
@@ -2538,21 +2540,77 @@ def is_quality_node(n: dict, strict: bool = False) -> bool:
     return True
 
 
-def select_premium(nodes: list, limit: int = 80, per_country: int = 6, hist: dict = None,
+def cn_usability_score(n: dict, hist: dict = None) -> float:
+    """国内客户端可用性启发式（Actions 在海外测活，需额外偏向亚洲/现代协议）。"""
+    hist = hist or {}
+    score = node_quality_score(n) + history_bonus(n, hist)
+    cc = (n.get("country") or "XX").upper()
+    proto = (n.get("proto") or "").lower()
+    lat = float(n.get("latency_ms") or 99999)
+    spd = float(n.get("speed_bps") or 0)
+    ob = n.get("outbound") or {}
+
+    # 亚洲出口：国内延迟与连通率通常更好
+    if cc in ("JP", "KR", "HK", "TW", "SG"):
+        score += 28
+    elif cc in ("MY", "TH", "VN", "PH", "ID"):
+        score += 12
+    elif cc in ("US", "CA"):
+        score -= 8
+    elif cc in ("NL", "DE", "FR", "GB", "IT", "CH", "BY", "RU"):
+        score -= 12
+
+    # 协议：VLESS/Reality、Hysteria2 在墙内通常优于公共 SS
+    if proto == "vless":
+        score += 18
+        if (ob.get("tls") or {}).get("reality") if isinstance(ob.get("tls"), dict) else False:
+            score += 10
+        # 简化：tls 字段含 reality
+        tls = ob.get("tls")
+        if isinstance(tls, dict) and (tls.get("reality") or tls.get("server_name")):
+            score += 6
+        if "reality" in str(ob).lower():
+            score += 8
+    elif proto == "hysteria2":
+        score += 20
+    elif proto == "trojan":
+        score += 10
+    elif proto in ("shadowsocks", "ss"):
+        score -= 15
+        if lat > 400:
+            score -= 10
+    elif proto == "vmess":
+        score -= 5
+
+    # 吞吐奖励
+    if spd >= 400_000:
+        score += 12
+    elif spd >= 250_000:
+        score += 6
+    if lat <= 300:
+        score += 8
+    elif lat <= 500:
+        score += 4
+    return score
+
+
+def select_premium(nodes: list, limit: int = 40, per_country: int = 5, hist: dict = None,
                    per_proto: int = 0) -> list:
-    """精品池：严格门槛 + 质量/历史分 + 国家/协议均衡。"""
+    """精品池：严格门槛 + 国内可用性启发式 + 国家/协议均衡 + SS 上限。"""
     hist = hist or load_node_history()
     pool = [n for n in nodes if is_quality_node(n, strict=True)]
-    pool.sort(key=lambda x: (-(node_quality_score(x) + history_bonus(x, hist)), x.get("latency_ms", 99999)))
+    pool.sort(key=lambda x: (-cn_usability_score(x, hist), x.get("latency_ms", 99999)))
     picked, cc_count, proto_count = [], {}, {}
-    # per_proto=0 表示不限制；默认按 limit 自动软限制
-    soft_proto = per_proto if per_proto > 0 else max(8, limit // 4)
+    soft_proto = per_proto if per_proto > 0 else max(6, limit // 3)
+    max_ss = max(4, limit // 5)  # 公共 SS 最多约 20%，国内挂率高
     for n in pool:
         cc = (n.get("country") or "XX").upper()
         pr = (n.get("proto") or "x").lower()
         if cc_count.get(cc, 0) >= per_country:
             continue
-        if proto_count.get(pr, 0) >= soft_proto and len(picked) > limit // 3:
+        if pr in ("shadowsocks", "ss") and proto_count.get("ss", 0) + proto_count.get("shadowsocks", 0) >= max_ss:
+            continue
+        if proto_count.get(pr, 0) >= soft_proto and len(picked) > limit // 4:
             continue
         picked.append(n)
         cc_count[cc] = cc_count.get(cc, 0) + 1
@@ -2595,8 +2653,8 @@ def export_all(unique_nodes, residential, non_residential):
     export_singbox_json(all_sb, os.path.join(OUTPUT_DIR, "singbox.json"))
 
     # 1b) 精品订阅（严格质量 + 国家均衡，默认最多 80）
-    PREMIUM_N = int(os.environ.get("PREMIUM_N", os.environ.get("TOP_N", "80")))
-    PER_CC = int(os.environ.get("PREMIUM_PER_COUNTRY", "6"))
+    PREMIUM_N = int(os.environ.get("PREMIUM_N", os.environ.get("TOP_N", "40")))
+    PER_CC = int(os.environ.get("PREMIUM_PER_COUNTRY", "5"))
     top_nodes = select_premium(unique_nodes, limit=PREMIUM_N, per_country=PER_CC)
     if not top_nodes:
         # 门槛过严时回退：宽松质量池里按分数取前 N
@@ -2620,21 +2678,25 @@ def export_all(unique_nodes, residential, non_residential):
     # 1c2) 严选 verified（对标 LeilaoMi verified：更严延迟/吞吐）
     VERIFIED_N = int(os.environ.get("VERIFIED_N", "50"))
     hist = load_node_history()
-    verified, v_cc = [], {}
-    for n in sorted(unique_nodes, key=lambda x: (-(node_quality_score(x) + history_bonus(x, hist)), x.get("latency_ms", 99999))):
+    verified, v_cc, v_proto = [], {}, {}
+    for n in sorted(unique_nodes, key=lambda x: (-cn_usability_score(x, hist), x.get("latency_ms", 99999))):
         if not is_quality_node(n, strict=True):
             continue
         lat = float(n.get("latency_ms") or 99999)
         spd = float(n.get("speed_bps") or 0)
-        if lat > 900 or spd < 150_000:
+        if lat > 700 or spd < 180_000:
             continue
-        if node_quality_score(n) + history_bonus(n, hist) < 35:
+        if cn_usability_score(n, hist) < 40:
             continue
         cc = (n.get("country") or "XX").upper()
-        if v_cc.get(cc, 0) >= 5:
+        pr = (n.get("proto") or "").lower()
+        if v_cc.get(cc, 0) >= 4:
+            continue
+        if pr in ("shadowsocks", "ss") and v_proto.get("ss", 0) >= 3:
             continue
         verified.append(n)
         v_cc[cc] = v_cc.get(cc, 0) + 1
+        v_proto[pr if pr not in ("shadowsocks",) else "ss"] = v_proto.get(pr if pr not in ("shadowsocks",) else "ss", 0) + 1
         if len(verified) >= VERIFIED_N:
             break
     if not verified:
@@ -2967,7 +3029,7 @@ def main():
         "alive": len(test_results),
         "unique": len(unique_nodes),
         "residential": len(residential),
-        "quality_note": "premium=clash-top (strict latency/speed/proto); full=clash.yaml (loose filter)",
+        "quality_note": "top/verified: CN-usability heuristic (Asia+VLESS/Hy2 preferred, SS capped); CI overseas probe ≠ mainland reachability",
         "by_type": by_type,
         "by_proto": by_proto,
         "top_countries": top_c,

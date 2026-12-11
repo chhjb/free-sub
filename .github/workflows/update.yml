@@ -35,9 +35,9 @@ jobs:
         env:
           PYTHONUNBUFFERED: '1'
           MAX_PROBE: '800'
-          VERIFIED_N: '50'
-          PREMIUM_N: '80'
-          PREMIUM_PER_COUNTRY: '6'
+          VERIFIED_N: '35'
+          PREMIUM_N: '40'
+          PREMIUM_PER_COUNTRY: '5'
           ASIA_N: '100'
           MAX_SOURCE_URLS: '55'
 

@@ -20,6 +20,11 @@ sing-box：`singbox-verified.json` / `singbox-top.json` / `singbox.json`（同�
 
 ## 说明
 
+- **重要**：测活跑在 GitHub（海外）。节点在 CI 通，不代表国内 v2rayNG 一定通；所以 top/verified 已改为偏向 **亚洲出口 + VLESS/Hysteria2**，并限制公共 SS 占比。
+- 国内请优先用 **v2ray-verified.txt / clash-verified.yaml**；不够再 top；仍挂请多刷新订阅（免费节点掉线很快）。
+
+## 说明
+
 - **verified**：延迟/吞吐更严，节点更少，优先试这个。  
 - 免费节点不保证稳定，客户端请开 url-test。  
 - 源列表：`config/sources.json`（`priority_seeds` 会优先测活）。  
