@@ -4,27 +4,36 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇫🇮 芬兰 (Finland) 01",
-      "server": "217.144.186.218",
-      "server_port": 2053,
-      "uuid": "98bf7a11-dc28-45d8-a10e-5182314adbe5",
+      "server": "31.76.21.209",
+      "server_port": 443,
+      "password": "KeEPe6sQMHPMhcquOfu2x0nDArSinU2N",
       "tls": {
         "enabled": true,
-        "server_name": "cover.pulsedvpn.ru",
+        "server_name": "pine60.gazette.help",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 02",
+      "server": "144.31.119.0",
+      "server_port": 443,
+      "uuid": "5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "3mcfn.67resserv67.info",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
-          "short_id": "2d68a3ea032368b8"
+          "public_key": "cJxVAXEwGJq2WGMgSYzVXxBtHO6iPvl9fAfTP2869Sg",
+          "short_id": "29455a3a790acbd0"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
       }
     },
     {
@@ -32,14 +41,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 芬兰 (Finland) 01"
+        "🇫🇮 芬兰 (Finland) 01",
+        "🇫🇮 芬兰 (Finland) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 芬兰 (Finland) 01"
+        "🇫🇮 芬兰 (Finland) 01",
+        "🇫🇮 芬兰 (Finland) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

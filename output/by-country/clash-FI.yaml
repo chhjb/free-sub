@@ -5,31 +5,39 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01
-  server: 217.144.186.218
-  port: 2053
+  server: 31.76.21.209
+  port: 443
+  udp: true
+  type: hysteria2
+  password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
+  sni: pine60.gazette.help
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 02
+  server: 144.31.119.0
+  port: 443
   udp: true
   type: vless
-  uuid: 98bf7a11-dc28-45d8-a10e-5182314adbe5
+  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  servername: cover.pulsedvpn.ru
+    public-key: cJxVAXEwGJq2WGMgSYzVXxBtHO6iPvl9fAfTP2869Sg
+    short-id: 29455a3a790acbd0
+  servername: 3mcfn.67resserv67.info
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01
+  - 🇫🇮 芬兰 (Finland) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 芬兰 (Finland) 01
+  - 🇫🇮 芬兰 (Finland) 02
 rules:
 - MATCH,PROXIES

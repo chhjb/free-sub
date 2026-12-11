@@ -4,36 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇨🇦 加拿大 (Canada) 01",
-      "server": "134.195.198.163",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "PmCqK98WqhSC"
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 02",
-      "server": "103.106.229.177",
-      "server_port": 21002,
-      "uuid": "67952583-8572-42e1-943d-0602794f885b",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-          "short_id": "d9a6b52e98121db2"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 03",
       "server": "103.106.229.177",
       "server_port": 21004,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
@@ -53,21 +25,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 04",
-      "server": "103.106.229.177",
-      "server_port": 21003,
-      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "tag": "🇨🇦 加拿大 (Canada) 02",
+      "server": "209.200.246.148",
+      "server_port": 443,
+      "uuid": "ca52e2b6-fb9f-4dac-b6dc-49da9923f251",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-          "short_id": "f3602a3a1cf928b7"
+          "public_key": "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk",
+          "short_id": "f98843107912e782"
         }
       }
     },
@@ -77,9 +50,7 @@
       "outbounds": [
         "auto",
         "🇨🇦 加拿大 (Canada) 01",
-        "🇨🇦 加拿大 (Canada) 02",
-        "🇨🇦 加拿大 (Canada) 03",
-        "🇨🇦 加拿大 (Canada) 04"
+        "🇨🇦 加拿大 (Canada) 02"
       ]
     },
     {
@@ -87,9 +58,7 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇦 加拿大 (Canada) 01",
-        "🇨🇦 加拿大 (Canada) 02",
-        "🇨🇦 加拿大 (Canada) 03",
-        "🇨🇦 加拿大 (Canada) 04"
+        "🇨🇦 加拿大 (Canada) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
