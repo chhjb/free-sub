@@ -2506,6 +2506,160 @@ def node_quality_score(n: dict) -> float:
     return lat_s + spd_s + proto_s + net_s + fraud_s
 
 
+
+def _gp_create_http_tcp(host: str, port: int, limit: int = 2) -> str | None:
+    """GlobalPing: 从国内探针尝试连 host:port（用 HTTP 探测换 TCP 握手结果）。"""
+    try:
+        body = {
+            "type": "http",
+            "target": host,
+            "locations": [{"country": "CN"}],
+            "limit": limit,
+            "measurementOptions": {
+                "protocol": "HTTP",
+                "port": int(port),
+                "request": {"method": "GET", "path": "/", "host": host},
+            },
+        }
+        r = requests.post(
+            "https://api.globalping.io/v1/measurements",
+            json=body,
+            timeout=20,
+            headers={"User-Agent": "free-sub/1.0", "Content-Type": "application/json"},
+        )
+        if r.status_code not in (200, 201, 202):
+            return None
+        return (r.json() or {}).get("id")
+    except Exception as e:
+        print(f"[!] GlobalPing create 失败: {str(e)[:80]}")
+        return None
+
+
+def _gp_poll(mid: str, wait_s: float = 14.0) -> dict:
+    time.sleep(wait_s)
+    try:
+        r = requests.get(f"https://api.globalping.io/v1/measurements/{mid}", timeout=25)
+        if r.status_code != 200:
+            return {}
+        return r.json() or {}
+    except Exception:
+        return {}
+
+
+def _gp_result_port_open(result_obj: dict) -> bool:
+    """根据 GlobalPing HTTP 结果推断端口是否从国内可达。"""
+    if not result_obj:
+        return False
+    st = (result_obj.get("status") or "").lower()
+    raw = (result_obj.get("rawOutput") or "") + " " + str(result_obj.get("statusCodeName") or "")
+    raw_l = raw.lower()
+    # TCP 建连成功的典型表现
+    if st == "finished":
+        return True
+    if any(x in raw_l for x in (
+        "other side closed", "connection reset", "empty reply", "ssl", "tls",
+        "http/", "bad request", "client sent", "read econnreset",
+    )):
+        return True
+    # 明确失败
+    if any(x in raw_l for x in (
+        "timeout", "timed out", "network unreachable", "no route",
+        "connection refused", "could not connect", "dns",
+    )):
+        # refused 有时说明 IP 通但端口关；对代理端口 refused = 国内可能到不了或没监听
+        if "connection refused" in raw_l:
+            return False
+        return False
+    if st == "failed":
+        return False
+    return False
+
+
+def china_port_reachable(host: str, port: int) -> bool | None:
+    """
+    None=探测失败/配额不足；True/False=国内探针视角端口是否像可达。
+    借鉴 LeilaoMi verified：海外通 ≠ 海内通。
+    """
+    mid = _gp_create_http_tcp(host, port, limit=2)
+    if not mid:
+        return None
+    data = _gp_poll(mid, wait_s=float(os.environ.get("GP_WAIT", "10")))
+    results = data.get("results") or []
+    if not results:
+        return None
+    opens = 0
+    known = 0
+    for item in results:
+        res = item.get("result") or {}
+        if not res:
+            continue
+        known += 1
+        if _gp_result_port_open(res):
+            opens += 1
+    if known == 0:
+        return None
+    return opens > 0
+
+
+def filter_china_reachable(nodes: list, max_check: int = 80) -> list:
+    """对候选做海内端口抽检；失败时降级为「仅亚洲+现代协议」。"""
+    if not nodes:
+        return []
+    enable = os.environ.get("CHINA_PROBE", "1").strip() not in ("0", "false", "no")
+    if not enable:
+        print("[*] CHINA_PROBE 关闭，跳过海内探针")
+        return nodes
+    max_check = int(os.environ.get("CHINA_PROBE_MAX", str(max_check)))
+    checked = []
+    ok_nodes = []
+    soft_pass = []  # 探针失败时的保底
+    for n in nodes:
+        if len(checked) >= max_check:
+            # 额度用完：亚洲现代协议可保底进
+            soft_pass.append(n)
+            continue
+        host = n.get("server") or (n.get("outbound") or {}).get("server")
+        port = n.get("port") or (n.get("outbound") or {}).get("server_port")
+        if not host or not port:
+            continue
+        # 域名解析后的 IP 更利于探测；没有则用 host
+        target = host
+        try:
+            port = int(port)
+        except Exception:
+            continue
+        checked.append(n)
+        print(f"[*] 海内探针 {target}:{port} ...", flush=True)
+        reach = china_port_reachable(target, port)
+        if reach is True:
+            n = dict(n)
+            n["china_reach"] = True
+            ok_nodes.append(n)
+            print(f"    → 可达")
+        elif reach is False:
+            print(f"    → 不可达")
+        else:
+            print(f"    → 未知(配额/API)")
+            soft_pass.append(n)
+        # 轻微限速，避免打爆匿名额度
+        time.sleep(float(os.environ.get("GP_GAP", "0.6")))
+    if ok_nodes:
+        print(f"[+] 海内探针通过 {len(ok_nodes)}/{len(checked)}")
+        return ok_nodes
+    # 无通过：用亚洲+非 SS 做 verified 候选
+    print("[!] 海内探针无明确通过，回退亚洲现代协议候选")
+    asia = get_asia_countries()
+    fb = []
+    for n in nodes:
+        cc = (n.get("country") or "").upper()
+        pr = (n.get("proto") or "").lower()
+        if cc in asia and pr in ("vless", "hysteria2", "trojan"):
+            fb.append(n)
+        if len(fb) >= 40:
+            break
+    return fb or soft_pass[:30]
+
+
 def is_quality_node(n: dict, strict: bool = False) -> bool:
     """出库质量门槛。strict=True 用于精品/Top（更严，贴近国内客户端可用性）。"""
     if n.get("mitm_risk") or n.get("is_stalled"):
@@ -2676,32 +2830,50 @@ def export_all(unique_nodes, residential, non_residential):
     print(f"[+] 亚洲向 {len(asia_nodes)} → clash-asia.yaml / v2ray-asia.txt")
 
     # 1c2) 严选 verified（对标 LeilaoMi verified：更严延迟/吞吐）
-    VERIFIED_N = int(os.environ.get("VERIFIED_N", "50"))
+    VERIFIED_N = int(os.environ.get("VERIFIED_N", "35"))
     hist = load_node_history()
-    verified, v_cc, v_proto = [], {}, {}
+    # 预选：严门槛 + 禁用 SS/裸 VMess + 国内可用性分
+    pre = []
     for n in sorted(unique_nodes, key=lambda x: (-cn_usability_score(x, hist), x.get("latency_ms", 99999))):
         if not is_quality_node(n, strict=True):
             continue
         lat = float(n.get("latency_ms") or 99999)
         spd = float(n.get("speed_bps") or 0)
-        if lat > 700 or spd < 180_000:
-            continue
-        if cn_usability_score(n, hist) < 40:
-            continue
-        cc = (n.get("country") or "XX").upper()
         pr = (n.get("proto") or "").lower()
-        if v_cc.get(cc, 0) >= 4:
+        if pr in ("shadowsocks", "ss"):
+            continue  # verified 不收公共 SS（国内挂率最高）
+        if pr == "vmess":
+            ob = n.get("outbound") or {}
+            if not (ob.get("tls") or str(ob).lower().find("reality") >= 0):
+                continue
+        if lat > 700 or spd < 150_000:
             continue
-        if pr in ("shadowsocks", "ss") and v_proto.get("ss", 0) >= 3:
+        if cn_usability_score(n, hist) < 35:
+            continue
+        # 历史分：多轮存活优先
+        if history_bonus(n, hist) <= 0 and cn_usability_score(n, hist) < 50:
+            # 全新节点需要更高质量分
+            if float(n.get("speed_bps") or 0) < 220_000:
+                continue
+        pre.append(n)
+        if len(pre) >= max(VERIFIED_N * 3, 60):
+            break
+    # 海内端口探针（GlobalPing CN）
+    probed = filter_china_reachable(pre, max_check=int(os.environ.get("CHINA_PROBE_MAX", "40")))
+    verified, v_cc = [], {}
+    for n in probed:
+        cc = (n.get("country") or "XX").upper()
+        if v_cc.get(cc, 0) >= 5:
             continue
         verified.append(n)
         v_cc[cc] = v_cc.get(cc, 0) + 1
-        v_proto[pr if pr not in ("shadowsocks",) else "ss"] = v_proto.get(pr if pr not in ("shadowsocks",) else "ss", 0) + 1
         if len(verified) >= VERIFIED_N:
             break
     if not verified:
-        verified = select_premium(unique_nodes, limit=min(40, VERIFIED_N), hist=hist)
-        print(f"[!] verified 门槛过严，回退精品前 {len(verified)}")
+        # 最后保底：亚洲 VLESS/Hy2
+        verified = [n for n in select_premium(unique_nodes, limit=VERIFIED_N, hist=hist)
+                    if (n.get("proto") or "").lower() in ("vless", "hysteria2", "trojan")][:VERIFIED_N]
+        print(f"[!] verified 回退保底 {len(verified)}")
     v_links, v_proxies, v_sb = build_group(verified)
     with open(os.path.join(OUTPUT_DIR, "v2ray-verified.txt"), "w", encoding="utf-8") as f:
         f.write(base64.b64encode("\n".join(v_links).encode()).decode())
@@ -3029,7 +3201,7 @@ def main():
         "alive": len(test_results),
         "unique": len(unique_nodes),
         "residential": len(residential),
-        "quality_note": "top/verified: CN-usability heuristic (Asia+VLESS/Hy2 preferred, SS capped); CI overseas probe ≠ mainland reachability",
+        "quality_note": "verified: no SS + CN GlobalPing port probe + history; top: Asia/VLESS/Hy2 bias; overseas CI alone is not enough",
         "by_type": by_type,
         "by_proto": by_proto,
         "top_countries": top_c,

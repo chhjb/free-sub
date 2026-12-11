@@ -2,7 +2,7 @@ name: Update Subscriptions
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 */4 * * *'
   workflow_dispatch:
 
 concurrency:
@@ -38,8 +38,12 @@ jobs:
           VERIFIED_N: '35'
           PREMIUM_N: '40'
           PREMIUM_PER_COUNTRY: '5'
-          ASIA_N: '100'
+          ASIA_N: '80'
           MAX_SOURCE_URLS: '55'
+          CHINA_PROBE: '1'
+          CHINA_PROBE_MAX: '35'
+          GP_WAIT: '10'
+          GP_GAP: '0.5'
 
       - name: Self check outputs
         run: python scripts/self_check.py
@@ -94,10 +98,9 @@ jobs:
           p() { curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${REPO}@main/$1" || true; }
           for f in status.json links.txt clash.yaml clash-top.yaml clash-asia.yaml clash-verified.yaml \
                    v2ray.txt v2ray-top.txt v2ray-asia.txt v2ray-verified.txt \
-                   singbox.json singbox-top.json singbox-asia.json singbox-verified.json residential-clash.yaml; do
+                   singbox.json singbox-top.json singbox-asia.json singbox-verified.json; do
             p "output/$f"
           done
-          echo "purge done"
 
       - name: Job summary
         if: always()
@@ -105,7 +108,7 @@ jobs:
           {
             echo "## free-sub"
             if [ -f output/status.json ]; then
-              python3 -c "import json;s=json.load(open('output/status.json'));print(f\"- 更新: **{s.get('updated')}**\");print(f\"- 节点: **{s.get('unique')}** / 家宽 {s.get('residential')}\");print(f\"- 耗时: {s.get('elapsed_sec')}s\")"
+              python3 -c "import json;s=json.load(open('output/status.json'));print(f\"- 更新: **{s.get('updated')}**\");print(f\"- 节点: **{s.get('unique')}**\");print(f\"- 耗时: {s.get('elapsed_sec')}s\");print(f\"- 说明: {s.get('quality_note','')[:120]}\")"
             fi
-            echo "- 优先: \`clash-verified.yaml\` → \`clash-top.yaml\` → \`clash-asia.yaml\`"
+            echo "- **国内优先**: \`v2ray-verified.txt\` / \`clash-verified.yaml\`"
           } >> "$GITHUB_STEP_SUMMARY"
