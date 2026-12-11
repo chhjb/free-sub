@@ -12,14 +12,17 @@ proxies:
   cipher: aes-256-cfb
   password: 1234!@#$
 - name: 🇰🇷 韩国 (South Korea) 02
-  server: 152.69.226.63
-  port: 25555
+  server: 151.245.106.49
+  port: 2053
   udp: true
   type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  tls: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  servername: www.cloudflare.com
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select

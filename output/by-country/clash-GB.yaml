@@ -5,49 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01
-  server: 66.163.117.245
-  port: 443
+  server: 128.254.186.222
+  port: 13337
+  udp: true
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 02
+  server: 98.98.207.163
+  port: 8080
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-- name: 🇬🇧 英国 (United Kingdom) 02
-  server: 46.250.240.80
-  port: 2053
-  udp: true
-  type: vless
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  tls: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-    short-id: 3611e663b53177f2
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 03
-  server: 84.75.64.218
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 7xixVa1i5CsAiwrPlFXHv7G2mCQbT4AvPFqnqwFrEho
-    short-id: 5e13aacb2a4c9c41
-  servername: be54bct.nl12.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 04
-  server: 46.250.250.149
-  port: 2053
-  udp: true
-  type: vless
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  tls: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
-  servername: www.cloudflare.com
-  client-fingerprint: random
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,8 +26,6 @@ proxy-groups:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01
   - 🇬🇧 英国 (United Kingdom) 02
-  - 🇬🇧 英国 (United Kingdom) 03
-  - 🇬🇧 英国 (United Kingdom) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,7 +33,5 @@ proxy-groups:
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01
   - 🇬🇧 英国 (United Kingdom) 02
-  - 🇬🇧 英国 (United Kingdom) 03
-  - 🇬🇧 英国 (United Kingdom) 04
 rules:
 - MATCH,PROXIES

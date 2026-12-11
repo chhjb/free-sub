@@ -1,63 +1,63 @@
 {
-  "updated": "2026-12-11 09:12:24 UTC",
-  "elapsed_sec": 475.5,
-  "fetched": 71466,
+  "updated": "2026-12-11 16:01:47 UTC",
+  "elapsed_sec": 745.8,
+  "fetched": 69103,
   "candidates": 800,
-  "alive": 2518,
-  "unique": 131,
+  "alive": 1335,
+  "unique": 61,
   "residential": 0,
-  "quality_note": "premium=clash-top (strict latency/speed/proto); full=clash.yaml (loose filter)",
+  "quality_note": "verified: no SS + CN GlobalPing port probe + history; top: Asia/VLESS/Hy2 bias; overseas CI alone is not enough",
   "by_type": {
-    "datacenter": 108,
-    "unknown": 23
+    "datacenter": 50,
+    "unknown": 11
   },
   "by_proto": {
-    "shadowsocks": 30,
-    "vless": 50,
-    "hysteria2": 14,
-    "vmess": 35,
-    "trojan": 2
+    "hysteria2": 5,
+    "vmess": 23,
+    "shadowsocks": 15,
+    "vless": 17,
+    "trojan": 1
   },
   "top_countries": [
     [
       "US",
-      32
-    ],
-    [
-      "JP",
-      21
-    ],
-    [
-      "SG",
-      16
-    ],
-    [
-      "NL",
       12
     ],
     [
-      "DE",
-      6
+      "KZ",
+      11
     ],
     [
       "FR",
       6
     ],
     [
+      "NL",
+      4
+    ],
+    [
+      "DE",
+      3
+    ],
+    [
+      "ES",
+      3
+    ],
+    [
+      "SG",
+      3
+    ],
+    [
       "GB",
-      4
+      2
     ],
     [
-      "HK",
-      4
+      "CA",
+      2
     ],
     [
-      "CH",
-      4
-    ],
-    [
-      "IT",
-      4
+      "JP",
+      2
     ]
   ],
   "feeds": {

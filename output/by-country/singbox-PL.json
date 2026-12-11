@@ -4,31 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "trojan",
       "tag": "🇵🇱 波兰 (Poland) 01",
-      "server": "217.30.10.44",
-      "server_port": 9006,
-      "method": "aes-256-cfb",
-      "password": "FAdUvMJUq5vDgKEq"
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "619d4dt.pl12.safetunn.shop",
+      "server": "151.115.101.137",
       "server_port": 443,
-      "uuid": "ae727302-8491-4887-b1c5-559cf7e348bf",
+      "password": "bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w",
       "tls": {
         "enabled": true,
-        "server_name": "619d4dt.pl12.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8",
-          "short_id": "3931b14844ada3ca"
-        }
+        "server_name": "static.24ip.me",
+        "insecure": true
       }
     },
     {
@@ -36,16 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇵🇱 波兰 (Poland) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇵🇱 波兰 (Poland) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
