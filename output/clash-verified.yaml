@@ -4,235 +4,45 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01
-  server: 38.125.120.177
+- name: 🇫🇮 芬兰 (Finland) 01
+  server: fin5.starmy.store
   port: 443
   udp: true
   type: vless
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 02
-  server: 212.227.235.66
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
-  tls: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-    short-id: 385366c80310403d
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 03
-  server: 38.76.150.108
-  port: 36712
-  udp: true
-  type: hysteria2
-  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
-  sni: 38.76.150.108
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 04
-  server: 82.139.242.104
-  port: 35738
-  udp: true
-  type: vless
-  uuid: 399c9cc0-6b40-4e09-a1c6-be1aaecedbfe
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo
-  servername: www.ebay.com
-  client-fingerprint: ''
-- name: 🇧🇾 白俄罗斯 (Belarus) 05
-  server: 144.31.131.7
+    public-key: R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg
+    short-id: 4ea7e74904da4c0f
+  servername: fin5.starmy.store
+  client-fingerprint: edge
+- name: 🇳🇴 挪威 (Norway) 02
+  server: dgmhuqm87ko3p.cloudfront.net
   port: 443
   udp: true
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
   tls: true
-  reality-opts:
-    public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
-    short-id: 9169314a19131b2f
-  servername: by1.nfnpx.online
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 06
-  server: 54.37.136.194
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 9958519e-fd0b-4e73-8169-68d807f35c69
-  tls: true
-  reality-opts:
-    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
-    short-id: c11f8da39d01266b
-  servername: www.apple.com
+  servername: dgmhuqm87ko3p.cloudfront.net
+  skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 07
-  server: 45.15.165.61
-  port: 443
-  udp: true
-  type: vless
-  uuid: fab71197-5598-4a76-bbae-2fa987aee399
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  servername: fi.nepulsed.org
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 08
-  server: 172.111.36.244
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 09
-  server: 128.254.186.222
-  port: 13337
-  udp: true
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 10
-  server: 38.91.100.69
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 11
-  server: 165.231.104.218
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 4a677799-92e2-41bf-88be-b84edfe2820a
-  flow: xtls-rprx-vision
-  tls: true
-  servername: api.adhara.gripe
-  skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 12
-  server: 38.91.107.188
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 13
-  server: 62.210.124.146
-  port: 22000
-  udp: true
-  type: hysteria2
-  password: dongtaiwang.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 14
-  server: 172.99.189.239
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 15
-  server: 188.166.81.135
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 16
-  server: 193.108.119.87
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 17
-  server: 162.19.82.57
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01
-  - 🇪🇸 西班牙 (Spain) 02
-  - 🇺🇸 美国 (United States) 03
-  - 🇩🇪 德国 (Germany) 04
-  - 🇧🇾 白俄罗斯 (Belarus) 05
-  - 🇫🇷 法国 (France) 06
-  - 🇫🇮 芬兰 (Finland) 07
-  - 🇺🇸 美国 (United States) 08
-  - 🇬🇧 英国 (United Kingdom) 09
-  - 🇺🇸 美国 (United States) 10
-  - 🇳🇱 荷兰 (Netherlands) 11
-  - 🇺🇸 美国 (United States) 12
-  - 🇫🇷 法国 (France) 13
-  - 🇫🇷 法国 (France) 14
-  - 🇳🇱 荷兰 (Netherlands) 15
-  - 🇩🇪 德国 (Germany) 16
-  - 🇫🇷 法国 (France) 17
+  - 🇫🇮 芬兰 (Finland) 01
+  - 🇳🇴 挪威 (Norway) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01
-  - 🇪🇸 西班牙 (Spain) 02
-  - 🇺🇸 美国 (United States) 03
-  - 🇩🇪 德国 (Germany) 04
-  - 🇧🇾 白俄罗斯 (Belarus) 05
-  - 🇫🇷 法国 (France) 06
-  - 🇫🇮 芬兰 (Finland) 07
-  - 🇺🇸 美国 (United States) 08
-  - 🇬🇧 英国 (United Kingdom) 09
-  - 🇺🇸 美国 (United States) 10
-  - 🇳🇱 荷兰 (Netherlands) 11
-  - 🇺🇸 美国 (United States) 12
-  - 🇫🇷 法国 (France) 13
-  - 🇫🇷 法国 (France) 14
-  - 🇳🇱 荷兰 (Netherlands) 15
-  - 🇩🇪 德国 (Germany) 16
-  - 🇫🇷 法国 (France) 17
+  - 🇫🇮 芬兰 (Finland) 01
+  - 🇳🇴 挪威 (Norway) 02
 rules:
 - MATCH,PROXIES

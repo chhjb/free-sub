@@ -4,8 +4,120 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 01",
+      "server": "3.252.125.160",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 02",
+      "server": "54.154.184.35",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 03",
+      "server": "13.37.225.213",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 04",
+      "server": "45.145.40.35",
+      "server_port": 443,
+      "uuid": "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928",
+      "tls": {
+        "enabled": true,
+        "server_name": "deepl.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU",
+          "short_id": "0b13a6123f41"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇪 德国 (Germany) 05",
+      "server": "217.217.222.230",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 06",
+      "server": "34.240.190.51",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 07",
+      "server": "51.44.212.114",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 08",
+      "server": "d2l5x8n8kpppv.cloudfront.net",
+      "server_port": 443,
+      "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6",
+      "tls": {
+        "enabled": true,
+        "server_name": "d2l5x8n8kpppv.cloudfront.net",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇩🇪 德国 (Germany) 09",
+      "server": "188.225.38.181",
+      "server_port": 443,
+      "password": "0xJ5rAQVkpnQxcwec26DWh",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.godotengine.org",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 (Germany) 10",
+      "server": "91.107.169.224",
+      "server_port": 80,
+      "uuid": "014f8bf6-9221-4f99-838f-4c16ca90334f",
+      "security": "auto",
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/",
+        "host": "google.whatsapp.snapp.torob.basalam.dns-look.space."
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 (Germany) 11",
       "server": "193.108.119.87",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -18,32 +130,65 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 02",
-      "server": "82.139.242.104",
-      "server_port": 35738,
-      "uuid": "399c9cc0-6b40-4e09-a1c6-be1aaecedbfe",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇩🇪 德国 (Germany) 12",
+      "server": "brookhaven.moltex.click",
+      "server_port": 443,
+      "uuid": "48289373-b721-437e-88bf-643d4ba37d5f",
       "tls": {
         "enabled": true,
-        "server_name": "www.ebay.com",
+        "server_name": "brookhaven.moltex.click",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo",
-          "short_id": ""
+          "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "glush.wifi.v1"
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 03",
-      "server": "13.36.169.59",
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 13",
+      "server": "cobblestone.merlano.monster",
       "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+      "uuid": "48289373-b721-437e-88bf-643d4ba37d5f",
+      "tls": {
+        "enabled": true,
+        "server_name": "cobblestone.merlano.monster",
+        "insecure": false
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "glush.de5.v1"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 14",
+      "server": "copperleaf.gerqix.online",
+      "server_port": 443,
+      "uuid": "48289373-b721-437e-88bf-643d4ba37d5f",
+      "tls": {
+        "enabled": true,
+        "server_name": "copperleaf.gerqix.online",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "glush.de4.v1"
+      }
     },
     {
       "type": "selector",
@@ -52,7 +197,18 @@
         "auto",
         "🇩🇪 德国 (Germany) 01",
         "🇩🇪 德国 (Germany) 02",
-        "🇩🇪 德国 (Germany) 03"
+        "🇩🇪 德国 (Germany) 03",
+        "🇩🇪 德国 (Germany) 04",
+        "🇩🇪 德国 (Germany) 05",
+        "🇩🇪 德国 (Germany) 06",
+        "🇩🇪 德国 (Germany) 07",
+        "🇩🇪 德国 (Germany) 08",
+        "🇩🇪 德国 (Germany) 09",
+        "🇩🇪 德国 (Germany) 10",
+        "🇩🇪 德国 (Germany) 11",
+        "🇩🇪 德国 (Germany) 12",
+        "🇩🇪 德国 (Germany) 13",
+        "🇩🇪 德国 (Germany) 14"
       ]
     },
     {
@@ -61,7 +217,18 @@
       "outbounds": [
         "🇩🇪 德国 (Germany) 01",
         "🇩🇪 德国 (Germany) 02",
-        "🇩🇪 德国 (Germany) 03"
+        "🇩🇪 德国 (Germany) 03",
+        "🇩🇪 德国 (Germany) 04",
+        "🇩🇪 德国 (Germany) 05",
+        "🇩🇪 德国 (Germany) 06",
+        "🇩🇪 德国 (Germany) 07",
+        "🇩🇪 德国 (Germany) 08",
+        "🇩🇪 德国 (Germany) 09",
+        "🇩🇪 德国 (Germany) 10",
+        "🇩🇪 德国 (Germany) 11",
+        "🇩🇪 德国 (Germany) 12",
+        "🇩🇪 德国 (Germany) 13",
+        "🇩🇪 德国 (Germany) 14"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

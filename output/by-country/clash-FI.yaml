@@ -1,0 +1,48 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇫🇮 芬兰 (Finland) 01
+  server: fin5.starmy.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg
+    short-id: 4ea7e74904da4c0f
+  servername: fin5.starmy.store
+  client-fingerprint: edge
+- name: 🇫🇮 芬兰 (Finland) 02
+  server: fin6.starmy.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw
+    short-id: a1de153fb7a7709c
+  servername: fin6.starmy.store
+  client-fingerprint: edge
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇫🇮 芬兰 (Finland) 01
+  - 🇫🇮 芬兰 (Finland) 02
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇫🇮 芬兰 (Finland) 01
+  - 🇫🇮 芬兰 (Finland) 02
+rules:
+- MATCH,PROXIES

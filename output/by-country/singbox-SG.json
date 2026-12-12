@@ -4,44 +4,181 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "trojan",
       "tag": "🇸🇬 新加坡 (Singapore) 01",
-      "server": "68.183.227.4",
+      "server": "free.free-host.store",
+      "server_port": 443,
+      "password": "gkar06wxcx9xu4uw",
+      "tls": {
+        "enabled": true,
+        "server_name": "tiktok.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬 新加坡 (Singapore) 02",
+      "server": "matrix.phonicsindia.mobi",
+      "server_port": 48994,
+      "password": "Z5lvhmLqSc",
+      "tls": {
+        "enabled": true,
+        "server_name": "m.microsoft.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 03",
+      "server": "129.150.59.74",
+      "server_port": 14384,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 04",
+      "server": "128.1.186.73",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 05",
+      "server": "68.183.227.236",
       "server_port": 8080,
       "method": "rc4-md5",
       "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 02",
-      "server": "47.84.226.221",
+      "tag": "🇸🇬 新加坡 (Singapore) 06",
+      "server": "163.128.99.186",
       "server_port": 443,
-      "uuid": "49b91402-f8e3-4390-9d7b-b7eddc2684a4",
+      "uuid": "08e8f802-15b1-4874-8ed5-724a869a359e",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.samsung.com",
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo",
-          "short_id": "e1c483f9d4437d42"
+          "public_key": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
+          "short_id": "52cec7b7cc6880ad"
         }
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇸🇬 新加坡 (Singapore) 03",
-      "server": "138.2.73.238",
-      "server_port": 50160,
-      "password": "f87376e17da040ed04c9665ce8972930",
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 07",
+      "server": "163.128.98.245",
+      "server_port": 443,
+      "uuid": "999ccd5a-7f5d-4cd2-8686-176bb0dc507b",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.com",
-        "insecure": true
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM",
+          "short_id": "f85930b7b7fd1b57"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 08",
+      "server": "134.185.81.5",
+      "server_port": 47881,
+      "uuid": "59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.tesla.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6XmXX1QXGodmtqU37Zx9CDHnCnPtonRdq8ieLmt__g4",
+          "short_id": "38d72071"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 09",
+      "server": "149.88.23.207",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 10",
+      "server": "leviko-sg9462.shopingggg.ir",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 11",
+      "server": "38.180.107.86",
+      "server_port": 443,
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg1.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Htx9Re2gBblCZqaCrR1JRhoF8Rrb65Sr55mv1tvtLk8",
+          "short_id": "9e55e3e90b846539"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 12",
+      "server": "www.zoom.us",
+      "server_port": 443,
+      "uuid": "b19c62cc-f2c2-4895-aee1-978a0f58f8c8",
+      "tls": {
+        "enabled": true,
+        "server_name": "matrix.phonicsindia.mobi",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "matrix.phonicsindia.mobi"
+        }
       }
     },
     {
@@ -51,7 +188,16 @@
         "auto",
         "🇸🇬 新加坡 (Singapore) 01",
         "🇸🇬 新加坡 (Singapore) 02",
-        "🇸🇬 新加坡 (Singapore) 03"
+        "🇸🇬 新加坡 (Singapore) 03",
+        "🇸🇬 新加坡 (Singapore) 04",
+        "🇸🇬 新加坡 (Singapore) 05",
+        "🇸🇬 新加坡 (Singapore) 06",
+        "🇸🇬 新加坡 (Singapore) 07",
+        "🇸🇬 新加坡 (Singapore) 08",
+        "🇸🇬 新加坡 (Singapore) 09",
+        "🇸🇬 新加坡 (Singapore) 10",
+        "🇸🇬 新加坡 (Singapore) 11",
+        "🇸🇬 新加坡 (Singapore) 12"
       ]
     },
     {
@@ -60,7 +206,16 @@
       "outbounds": [
         "🇸🇬 新加坡 (Singapore) 01",
         "🇸🇬 新加坡 (Singapore) 02",
-        "🇸🇬 新加坡 (Singapore) 03"
+        "🇸🇬 新加坡 (Singapore) 03",
+        "🇸🇬 新加坡 (Singapore) 04",
+        "🇸🇬 新加坡 (Singapore) 05",
+        "🇸🇬 新加坡 (Singapore) 06",
+        "🇸🇬 新加坡 (Singapore) 07",
+        "🇸🇬 新加坡 (Singapore) 08",
+        "🇸🇬 新加坡 (Singapore) 09",
+        "🇸🇬 新加坡 (Singapore) 10",
+        "🇸🇬 新加坡 (Singapore) 11",
+        "🇸🇬 新加坡 (Singapore) 12"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

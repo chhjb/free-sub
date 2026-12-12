@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 15:49:24 UTC",
+  "updated": "2026-12-12 08:07:23 UTC",
   "count": 55,
   "urls": [
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
@@ -33,20 +33,21 @@
     "https://raw.githubusercontent.com/mehrtat/vless-collector/main/sub.txt",
     "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt",
     "https://tizimap.net/dingyue/v2ray",
-    "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml",
     "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt",
-    "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_RAW.txt",
     "https://raw.githubusercontent.com/learnLi/free-nodes/output/list.meta.cn.yml",
-    "https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix",
     "https://radarhub.top/v2ray.txt",
-    "https://raw.githubusercontent.com/clashv2ray-hub/v2rayfree/refs/heads/main/v2ray.txt",
-    "https://raw.githubusercontent.com/python-net-dev/anytls-vless-reality-hysteria2-tuic-ss/refs/heads/main/.github/links/clash.yaml",
-    "https://node.nodefree.me/2026/12/20261210.txt",
-    "https://raw.githubusercontent.com/Komeiji6/Clash-config/main/cmfa-merged-config.yaml",
+    "https://raw.githubusercontent.com/python-net-dev/anytls-vless-reality-hysteria2-tuic-ss/refs/heads/main/.github/links/v2.txt",
     "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt",
-    "https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-20261211.txt",
+    "https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-20261212.txt",
     "https://clashfree.cc/sub/v2ray.txt",
+    "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
+    "https://nodesub.freenodesub.com/2026/12/freenodesub-20261212.txt",
+    "https://nodesub.v2raydog.com/2026/12/v2raydog-20261212.txt",
+    "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml",
+    "https://node.nodefree.me/2026/12/20261212.txt",
+    "https://raw.githubusercontent.com/WLget/V2Ray_configs_64/refs/heads/master/ConfigSub_list.txt",
+    "https://raw.githubusercontent.com/chaishpish/free_server_v2ray/main/@TFMTProto",
     "https://raw.githubusercontent.com/ts-sf/fly/main/clash",
     "https://github.com/free18/v2ray",
     "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml",
@@ -55,7 +56,6 @@
     "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
     "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
     "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
-    "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
-    "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml"
+    "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt"
   ]
 }

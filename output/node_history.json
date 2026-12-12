@@ -1,3429 +1,3954 @@
 {
   "3h-kazakhstan1.09vpn.com:80:vmess": {
-    "score": 10.9,
+    "score": 9.81,
     "ok": 11,
     "last_lat": 1633,
     "country": "KZ",
     "proto": "vmess"
   },
   "172.111.146.64:80:vmess": {
-    "score": 10.8,
+    "score": 9.72,
     "ok": 12,
     "last_lat": 589,
     "country": "JP",
     "proto": "vmess"
   },
+  "aisplay.ais.co.th:80:vless": {
+    "score": 6.442,
+    "ok": 8,
+    "last_lat": 1222,
+    "country": "TH",
+    "proto": "vless"
+  },
   "172.111.36.244:1270:vmess": {
-    "score": 4.095,
-    "ok": 5,
-    "last_lat": 152,
+    "score": 4.685,
+    "ok": 6,
+    "last_lat": 244,
     "country": "US",
     "proto": "vmess"
   },
   "194.61.31.126:2053:vless": {
-    "score": 4.095,
-    "ok": 5,
-    "last_lat": 847,
+    "score": 4.685,
+    "ok": 6,
+    "last_lat": 977,
     "country": "IN",
     "proto": "vless"
   },
-  "aisplay.ais.co.th:80:vless": {
-    "score": 3.824,
+  "167.88.63.39:1270:vmess": {
+    "score": 3.957,
     "ok": 5,
-    "last_lat": 1839,
-    "country": "TH",
+    "last_lat": 166,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "172.111.36.123:1270:vmess": {
+    "score": 3.786,
+    "ok": 5,
+    "last_lat": 166,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "149.88.23.207:18000:vmess": {
+    "score": 3.786,
+    "ok": 5,
+    "last_lat": 605,
+    "country": "SG",
+    "proto": "vmess"
+  },
+  "46.250.240.80:2053:vless": {
+    "score": 3.786,
+    "ok": 5,
+    "last_lat": 952,
+    "country": "GB",
     "proto": "vless"
   },
+  "103.106.229.177:21004:vless": {
+    "score": 3.786,
+    "ok": 5,
+    "last_lat": 1101,
+    "country": "CA",
+    "proto": "vless"
+  },
+  "103.115.109.49:443:hysteria2": {
+    "score": 3.439,
+    "ok": 4,
+    "last_lat": 739,
+    "country": "TW",
+    "proto": "hysteria2"
+  },
   "163.245.42.56:443:vless": {
-    "score": 3.807,
+    "score": 3.426,
     "ok": 5,
     "last_lat": 444,
     "country": "DE",
     "proto": "vless"
   },
-  "167.88.63.39:1270:vmess": {
-    "score": 3.285,
+  "172.111.36.126:1270:vmess": {
+    "score": 3.129,
     "ok": 4,
-    "last_lat": 474,
+    "last_lat": 262,
     "country": "US",
     "proto": "vmess"
   },
+  "38.121.43.108:52014:vless": {
+    "score": 3.057,
+    "ok": 4,
+    "last_lat": 205,
+    "country": "US",
+    "proto": "vless"
+  },
+  "38.91.107.84:1270:vmess": {
+    "score": 3.057,
+    "ok": 4,
+    "last_lat": 1378,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "103.137.215.121:443:vless": {
+    "score": 3.057,
+    "ok": 4,
+    "last_lat": 569,
+    "country": "JP",
+    "proto": "vless"
+  },
+  "46.250.250.149:2053:vless": {
+    "score": 3.057,
+    "ok": 4,
+    "last_lat": 785,
+    "country": "GB",
+    "proto": "vless"
+  },
+  "38.83.114.83:52014:vless": {
+    "score": 2.975,
+    "ok": 4,
+    "last_lat": 197,
+    "country": "US",
+    "proto": "vless"
+  },
+  "38.91.107.57:1270:vmess": {
+    "score": 2.975,
+    "ok": 4,
+    "last_lat": 218,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "160.187.100.109:443:hysteria2": {
+    "score": 2.975,
+    "ok": 4,
+    "last_lat": 690,
+    "country": "TW",
+    "proto": "hysteria2"
+  },
+  "128.1.186.73:8080:shadowsocks": {
+    "score": 2.975,
+    "ok": 4,
+    "last_lat": 798,
+    "country": "SG",
+    "proto": "shadowsocks"
+  },
   "68.183.227.4:8080:shadowsocks": {
-    "score": 3.285,
+    "score": 2.957,
     "ok": 4,
     "last_lat": 834,
     "country": "SG",
     "proto": "shadowsocks"
   },
   "38.125.120.177:443:vless": {
-    "score": 3.195,
+    "score": 2.875,
     "ok": 4,
     "last_lat": 325,
     "country": "US",
     "proto": "vless"
   },
   "84.17.41.2:18000:vmess": {
-    "score": 3.195,
+    "score": 2.875,
     "ok": 4,
     "last_lat": 290,
     "country": "US",
     "proto": "vmess"
   },
-  "172.111.36.123:1270:vmess": {
-    "score": 3.095,
-    "ok": 4,
-    "last_lat": 358,
-    "country": "US",
-    "proto": "vmess"
-  },
   "64.83.0.161:443:hysteria2": {
-    "score": 3.095,
+    "score": 2.786,
     "ok": 4,
     "last_lat": 171,
     "country": "US",
     "proto": "hysteria2"
   },
-  "149.88.23.207:18000:vmess": {
-    "score": 3.095,
-    "ok": 4,
-    "last_lat": 618,
-    "country": "SG",
-    "proto": "vmess"
+  "49.254.204.133:1774:shadowsocks": {
+    "score": 2.71,
+    "ok": 3,
+    "last_lat": 1534,
+    "country": "KR",
+    "proto": "shadowsocks"
   },
-  "46.250.240.80:2053:vless": {
-    "score": 3.095,
-    "ok": 4,
-    "last_lat": 933,
-    "country": "GB",
-    "proto": "vless"
-  },
-  "103.106.229.177:21004:vless": {
-    "score": 3.095,
-    "ok": 4,
-    "last_lat": 1097,
+  "103.106.229.177:21001:vless": {
+    "score": 2.49,
+    "ok": 3,
+    "last_lat": 1098,
     "country": "CA",
     "proto": "vless"
   },
-  "103.115.109.49:443:hysteria2": {
-    "score": 2.71,
+  "69.48.201.136:30016:vless": {
+    "score": 2.466,
     "ok": 3,
-    "last_lat": 736,
-    "country": "TW",
+    "last_lat": 140,
+    "country": "US",
+    "proto": "vless"
+  },
+  "23.175.24.78:443:vless": {
+    "score": 2.466,
+    "ok": 3,
+    "last_lat": 562,
+    "country": "JP",
+    "proto": "vless"
+  },
+  "202.146.222.174:443:hysteria2": {
+    "score": 2.466,
+    "ok": 3,
+    "last_lat": 793,
+    "country": "HK",
     "proto": "hysteria2"
   },
+  "86.54.28.75:443:vless": {
+    "score": 2.466,
+    "ok": 3,
+    "last_lat": 514,
+    "country": "NL",
+    "proto": "vless"
+  },
+  "167.88.63.39:19999:shadowsocks": {
+    "score": 2.4,
+    "ok": 3,
+    "last_lat": 138,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "202.146.222.89:443:hysteria2": {
+    "score": 2.4,
+    "ok": 3,
+    "last_lat": 822,
+    "country": "HK",
+    "proto": "hysteria2"
+  },
+  "68.183.227.236:8080:shadowsocks": {
+    "score": 2.4,
+    "ok": 3,
+    "last_lat": 803,
+    "country": "SG",
+    "proto": "shadowsocks"
+  },
+  "163.128.98.245:443:vless": {
+    "score": 2.4,
+    "ok": 3,
+    "last_lat": 832,
+    "country": "SG",
+    "proto": "vless"
+  },
+  "172.233.129.172:443:vless": {
+    "score": 2.385,
+    "ok": 3,
+    "last_lat": 824,
+    "country": "US",
+    "proto": "vless"
+  },
+  "167.88.63.47:1270:vmess": {
+    "score": 2.385,
+    "ok": 3,
+    "last_lat": 153,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "162.251.61.46:1270:vmess": {
+    "score": 2.385,
+    "ok": 3,
+    "last_lat": 299,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "136.176.68.34:443:vless": {
+    "score": 2.385,
+    "ok": 3,
+    "last_lat": 925,
+    "country": "GB",
+    "proto": "vless"
+  },
+  "167.17.64.176:52014:vless": {
+    "score": 2.385,
+    "ok": 3,
+    "last_lat": 542,
+    "country": "FR",
+    "proto": "vless"
+  },
   "212.227.235.66:2053:vless": {
-    "score": 2.629,
+    "score": 2.366,
     "ok": 3,
     "last_lat": 579,
     "country": "ES",
     "proto": "vless"
   },
   "static-7wpa.sagereef.org:443:vless": {
-    "score": 2.629,
+    "score": 2.366,
     "ok": 3,
     "last_lat": 629,
     "country": "RS",
     "proto": "vless"
   },
+  "162.251.62.42:1270:vmess": {
+    "score": 2.319,
+    "ok": 3,
+    "last_lat": 232,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "103.106.229.177:21002:vless": {
+    "score": 2.319,
+    "ok": 3,
+    "last_lat": 1099,
+    "country": "CA",
+    "proto": "vless"
+  },
   "47.84.226.221:443:vless": {
-    "score": 2.556,
+    "score": 2.3,
     "ok": 3,
     "last_lat": 842,
     "country": "SG",
     "proto": "vless"
   },
+  "185.95.231.156:443:vless": {
+    "score": 2.246,
+    "ok": 3,
+    "last_lat": 149,
+    "country": "IL",
+    "proto": "vless"
+  },
+  "38.143.66.142:1270:vmess": {
+    "score": 2.246,
+    "ok": 3,
+    "last_lat": 461,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "167.17.64.42:52014:vless": {
+    "score": 2.246,
+    "ok": 3,
+    "last_lat": 563,
+    "country": "FR",
+    "proto": "vless"
+  },
   "172.111.36.253:1270:vmess": {
-    "score": 2.466,
+    "score": 2.219,
     "ok": 3,
     "last_lat": 428,
     "country": "US",
     "proto": "vmess"
   },
   "151.245.106.49:2053:vless": {
-    "score": 2.466,
+    "score": 2.219,
     "ok": 3,
     "last_lat": 976,
     "country": "KR",
     "proto": "vless"
   },
   "169.197.142.68:1270:vmess": {
-    "score": 2.439,
+    "score": 2.195,
     "ok": 3,
     "last_lat": 321,
     "country": "US",
     "proto": "vmess"
   },
   "208.69.78.217:2053:vless": {
-    "score": 2.439,
+    "score": 2.195,
     "ok": 3,
     "last_lat": 574,
     "country": "CH",
     "proto": "vless"
   },
   "nl1.nfnpx.online:443:vless": {
-    "score": 2.439,
+    "score": 2.195,
     "ok": 3,
     "last_lat": 613,
     "country": "NL",
     "proto": "vless"
   },
   "23.166.88.127:19999:shadowsocks": {
-    "score": 2.385,
+    "score": 2.147,
     "ok": 3,
     "last_lat": 417,
     "country": "CH",
     "proto": "shadowsocks"
   },
-  "172.111.36.126:1270:vmess": {
-    "score": 2.366,
-    "ok": 3,
-    "last_lat": 312,
-    "country": "US",
-    "proto": "vmess"
-  },
   "67.220.74.188:1270:vmess": {
-    "score": 2.366,
+    "score": 2.129,
     "ok": 3,
     "last_lat": 357,
     "country": "US",
     "proto": "vmess"
   },
   "67.220.74.197:1270:vmess": {
-    "score": 2.366,
+    "score": 2.129,
     "ok": 3,
     "last_lat": 222,
     "country": "US",
     "proto": "vmess"
   },
   "202.146.222.29:443:hysteria2": {
-    "score": 2.366,
+    "score": 2.129,
     "ok": 3,
     "last_lat": 791,
     "country": "HK",
     "proto": "hysteria2"
   },
   "3.16.50.88:443:hysteria2": {
-    "score": 2.285,
+    "score": 2.057,
     "ok": 3,
     "last_lat": 264,
     "country": "US",
     "proto": "hysteria2"
   },
-  "38.121.43.108:52014:vless": {
-    "score": 2.285,
-    "ok": 3,
-    "last_lat": 202,
-    "country": "US",
-    "proto": "vless"
-  },
   "192.255.149.219:443:vless": {
-    "score": 2.285,
+    "score": 2.057,
     "ok": 3,
     "last_lat": 326,
     "country": "US",
     "proto": "vless"
   },
-  "38.91.107.84:1270:vmess": {
-    "score": 2.285,
-    "ok": 3,
-    "last_lat": 214,
-    "country": "US",
-    "proto": "vmess"
-  },
-  "103.137.215.121:443:vless": {
-    "score": 2.285,
-    "ok": 3,
-    "last_lat": 561,
-    "country": "JP",
-    "proto": "vless"
-  },
   "158.101.151.157:443:vless": {
-    "score": 2.285,
+    "score": 2.057,
     "ok": 3,
     "last_lat": 566,
     "country": "JP",
     "proto": "vless"
   },
-  "46.250.250.149:2053:vless": {
-    "score": 2.285,
-    "ok": 3,
-    "last_lat": 1672,
-    "country": "GB",
-    "proto": "vless"
-  },
   "66.90.116.144:443:hysteria2": {
-    "score": 2.285,
+    "score": 2.057,
     "ok": 3,
     "last_lat": 904,
     "country": "SG",
     "proto": "hysteria2"
   },
   "159.89.87.21:28190:vless": {
-    "score": 2.285,
+    "score": 2.057,
     "ok": 3,
     "last_lat": 189,
     "country": "US",
     "proto": "vless"
   },
   "163.128.98.104:443:vless": {
-    "score": 2.285,
+    "score": 2.057,
     "ok": 3,
     "last_lat": 1039,
     "country": "SG",
     "proto": "vless"
   },
+  "176.108.255.7:443:vless": {
+    "score": 2.0,
+    "ok": 2,
+    "last_lat": 1212,
+    "country": "RU",
+    "proto": "vless"
+  },
   "207.244.243.12:443:vless": {
-    "score": 2.195,
+    "score": 1.975,
     "ok": 3,
     "last_lat": 274,
     "country": "US",
     "proto": "vless"
   },
-  "38.83.114.83:52014:vless": {
-    "score": 2.195,
-    "ok": 3,
-    "last_lat": 238,
-    "country": "US",
-    "proto": "vless"
-  },
-  "38.91.107.57:1270:vmess": {
-    "score": 2.195,
-    "ok": 3,
-    "last_lat": 632,
-    "country": "US",
-    "proto": "vmess"
-  },
   "38.22.17.197:1270:vmess": {
-    "score": 2.195,
+    "score": 1.975,
     "ok": 3,
     "last_lat": 319,
     "country": "US",
     "proto": "vmess"
   },
   "162.251.62.35:1270:vmess": {
-    "score": 2.195,
+    "score": 1.975,
     "ok": 3,
     "last_lat": 225,
     "country": "US",
     "proto": "vmess"
   },
   "38.64.138.187:1270:vmess": {
-    "score": 2.195,
+    "score": 1.975,
     "ok": 3,
     "last_lat": 302,
     "country": "US",
     "proto": "vmess"
   },
-  "160.187.100.109:443:hysteria2": {
-    "score": 2.195,
-    "ok": 3,
-    "last_lat": 812,
-    "country": "TW",
-    "proto": "hysteria2"
+  "193.108.119.87:1270:vmess": {
+    "score": 1.9,
+    "ok": 2,
+    "last_lat": 689,
+    "country": "DE",
+    "proto": "vmess"
   },
-  "128.1.186.73:8080:shadowsocks": {
-    "score": 2.195,
-    "ok": 3,
-    "last_lat": 941,
-    "country": "SG",
+  "38.121.43.225:19999:shadowsocks": {
+    "score": 1.81,
+    "ok": 2,
+    "last_lat": 192,
+    "country": "US",
     "proto": "shadowsocks"
   },
+  "171.22.183.158:42848:hysteria2": {
+    "score": 1.81,
+    "ok": 2,
+    "last_lat": 440,
+    "country": "NL",
+    "proto": "hysteria2"
+  },
+  "82.38.31.191:8080:shadowsocks": {
+    "score": 1.81,
+    "ok": 2,
+    "last_lat": 380,
+    "country": "NL",
+    "proto": "shadowsocks"
+  },
+  "free.free-host.store:443:trojan": {
+    "score": 1.81,
+    "ok": 2,
+    "last_lat": 853,
+    "country": "SG",
+    "proto": "trojan"
+  },
+  "46.105.222.155:1270:vmess": {
+    "score": 1.81,
+    "ok": 2,
+    "last_lat": 542,
+    "country": "FR",
+    "proto": "vmess"
+  },
+  "201.58.190.223:443:vless": {
+    "score": 1.81,
+    "ok": 2,
+    "last_lat": 607,
+    "country": "US",
+    "proto": "vless"
+  },
+  "46.105.222.153:1270:vmess": {
+    "score": 1.81,
+    "ok": 2,
+    "last_lat": 491,
+    "country": "FR",
+    "proto": "vmess"
+  },
   "9.247.23.209:443:vless": {
-    "score": 1.968,
+    "score": 1.771,
     "ok": 3,
     "last_lat": 497,
     "country": "DE",
     "proto": "vless"
   },
   "104.164.82.74:443:vless": {
-    "score": 1.968,
+    "score": 1.771,
     "ok": 3,
     "last_lat": 538,
     "country": "US",
     "proto": "vless"
   },
+  "79.110.54.250:8080:shadowsocks": {
+    "score": 1.729,
+    "ok": 2,
+    "last_lat": 171,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "45.194.66.177:443:vless": {
+    "score": 1.729,
+    "ok": 2,
+    "last_lat": 542,
+    "country": "PL",
+    "proto": "vless"
+  },
+  "217.30.10.44:9076:shadowsocks": {
+    "score": 1.729,
+    "ok": 2,
+    "last_lat": 486,
+    "country": "PL",
+    "proto": "shadowsocks"
+  },
+  "67.220.74.250:1270:vmess": {
+    "score": 1.729,
+    "ok": 2,
+    "last_lat": 212,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "103.106.229.177:21003:vless": {
+    "score": 1.729,
+    "ok": 2,
+    "last_lat": 1133,
+    "country": "CA",
+    "proto": "vless"
+  },
   "144.31.131.7:443:vless": {
-    "score": 1.9,
+    "score": 1.71,
     "ok": 2,
     "last_lat": 600,
     "country": "BY",
     "proto": "vless"
   },
   "172.99.189.239:1270:vmess": {
-    "score": 1.9,
+    "score": 1.71,
     "ok": 2,
     "last_lat": 467,
     "country": "FR",
     "proto": "vmess"
   },
-  "49.254.204.133:1774:shadowsocks": {
-    "score": 1.9,
+  "23.251.121.242:8080:shadowsocks": {
+    "score": 1.656,
     "ok": 2,
-    "last_lat": 704,
-    "country": "KR",
+    "last_lat": 258,
+    "country": "US",
     "proto": "shadowsocks"
   },
+  "38.91.107.57:19999:shadowsocks": {
+    "score": 1.656,
+    "ok": 2,
+    "last_lat": 188,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "66.163.125.120:19999:shadowsocks": {
+    "score": 1.656,
+    "ok": 2,
+    "last_lat": 154,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "38.121.43.102:52014:vless": {
+    "score": 1.656,
+    "ok": 2,
+    "last_lat": 186,
+    "country": "US",
+    "proto": "vless"
+  },
+  "162.251.62.44:1270:vmess": {
+    "score": 1.656,
+    "ok": 2,
+    "last_lat": 428,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "38.107.226.5:1270:vmess": {
+    "score": 1.656,
+    "ok": 2,
+    "last_lat": 159,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "128.254.186.163:13337:hysteria2": {
+    "score": 1.656,
+    "ok": 2,
+    "last_lat": 524,
+    "country": "GB",
+    "proto": "hysteria2"
+  },
+  "129.150.59.74:14384:shadowsocks": {
+    "score": 1.656,
+    "ok": 2,
+    "last_lat": 621,
+    "country": "SG",
+    "proto": "shadowsocks"
+  },
+  "178.212.35.198:443:vless": {
+    "score": 1.656,
+    "ok": 2,
+    "last_lat": 1205,
+    "country": "IN",
+    "proto": "vless"
+  },
   "182.255.94.9:443:vless": {
-    "score": 1.81,
+    "score": 1.629,
     "ok": 2,
     "last_lat": 906,
     "country": "US",
     "proto": "vless"
   },
+  "38.22.17.89:1270:vmess": {
+    "score": 1.59,
+    "ok": 2,
+    "last_lat": 373,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "152.69.231.175:50160:hysteria2": {
+    "score": 1.59,
+    "ok": 2,
+    "last_lat": 800,
+    "country": "KR",
+    "proto": "hysteria2"
+  },
+  "138.199.55.230:1270:vmess": {
+    "score": 1.59,
+    "ok": 2,
+    "last_lat": 586,
+    "country": "SE",
+    "proto": "vmess"
+  },
+  "154.47.19.225:1270:vmess": {
+    "score": 1.59,
+    "ok": 2,
+    "last_lat": 580,
+    "country": "AT",
+    "proto": "vmess"
+  },
   "138.2.73.238:50160:hysteria2": {
-    "score": 1.729,
+    "score": 1.556,
     "ok": 2,
     "last_lat": 1370,
     "country": "SG",
     "proto": "hysteria2"
   },
   "leviko-es6634.shopingggg.ir:443:shadowsocks": {
-    "score": 1.729,
+    "score": 1.556,
     "ok": 2,
     "last_lat": 678,
     "country": "ES",
     "proto": "shadowsocks"
   },
   "fr-free.fastestrelay.com:443:vless": {
-    "score": 1.729,
+    "score": 1.556,
     "ok": 2,
     "last_lat": 1037,
     "country": "US",
     "proto": "vless"
   },
   "38.91.107.188:19999:shadowsocks": {
-    "score": 1.71,
+    "score": 1.539,
     "ok": 2,
     "last_lat": 165,
     "country": "US",
     "proto": "shadowsocks"
   },
   "38.22.17.251:1270:vmess": {
-    "score": 1.71,
+    "score": 1.539,
     "ok": 2,
     "last_lat": 283,
     "country": "US",
     "proto": "vmess"
   },
   "209.38.42.238:1270:vmess": {
-    "score": 1.71,
+    "score": 1.539,
     "ok": 2,
     "last_lat": 510,
     "country": "NL",
     "proto": "vmess"
   },
   "57.131.38.163:2053:vless": {
-    "score": 1.71,
+    "score": 1.539,
     "ok": 2,
     "last_lat": 552,
     "country": "IT",
     "proto": "vless"
   },
   "45.63.127.213:443:vless": {
-    "score": 1.71,
+    "score": 1.539,
     "ok": 2,
     "last_lat": 695,
     "country": "JP",
     "proto": "vless"
   },
   "216.106.182.225:1270:vmess": {
-    "score": 1.71,
+    "score": 1.539,
     "ok": 2,
     "last_lat": 325,
     "country": "US",
     "proto": "vmess"
   },
   "in.smrtai.top:443:vless": {
-    "score": 1.71,
+    "score": 1.539,
     "ok": 2,
     "last_lat": 882,
     "country": "IN",
     "proto": "vless"
   },
   "38.91.107.188:1270:vmess": {
-    "score": 1.656,
+    "score": 1.49,
     "ok": 2,
     "last_lat": 202,
     "country": "US",
     "proto": "vmess"
   },
   "188.166.81.135:1270:vmess": {
-    "score": 1.656,
+    "score": 1.49,
     "ok": 2,
     "last_lat": 467,
     "country": "NL",
     "proto": "vmess"
   },
-  "103.106.229.177:21001:vless": {
-    "score": 1.656,
-    "ok": 2,
-    "last_lat": 1177,
-    "country": "CA",
-    "proto": "vless"
-  },
-  "69.48.201.136:30016:vless": {
-    "score": 1.629,
-    "ok": 2,
-    "last_lat": 155,
-    "country": "US",
-    "proto": "vless"
-  },
   "38.22.17.64:1270:vmess": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 323,
     "country": "US",
     "proto": "vmess"
   },
   "172.111.36.137:1270:vmess": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 363,
     "country": "US",
     "proto": "vmess"
   },
   "167.88.63.99:1270:vmess": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 153,
     "country": "US",
     "proto": "vmess"
   },
   "66.163.125.51:1270:vmess": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 1704,
     "country": "US",
     "proto": "vmess"
   },
-  "23.175.24.78:443:vless": {
-    "score": 1.629,
-    "ok": 2,
-    "last_lat": 591,
-    "country": "JP",
-    "proto": "vless"
-  },
-  "202.146.222.174:443:hysteria2": {
-    "score": 1.629,
-    "ok": 2,
-    "last_lat": 788,
-    "country": "HK",
-    "proto": "hysteria2"
-  },
   "leviko-fr0994.shopingggg.ir:19999:shadowsocks": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 533,
     "country": "FR",
     "proto": "shadowsocks"
   },
   "leviko-it5734.shopingggg.ir:19999:shadowsocks": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 631,
     "country": "IT",
     "proto": "shadowsocks"
   },
-  "86.54.28.75:443:vless": {
-    "score": 1.629,
-    "ok": 2,
-    "last_lat": 657,
-    "country": "NL",
-    "proto": "vless"
-  },
   "152.69.226.63:25555:vless": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 868,
     "country": "KR",
     "proto": "vless"
   },
   "82.118.16.189:443:vless": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 590,
     "country": "IT",
     "proto": "vless"
   },
   "89.35.14.41:443:vless": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 978,
     "country": "MD",
     "proto": "vless"
   },
   "217.30.10.44:9006:shadowsocks": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 426,
     "country": "PL",
     "proto": "shadowsocks"
   },
   "leviko-ch4663.shopingggg.ir:19999:shadowsocks": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 609,
     "country": "CH",
     "proto": "shadowsocks"
   },
   "38.109.228.110:19999:shadowsocks": {
-    "score": 1.629,
+    "score": 1.466,
     "ok": 2,
     "last_lat": 411,
     "country": "FR",
     "proto": "shadowsocks"
   },
   "ov-france1.09vpn.com:80:vless": {
-    "score": 1.62,
+    "score": 1.458,
     "ok": 2,
     "last_lat": 431,
     "country": "FR",
     "proto": "vless"
   },
   "98.98.79.198:8080:shadowsocks": {
-    "score": 1.556,
+    "score": 1.4,
     "ok": 2,
     "last_lat": 140,
     "country": "US",
     "proto": "shadowsocks"
   },
   "185.215.132.18:19999:shadowsocks": {
-    "score": 1.556,
-    "ok": 2,
-    "last_lat": 112,
-    "country": "US",
-    "proto": "shadowsocks"
-  },
-  "167.88.63.39:19999:shadowsocks": {
-    "score": 1.556,
+    "score": 1.4,
     "ok": 2,
     "last_lat": 112,
     "country": "US",
     "proto": "shadowsocks"
   },
   "23.150.152.38:19999:shadowsocks": {
-    "score": 1.556,
+    "score": 1.4,
     "ok": 2,
     "last_lat": 187,
     "country": "US",
     "proto": "shadowsocks"
   },
   "38.64.138.135:1270:vmess": {
-    "score": 1.556,
+    "score": 1.4,
     "ok": 2,
     "last_lat": 146,
     "country": "US",
     "proto": "vmess"
   },
   "138.199.43.159:8080:shadowsocks": {
-    "score": 1.556,
+    "score": 1.4,
     "ok": 2,
     "last_lat": 413,
     "country": "US",
     "proto": "shadowsocks"
   },
   "82.38.31.212:8080:shadowsocks": {
-    "score": 1.556,
+    "score": 1.4,
     "ok": 2,
     "last_lat": 374,
     "country": "NL",
     "proto": "shadowsocks"
   },
-  "202.146.222.89:443:hysteria2": {
-    "score": 1.556,
-    "ok": 2,
-    "last_lat": 797,
-    "country": "HK",
-    "proto": "hysteria2"
-  },
   "68.183.227.45:8080:shadowsocks": {
-    "score": 1.556,
+    "score": 1.4,
     "ok": 2,
     "last_lat": 599,
     "country": "SG",
     "proto": "shadowsocks"
   },
-  "68.183.227.236:8080:shadowsocks": {
-    "score": 1.556,
-    "ok": 2,
-    "last_lat": 806,
-    "country": "SG",
-    "proto": "shadowsocks"
-  },
   "45.95.169.35:443:vless": {
-    "score": 1.556,
+    "score": 1.4,
     "ok": 2,
     "last_lat": 869,
     "country": "HR",
     "proto": "vless"
   },
-  "163.128.98.245:443:vless": {
-    "score": 1.556,
-    "ok": 2,
-    "last_lat": 958,
-    "country": "SG",
-    "proto": "vless"
-  },
   "107.155.57.51:8080:shadowsocks": {
-    "score": 1.539,
+    "score": 1.385,
     "ok": 2,
     "last_lat": 349,
     "country": "US",
     "proto": "shadowsocks"
   },
-  "172.233.129.172:443:vless": {
-    "score": 1.539,
-    "ok": 2,
-    "last_lat": 342,
-    "country": "US",
-    "proto": "vless"
-  },
   "154.23.160.126:8444:trojan": {
-    "score": 1.539,
+    "score": 1.385,
     "ok": 2,
     "last_lat": 415,
     "country": "US",
     "proto": "trojan"
   },
   "xinxuanx.duckdns.org:58:vless": {
-    "score": 1.539,
+    "score": 1.385,
     "ok": 2,
     "last_lat": 220,
     "country": "US",
     "proto": "vless"
   },
-  "167.88.63.47:1270:vmess": {
-    "score": 1.539,
-    "ok": 2,
-    "last_lat": 230,
-    "country": "US",
-    "proto": "vmess"
-  },
   "108.181.122.170:443:shadowsocks": {
-    "score": 1.539,
+    "score": 1.385,
     "ok": 2,
     "last_lat": 294,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "18.143.172.78:443:hysteria2": {
-    "score": 1.539,
+    "score": 1.385,
     "ok": 2,
     "last_lat": 910,
     "country": "SG",
     "proto": "hysteria2"
   },
   "103.88.243.142:11592:hysteria2": {
-    "score": 1.539,
+    "score": 1.385,
     "ok": 2,
     "last_lat": 652,
     "country": "RU",
     "proto": "hysteria2"
   },
-  "162.251.61.46:1270:vmess": {
-    "score": 1.539,
-    "ok": 2,
-    "last_lat": 415,
-    "country": "US",
-    "proto": "vmess"
-  },
   "68.183.235.240:8080:shadowsocks": {
-    "score": 1.539,
+    "score": 1.385,
     "ok": 2,
     "last_lat": 940,
     "country": "SG",
     "proto": "shadowsocks"
   },
   "23.166.88.229:52014:vless": {
-    "score": 1.539,
+    "score": 1.385,
     "ok": 2,
     "last_lat": 472,
     "country": "CH",
     "proto": "vless"
   },
   "fr3.starmy.store:443:vless": {
-    "score": 1.539,
+    "score": 1.385,
     "ok": 2,
     "last_lat": 478,
     "country": "FR",
     "proto": "vless"
   },
   "138.199.55.246:52014:vless": {
-    "score": 1.539,
+    "score": 1.385,
     "ok": 2,
     "last_lat": 499,
     "country": "SE",
     "proto": "vless"
   },
-  "136.176.68.34:443:vless": {
-    "score": 1.539,
-    "ok": 2,
-    "last_lat": 470,
-    "country": "GB",
-    "proto": "vless"
-  },
-  "167.17.64.176:52014:vless": {
-    "score": 1.539,
-    "ok": 2,
-    "last_lat": 915,
-    "country": "FR",
-    "proto": "vless"
-  },
   "67.220.85.46:18000:vmess": {
-    "score": 1.466,
+    "score": 1.319,
     "ok": 2,
     "last_lat": 2132,
     "country": "US",
     "proto": "vmess"
   },
   "xray1-direct-mci1-fs-ce.freesocks.work:443:vless": {
-    "score": 1.466,
+    "score": 1.319,
     "ok": 2,
     "last_lat": 298,
     "country": "US",
     "proto": "vless"
   },
-  "162.251.62.42:1270:vmess": {
-    "score": 1.466,
-    "ok": 2,
-    "last_lat": 353,
-    "country": "US",
-    "proto": "vmess"
-  },
   "167.17.64.175:19999:shadowsocks": {
-    "score": 1.466,
+    "score": 1.319,
     "ok": 2,
     "last_lat": 320,
     "country": "FR",
     "proto": "shadowsocks"
   },
   "202.146.222.54:443:hysteria2": {
-    "score": 1.466,
+    "score": 1.319,
     "ok": 2,
     "last_lat": 932,
     "country": "HK",
     "proto": "hysteria2"
   },
   "13.212.58.68:443:hysteria2": {
-    "score": 1.466,
+    "score": 1.319,
     "ok": 2,
     "last_lat": 959,
     "country": "SG",
     "proto": "hysteria2"
   },
   "68.183.235.122:8080:shadowsocks": {
-    "score": 1.466,
+    "score": 1.319,
     "ok": 2,
     "last_lat": 696,
     "country": "SG",
     "proto": "shadowsocks"
   },
   "168.138.43.75:80:vmess": {
-    "score": 1.466,
+    "score": 1.319,
     "ok": 2,
     "last_lat": 667,
     "country": "JP",
     "proto": "vmess"
   },
   "161.33.20.255:8880:vmess": {
-    "score": 1.466,
+    "score": 1.319,
     "ok": 2,
     "last_lat": 691,
     "country": "JP",
     "proto": "vmess"
   },
-  "103.106.229.177:21002:vless": {
-    "score": 1.466,
-    "ok": 2,
-    "last_lat": 1210,
-    "country": "CA",
-    "proto": "vless"
-  },
   "154.40.137.87:443:vless": {
-    "score": 1.466,
+    "score": 1.319,
     "ok": 2,
     "last_lat": 337,
     "country": "US",
     "proto": "vless"
   },
   "38.64.138.135:19999:shadowsocks": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 223,
     "country": "US",
     "proto": "shadowsocks"
   },
   "138.197.141.58:8080:shadowsocks": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 355,
     "country": "CA",
     "proto": "shadowsocks"
   },
   "162.251.62.31:19999:shadowsocks": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 1178,
     "country": "US",
     "proto": "shadowsocks"
   },
   "38.99.82.34:443:shadowsocks": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 220,
     "country": "US",
     "proto": "shadowsocks"
   },
   "38.128.66.32:52014:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 310,
     "country": "US",
     "proto": "vless"
   },
   "38.145.220.193:443:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 112,
     "country": "US",
     "proto": "vless"
   },
   "162.251.60.97:1270:vmess": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 404,
     "country": "US",
     "proto": "vmess"
   },
   "134.195.196.211:18000:vmess": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 271,
     "country": "CA",
     "proto": "vmess"
   },
   "38.107.226.140:19999:shadowsocks": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 216,
     "country": "US",
     "proto": "shadowsocks"
   },
-  "185.95.231.156:443:vless": {
-    "score": 1.385,
-    "ok": 2,
-    "last_lat": 362,
-    "country": "IL",
-    "proto": "vless"
-  },
   "18.144.176.31:443:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 77,
     "country": "US",
     "proto": "vless"
   },
   "promo.betust.net:443:hysteria2": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 896,
     "country": "US",
     "proto": "hysteria2"
   },
   "167.88.63.37:1270:vmess": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 328,
     "country": "US",
     "proto": "vmess"
   },
-  "38.143.66.142:1270:vmess": {
-    "score": 1.385,
-    "ok": 2,
-    "last_lat": 123,
-    "country": "US",
-    "proto": "vmess"
-  },
   "23.162.200.198:18000:vmess": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 935,
     "country": "CA",
     "proto": "vmess"
   },
   "82.38.31.186:8080:shadowsocks": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 495,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "172.235.51.71:443:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 64,
     "country": "US",
     "proto": "vless"
   },
   "38.128.66.241:1270:vmess": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 316,
     "country": "US",
     "proto": "vmess"
   },
   "66.163.125.149:1270:vmess": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 376,
     "country": "US",
     "proto": "vmess"
   },
   "149.88.107.47:19999:shadowsocks": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 522,
     "country": "SG",
     "proto": "shadowsocks"
   },
   "149.88.106.73:19999:shadowsocks": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 588,
     "country": "SG",
     "proto": "shadowsocks"
   },
   "134.195.199.16:52014:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 692,
     "country": "CH",
     "proto": "vless"
   },
   "88.216.130.52:443:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 660,
     "country": "SE",
     "proto": "vless"
   },
-  "167.17.64.42:52014:vless": {
-    "score": 1.385,
-    "ok": 2,
-    "last_lat": 691,
-    "country": "FR",
-    "proto": "vless"
-  },
   "150.40.126.39:443:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 850,
     "country": "RS",
     "proto": "vless"
   },
   "142.249.63.51:443:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 733,
     "country": "SG",
     "proto": "vless"
   },
   "66.90.116.78:443:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 694,
     "country": "SG",
     "proto": "vless"
   },
   "oracle.585456.xyz:443:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 566,
     "country": "JP",
     "proto": "vless"
   },
   "baza221.wba-pn.ru:443:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 1223,
     "country": "NL",
     "proto": "vless"
   },
   "149.88.23.202:18000:vmess": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 548,
     "country": "SG",
     "proto": "vmess"
   },
   "149.88.106.72:52014:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 792,
     "country": "SG",
     "proto": "vless"
   },
   "nl-egl-1.opentun.net:443:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 1230,
     "country": "NL",
     "proto": "vless"
   },
   "aws-hk.nekocloud.pw:54321:vless": {
-    "score": 1.385,
+    "score": 1.246,
     "ok": 2,
     "last_lat": 1098,
     "country": "JP",
     "proto": "vless"
   },
-  "38.76.150.108:36712:hysteria2": {
+  "173.244.56.6:443:shadowsocks": {
     "score": 1.0,
+    "ok": 1,
+    "last_lat": 171,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "3h-unitedstates1.09vpn.com:80:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 122,
+    "country": "US",
+    "proto": "vless"
+  },
+  "178.156.135.223:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 123,
+    "country": "US",
+    "proto": "vless"
+  },
+  "leviko-us1465.shopingggg.ir:18000:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 191,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "107.155.57.11:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 255,
+    "country": "US",
+    "proto": "shadowsocks"
+  },
+  "198.247.127.131:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 343,
+    "country": "US",
+    "proto": "vless"
+  },
+  "51.15.16.68:8444:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 448,
+    "country": "NL",
+    "proto": "hysteria2"
+  },
+  "38.91.106.182:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 220,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "64.188.98.2:8444:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 390,
+    "country": "GB",
+    "proto": "shadowsocks"
+  },
+  "leviko-ch0305.shopingggg.ir:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 398,
+    "country": "CH",
+    "proto": "shadowsocks"
+  },
+  "3.252.125.160:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 415,
+    "country": "DE",
+    "proto": "shadowsocks"
+  },
+  "leviko-it5253.shopingggg.ir:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 415,
+    "country": "IT",
+    "proto": "shadowsocks"
+  },
+  "leviko-fr4843.shopingggg.ir:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 421,
+    "country": "FR",
+    "proto": "shadowsocks"
+  },
+  "193.106.222.179:1080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 424,
+    "country": "GB",
+    "proto": "shadowsocks"
+  },
+  "8.209.197.190:5555:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 425,
+    "country": "JP",
+    "proto": "shadowsocks"
+  },
+  "8.209.196.11:5555:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 428,
+    "country": "JP",
+    "proto": "shadowsocks"
+  },
+  "8.216.8.84:5555:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 432,
+    "country": "JP",
+    "proto": "shadowsocks"
+  },
+  "146.70.61.37:8080:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 434,
+    "country": "GB",
+    "proto": "shadowsocks"
+  },
+  "54.154.184.35:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 439,
+    "country": "DE",
+    "proto": "shadowsocks"
+  },
+  "13.37.225.213:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 441,
+    "country": "DE",
+    "proto": "shadowsocks"
+  },
+  "leviko-ch3479.shopingggg.ir:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 444,
+    "country": "CH",
+    "proto": "shadowsocks"
+  },
+  "leviko-gb7769.shopingggg.ir:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 472,
+    "country": "FR",
+    "proto": "shadowsocks"
+  },
+  "leviko-es0761.shopingggg.ir:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 500,
+    "country": "ES",
+    "proto": "shadowsocks"
+  },
+  "51.77.217.70:2053:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 478,
+    "country": "FR",
+    "proto": "vless"
+  },
+  "45.145.40.35:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 484,
+    "country": "DE",
+    "proto": "vless"
+  },
+  "82.24.142.18:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 545,
+    "country": "FR",
+    "proto": "hysteria2"
+  },
+  "pl5.starmy.store:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 637,
+    "country": "PL",
+    "proto": "vless"
+  },
+  "38.207.136.9:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 648,
+    "country": "JP",
+    "proto": "hysteria2"
+  },
+  "185.156.44.99:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 658,
+    "country": "RO",
+    "proto": "hysteria2"
+  },
+  "185.236.22.181:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 737,
+    "country": "LV",
+    "proto": "hysteria2"
+  },
+  "45.132.178.181:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 761,
+    "country": "RU",
+    "proto": "vless"
+  },
+  "oracle.fuxe-source.top:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 924,
+    "country": "JP",
+    "proto": "hysteria2"
+  },
+  "85.90.197.220:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 975,
+    "country": "GR",
+    "proto": "vless"
+  },
+  "154.9.247.40:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 646,
+    "country": "TW",
+    "proto": "vless"
+  },
+  "217.217.222.230:20003:trojan": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 537,
+    "country": "DE",
+    "proto": "trojan"
+  },
+  "matrix.phonicsindia.mobi:48994:trojan": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 888,
+    "country": "SG",
+    "proto": "trojan"
+  },
+  "5.8.34.93:8444:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 474,
+    "country": "NL",
+    "proto": "shadowsocks"
+  },
+  "176.122.158.11:2087:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 478,
+    "country": "US",
+    "proto": "vless"
+  },
+  "34.240.190.51:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 511,
+    "country": "DE",
+    "proto": "shadowsocks"
+  },
+  "8.216.17.52:5555:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 538,
+    "country": "JP",
+    "proto": "shadowsocks"
+  },
+  "51.44.212.114:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 562,
+    "country": "DE",
+    "proto": "shadowsocks"
+  },
+  "leviko-gb2311.shopingggg.ir:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 636,
+    "country": "FR",
+    "proto": "shadowsocks"
+  },
+  "leviko-ch6289.shopingggg.ir:443:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 657,
+    "country": "CH",
+    "proto": "shadowsocks"
+  },
+  "dgmhuqm87ko3p.cloudfront.net:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 591,
+    "country": "NO",
+    "proto": "vless"
+  },
+  "fin5.starmy.store:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 629,
+    "country": "FI",
+    "proto": "vless"
+  },
+  "d2l5x8n8kpppv.cloudfront.net:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 638,
+    "country": "DE",
+    "proto": "vless"
+  },
+  "18.239.15.147:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 646,
+    "country": "FR",
+    "proto": "vless"
+  },
+  "fin6.starmy.store:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 677,
+    "country": "FI",
+    "proto": "vless"
+  },
+  "179.255.176.26:20113:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 748,
+    "country": "ES",
+    "proto": "vless"
+  },
+  "64.118.134.42:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 767,
+    "country": "HK",
+    "proto": "vless"
+  },
+  "163.128.99.186:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 821,
+    "country": "SG",
+    "proto": "vless"
+  },
+  "134.185.81.5:47881:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 890,
+    "country": "SG",
+    "proto": "vless"
+  },
+  "188.225.38.181:443:hysteria2": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1414,
+    "country": "DE",
+    "proto": "hysteria2"
+  },
+  "91.107.169.224:80:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 555,
+    "country": "DE",
+    "proto": "vmess"
+  },
+  "168.110.63.247:8081:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 562,
+    "country": "JP",
+    "proto": "vmess"
+  },
+  "162.251.62.31:1270:vmess": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1470,
+    "country": "US",
+    "proto": "vmess"
+  },
+  "leviko-us9606.shopingggg.ir:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 311,
+    "country": "US",
+    "proto": "vless"
+  },
+  "186.244.245.117:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 339,
+    "country": "US",
+    "proto": "vless"
+  },
+  "leviko-sg9462.shopingggg.ir:19999:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 616,
+    "country": "SG",
+    "proto": "shadowsocks"
+  },
+  "172.105.39.124:7002:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 672,
+    "country": "IN",
+    "proto": "shadowsocks"
+  },
+  "51.15.16.68:2053:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 715,
+    "country": "NL",
+    "proto": "vless"
+  },
+  "leviko-vn7994.shopingggg.ir:2086:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 777,
+    "country": "VN",
+    "proto": "vless"
+  },
+  "brookhaven.moltex.click:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 919,
+    "country": "DE",
+    "proto": "vless"
+  },
+  "cobblestone.merlano.monster:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1165,
+    "country": "DE",
+    "proto": "vless"
+  },
+  "copperleaf.gerqix.online:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1178,
+    "country": "DE",
+    "proto": "vless"
+  },
+  "38.180.107.86:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1303,
+    "country": "SG",
+    "proto": "vless"
+  },
+  "95.174.92.103:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1369,
+    "country": "RU",
+    "proto": "vless"
+  },
+  "91.201.65.122:9059:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 567,
+    "country": "IT",
+    "proto": "shadowsocks"
+  },
+  "91.201.65.122:9039:shadowsocks": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 647,
+    "country": "IT",
+    "proto": "shadowsocks"
+  },
+  "38.180.207.237:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1103,
+    "country": "KZ",
+    "proto": "vless"
+  },
+  "www.zoom.us:443:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1677,
+    "country": "SG",
+    "proto": "vless"
+  },
+  "a54ge.df6h451rh.xin:443:anytls": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1416,
+    "country": "TW",
+    "proto": "anytls"
+  },
+  "156.226.168.221:35193:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1132,
+    "country": "HK",
+    "proto": "vless"
+  },
+  "35752dr.es1.hopnode.icu:25330:vless": {
+    "score": 1.0,
+    "ok": 1,
+    "last_lat": 1428,
+    "country": "SC",
+    "proto": "vless"
+  },
+  "38.76.150.108:36712:hysteria2": {
+    "score": 0.9,
     "ok": 1,
     "last_lat": 243,
     "country": "US",
     "proto": "hysteria2"
   },
   "38.91.100.69:1270:vmess": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 131,
     "country": "US",
     "proto": "vmess"
   },
   "167.17.64.22:19999:shadowsocks": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 326,
     "country": "FR",
     "proto": "shadowsocks"
   },
   "151.241.19.36:19999:shadowsocks": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 330,
     "country": "AE",
     "proto": "shadowsocks"
   },
   "leviko-us3600.shopingggg.ir:443:vless": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 410,
     "country": "US",
     "proto": "vless"
   },
   "128.254.186.222:13337:hysteria2": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 477,
     "country": "GB",
     "proto": "hysteria2"
   },
   "82.38.31.194:8080:shadowsocks": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 359,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "51.222.155.113:5601:shadowsocks": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 411,
     "country": "CA",
     "proto": "shadowsocks"
   },
   "47.91.18.202:5555:shadowsocks": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 444,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "8.209.198.176:5555:shadowsocks": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 450,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "62.210.124.146:22000:hysteria2": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 573,
     "country": "FR",
     "proto": "hysteria2"
   },
   "165.231.104.218:8443:vless": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 638,
     "country": "NL",
     "proto": "vless"
   },
   "151.115.101.137:443:trojan": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 854,
     "country": "PL",
     "proto": "trojan"
   },
   "169.197.143.223:443:vmess": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 268,
     "country": "US",
     "proto": "vmess"
   },
-  "193.108.119.87:1270:vmess": {
-    "score": 1.0,
-    "ok": 1,
-    "last_lat": 473,
-    "country": "DE",
-    "proto": "vmess"
-  },
   "162.19.82.57:1270:vmess": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 484,
     "country": "FR",
     "proto": "vmess"
   },
   "5.188.181.201:9030:shadowsocks": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 356,
     "country": "ES",
     "proto": "shadowsocks"
   },
   "leviko-fr6835.shopingggg.ir:1270:vmess": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 640,
     "country": "FR",
     "proto": "vmess"
   },
   "82.139.242.104:35738:vless": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 443,
     "country": "DE",
     "proto": "vless"
   },
   "185.135.86.175:9033:shadowsocks": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 522,
     "country": "LV",
     "proto": "shadowsocks"
   },
   "13.36.169.59:443:shadowsocks": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 633,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "54.37.136.194:2053:vless": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 539,
     "country": "FR",
     "proto": "vless"
   },
   "xinnusvpn.duckdns.org:8443:vless": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 857,
     "country": "RU",
     "proto": "vless"
   },
   "98.98.207.163:8080:shadowsocks": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 552,
     "country": "GB",
     "proto": "shadowsocks"
   },
   "82.38.31.187:8080:shadowsocks": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 1093,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "45.15.165.61:443:vless": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 617,
     "country": "FI",
     "proto": "vless"
   },
   "144.31.172.152:2083:vless": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 1122,
     "country": "EE",
     "proto": "vless"
   },
   "38.107.234.57:80:vmess": {
-    "score": 1.0,
+    "score": 0.9,
     "ok": 1,
     "last_lat": 1182,
     "country": "KZ",
     "proto": "vmess"
   },
-  "38.121.43.225:19999:shadowsocks": {
-    "score": 0.9,
-    "ok": 1,
-    "last_lat": 110,
-    "country": "US",
-    "proto": "shadowsocks"
-  },
   "45.139.196.53:443:hysteria2": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 448,
     "country": "DE",
     "proto": "hysteria2"
   },
-  "171.22.183.158:42848:hysteria2": {
-    "score": 0.9,
-    "ok": 1,
-    "last_lat": 467,
-    "country": "NL",
-    "proto": "hysteria2"
-  },
   "38.91.101.135:52014:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 220,
     "country": "US",
     "proto": "vless"
   },
   "172.236.241.130:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 242,
     "country": "US",
     "proto": "vless"
   },
-  "82.38.31.191:8080:shadowsocks": {
-    "score": 0.9,
-    "ok": 1,
-    "last_lat": 371,
-    "country": "NL",
-    "proto": "shadowsocks"
-  },
   "79.137.99.183:19999:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 377,
     "country": "FR",
     "proto": "shadowsocks"
   },
   "82.38.31.195:8080:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 379,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "82.38.31.183:8080:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 393,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "82.38.31.39:8080:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 394,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "66.163.117.245:443:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 427,
     "country": "GB",
     "proto": "shadowsocks"
   },
   "138.199.55.243:19999:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 433,
     "country": "SE",
     "proto": "shadowsocks"
   },
   "34.241.13.130:443:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 485,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "31.76.21.209:443:hysteria2": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 603,
     "country": "FI",
     "proto": "hysteria2"
   },
   "vpn-tw-002.fastervpn.world:443:hysteria2": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 756,
     "country": "TW",
     "proto": "hysteria2"
   },
   "13.212.215.138:443:hysteria2": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 823,
     "country": "SG",
     "proto": "hysteria2"
   },
-  "free.free-host.store:443:trojan": {
-    "score": 0.9,
-    "ok": 1,
-    "last_lat": 853,
-    "country": "SG",
-    "proto": "trojan"
-  },
   "nomino.11hi8itbaf.workers.dev:443:vmess": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 470,
     "country": "US",
     "proto": "vmess"
   },
-  "46.105.222.155:1270:vmess": {
-    "score": 0.9,
-    "ok": 1,
-    "last_lat": 492,
-    "country": "FR",
-    "proto": "vmess"
-  },
   "79.127.184.104:19999:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 424,
     "country": "CH",
     "proto": "shadowsocks"
   },
   "jp-telegram-khp25-viber-09773510813.premiumx.giize.com:1080:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 508,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "91.201.65.122:9065:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 522,
     "country": "IT",
     "proto": "shadowsocks"
   },
   "193.29.139.147:8080:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 759,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "5.39.223.19:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 516,
     "country": "NL",
     "proto": "vless"
   },
   "91.107.253.127:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 529,
     "country": "DE",
     "proto": "vless"
   },
   "64.188.67.160:8443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 539,
     "country": "DE",
     "proto": "vless"
   },
   "144.31.119.0:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 558,
     "country": "FI",
     "proto": "vless"
   },
   "151.241.173.79:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 560,
     "country": "DE",
     "proto": "vless"
   },
-  "201.58.190.223:443:vless": {
-    "score": 0.9,
-    "ok": 1,
-    "last_lat": 563,
-    "country": "US",
-    "proto": "vless"
-  },
   "116.206.93.33:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 579,
     "country": "JP",
     "proto": "vless"
   },
   "619d4dt.pl12.safetunn.shop:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 618,
     "country": "PL",
     "proto": "vless"
   },
   "196.240.181.22:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 681,
     "country": "NL",
     "proto": "vless"
   },
   "140.238.213.114:50160:hysteria2": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 694,
     "country": "CH",
     "proto": "hysteria2"
   },
   "store-s73x.sagereef.org:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 715,
     "country": "RS",
     "proto": "vless"
   },
   "139.162.91.235:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 757,
     "country": "JP",
     "proto": "vless"
   },
   "66.90.116.135:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 840,
     "country": "SG",
     "proto": "vless"
   },
   "hk01.nube.mirrorspeed.com:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 869,
     "country": "HK",
     "proto": "vless"
   },
   "196.196.149.4:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 885,
     "country": "SC",
     "proto": "vless"
   },
   "8.216.8.185:5555:shadowsocks": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 419,
     "country": "JP",
     "proto": "shadowsocks"
   },
-  "46.105.222.153:1270:vmess": {
-    "score": 0.9,
-    "ok": 1,
-    "last_lat": 550,
-    "country": "FR",
-    "proto": "vmess"
-  },
   "13.140.68.94:80:vmess": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 864,
     "country": "SG",
     "proto": "vmess"
   },
   "leviko-fi8504.shopingggg.ir:8009:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 888,
     "country": "DE",
     "proto": "vless"
   },
   "172.66.40.229:2096:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 1205,
     "country": "SG",
     "proto": "vless"
   },
   "84.75.64.218:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 1258,
     "country": "GB",
     "proto": "vless"
   },
   "13.214.136.57:50000:hysteria2": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 1033,
     "country": "SG",
     "proto": "hysteria2"
   },
   "support.zoom.us:80:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 1375,
     "country": "SG",
     "proto": "vless"
   },
   "173.234.15.84:48994:trojan": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 1065,
     "country": "SG",
     "proto": "trojan"
   },
   "209.200.246.148:443:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 2231,
     "country": "CA",
     "proto": "vless"
   },
   "35.212.159.236:59098:vless": {
-    "score": 0.9,
+    "score": 0.81,
     "ok": 1,
     "last_lat": 1472,
     "country": "JP",
     "proto": "vless"
   },
   "149.40.57.134:19999:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 97,
     "country": "US",
     "proto": "shadowsocks"
   },
   "134.195.198.163:443:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 170,
     "country": "CA",
     "proto": "shadowsocks"
   },
   "128.254.186.213:13337:hysteria2": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 383,
     "country": "GB",
     "proto": "hysteria2"
   },
-  "79.110.54.250:8080:shadowsocks": {
-    "score": 0.81,
-    "ok": 1,
-    "last_lat": 229,
-    "country": "US",
-    "proto": "shadowsocks"
-  },
   "193.151.163.18:19999:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 249,
     "country": "US",
     "proto": "shadowsocks"
   },
   "142.202.51.22:19999:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 275,
     "country": "GB",
     "proto": "shadowsocks"
   },
   "8.209.117.187:443:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 311,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "54.194.72.172:443:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 348,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "47.245.174.109:443:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 382,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "167.17.64.27:19999:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 449,
     "country": "FR",
     "proto": "shadowsocks"
   },
   "leviko-fr2471.shopingggg.ir:443:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 491,
     "country": "FR",
     "proto": "shadowsocks"
   },
   "172.87.24.53:8443:hysteria2": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 272,
     "country": "US",
     "proto": "hysteria2"
   },
   "31.59.169.173:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 392,
     "country": "AE",
     "proto": "vless"
   },
   "179.254.148.55:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 474,
     "country": "DE",
     "proto": "vless"
   },
   "217.144.186.218:2053:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 481,
     "country": "FI",
     "proto": "vless"
   },
   "38.84.201.53:32080:vmess": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 271,
     "country": "US",
     "proto": "vmess"
   },
   "193.108.117.61:1270:vmess": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 469,
     "country": "DE",
     "proto": "vmess"
   },
   "152.53.1.57:8388:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 362,
     "country": "AT",
     "proto": "shadowsocks"
   },
   "202.50.253.99:19999:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 365,
     "country": "IT",
     "proto": "shadowsocks"
   },
   "202.50.253.63:19999:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 367,
     "country": "IT",
     "proto": "shadowsocks"
   },
   "8.216.9.190:5555:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 481,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "us02.dedione.mirrorspeed.com:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 342,
     "country": "US",
     "proto": "vless"
   },
   "84.75.64.122:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 421,
     "country": "DE",
     "proto": "vless"
   },
   "free-amsterdam-node-1.cloudwidecdn.com:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 434,
     "country": "NL",
     "proto": "vless"
   },
   "89.106.86.68:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 438,
     "country": "DE",
     "proto": "vless"
   },
   "177.202.71.170:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 474,
     "country": "PL",
     "proto": "vless"
   },
-  "45.194.66.177:443:vless": {
-    "score": 0.81,
-    "ok": 1,
-    "last_lat": 478,
-    "country": "PL",
-    "proto": "vless"
-  },
   "edge.bookmai.com:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 598,
     "country": "FR",
     "proto": "vless"
   },
   "ddrr2.tube-cat.com:25476:trojan": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 1425,
     "country": "KR",
     "proto": "trojan"
   },
-  "217.30.10.44:9076:shadowsocks": {
-    "score": 0.81,
-    "ok": 1,
-    "last_lat": 355,
-    "country": "PL",
-    "proto": "shadowsocks"
-  },
   "5.188.181.201:9025:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 387,
     "country": "ES",
     "proto": "shadowsocks"
   },
   "79.127.184.75:19999:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 393,
     "country": "CH",
     "proto": "shadowsocks"
   },
-  "67.220.74.250:1270:vmess": {
-    "score": 0.81,
-    "ok": 1,
-    "last_lat": 550,
-    "country": "US",
-    "proto": "vmess"
-  },
   "199.181.197.1:443:vmess": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 591,
     "country": "US",
     "proto": "vmess"
   },
   "nl-egl-1.opentun.net:8443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 420,
     "country": "NL",
     "proto": "vless"
   },
   "82.38.31.219:8080:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 833,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "leviko-sg1123.shopingggg.ir:19999:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 948,
     "country": "SG",
     "proto": "shadowsocks"
   },
   "87.76.164.4:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 523,
     "country": "UA",
     "proto": "vless"
   },
   "62.93.166.155:52014:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 536,
     "country": "SE",
     "proto": "vless"
   },
   "84.75.64.201:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 550,
     "country": "EE",
     "proto": "vless"
   },
   "91.108.189.10:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 557,
     "country": "LV",
     "proto": "vless"
   },
   "82.39.171.12:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 693,
     "country": "DE",
     "proto": "vless"
   },
   "leviko-de4828.shopingggg.ir:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 700,
     "country": "DE",
     "proto": "vless"
   },
   "ec5a2bg.es2.hopnode.icu:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 785,
     "country": "SC",
     "proto": "vless"
   },
   "172.105.197.24:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 877,
     "country": "JP",
     "proto": "vless"
   },
   "starlink-fin1.251313.xyz:443:hysteria2": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 1104,
     "country": "IN",
     "proto": "hysteria2"
   },
   "hy2.u-xo.ru:25443:hysteria2": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 1324,
     "country": "GB",
     "proto": "hysteria2"
   },
   "170.239.86.176:40708:vmess": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 557,
     "country": "CL",
     "proto": "vmess"
   },
   "151.241.173.122:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 469,
     "country": "DE",
     "proto": "vless"
   },
   "136.148.213.56:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 638,
     "country": "SE",
     "proto": "vless"
   },
   "13.140.56.100:14430:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 868,
     "country": "IN",
     "proto": "vless"
   },
   "177.3.209.36:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 942,
     "country": "SE",
     "proto": "vless"
   },
   "de-fra-2.opentun.net:8443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 1515,
     "country": "GB",
     "proto": "vless"
   },
   "130.12.242.106:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 1668,
     "country": "NL",
     "proto": "vless"
   },
   "107.161.174.215:2089:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 722,
     "country": "TR",
     "proto": "shadowsocks"
   },
   "47.254.149.88:443:shadowsocks": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 1219,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "164.37.224.246:443:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 663,
     "country": "NL",
     "proto": "vless"
   },
   "hk3n.wxgqlfx.vip:35193:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 951,
     "country": "HK",
     "proto": "vless"
   },
   "109.248.59.57:9444:vless": {
-    "score": 0.81,
+    "score": 0.729,
     "ok": 1,
     "last_lat": 1087,
     "country": "GB",
     "proto": "vless"
   },
-  "103.106.229.177:21003:vless": {
-    "score": 0.81,
-    "ok": 1,
-    "last_lat": 1238,
-    "country": "CA",
-    "proto": "vless"
-  },
   "107.151.182.253:8080:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 60,
     "country": "US",
     "proto": "shadowsocks"
   },
   "107.151.182.197:8080:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 60,
     "country": "US",
     "proto": "shadowsocks"
   },
   "169.197.142.68:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 97,
     "country": "US",
     "proto": "shadowsocks"
   },
   "95.215.201.18:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 107,
     "country": "US",
     "proto": "shadowsocks"
   },
   "108.181.9.202:443:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 121,
     "country": "US",
     "proto": "shadowsocks"
   },
-  "23.251.121.242:8080:shadowsocks": {
-    "score": 0.729,
-    "ok": 1,
-    "last_lat": 135,
-    "country": "US",
-    "proto": "shadowsocks"
-  },
   "216.106.178.169:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 157,
     "country": "US",
     "proto": "shadowsocks"
   },
   "38.22.17.219:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 197,
     "country": "US",
     "proto": "shadowsocks"
   },
   "15.204.97.219:23576:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 110,
     "country": "US",
     "proto": "vless"
   },
   "142.111.17.243:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 113,
     "country": "US",
     "proto": "vless"
   },
   "66.154.102.29:8444:hysteria2": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 295,
     "country": "US",
     "proto": "hysteria2"
   },
   "185.184.223.135:443:hysteria2": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 439,
     "country": "JP",
     "proto": "hysteria2"
   },
   "64.81.35.177:10470:vmess": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 56,
     "country": "US",
     "proto": "vmess"
   },
   "38.121.43.231:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 204,
     "country": "US",
     "proto": "shadowsocks"
   },
   "172.111.38.72:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 221,
     "country": "US",
     "proto": "shadowsocks"
   },
   "108.181.88.2:443:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 246,
     "country": "US",
     "proto": "shadowsocks"
   },
-  "38.91.107.57:19999:shadowsocks": {
-    "score": 0.729,
-    "ok": 1,
-    "last_lat": 254,
-    "country": "US",
-    "proto": "shadowsocks"
-  },
-  "66.163.125.120:19999:shadowsocks": {
-    "score": 0.729,
-    "ok": 1,
-    "last_lat": 261,
-    "country": "US",
-    "proto": "shadowsocks"
-  },
   "168.138.205.100:53758:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 336,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "8.216.5.230:5555:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 337,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "8.216.8.0:5555:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 352,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "8.216.5.89:5555:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 361,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "84.20.27.183:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 412,
     "country": "US",
     "proto": "shadowsocks"
   },
-  "38.121.43.102:52014:vless": {
-    "score": 0.729,
-    "ok": 1,
-    "last_lat": 353,
-    "country": "US",
-    "proto": "vless"
-  },
   "66.70.179.198:2053:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 375,
     "country": "CA",
     "proto": "vless"
   },
   "38.110.1.246:18000:vmess": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 285,
     "country": "US",
     "proto": "vmess"
   },
   "67.220.95.49:1270:vmess": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 330,
     "country": "US",
     "proto": "vmess"
   },
-  "162.251.62.44:1270:vmess": {
-    "score": 0.729,
-    "ok": 1,
-    "last_lat": 347,
-    "country": "US",
-    "proto": "vmess"
-  },
-  "38.107.226.5:1270:vmess": {
-    "score": 0.729,
-    "ok": 1,
-    "last_lat": 367,
-    "country": "US",
-    "proto": "vmess"
-  },
   "38.91.106.159:1270:vmess": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 410,
     "country": "US",
     "proto": "vmess"
   },
   "15.204.246.132:7307:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 221,
     "country": "US",
     "proto": "shadowsocks"
   },
   "149.40.57.133:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 259,
     "country": "US",
     "proto": "shadowsocks"
   },
   "8.216.8.135:5555:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 341,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "8.209.199.75:5555:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 350,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "8.211.174.191:5555:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 353,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "47.91.16.50:5555:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 354,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "51.170.180.68:45819:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 463,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "8.211.48.219:443:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 466,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "185.176.204.18:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 478,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "3.36.122.11:443:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 488,
     "country": "KR",
     "proto": "shadowsocks"
   },
   "172.99.189.142:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 489,
     "country": "FR",
     "proto": "shadowsocks"
   },
   "82.38.31.180:8080:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 491,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "82.38.31.62:8080:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 493,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "23.175.24.62:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 492,
     "country": "JP",
     "proto": "vless"
   },
-  "128.254.186.163:13337:hysteria2": {
-    "score": 0.729,
-    "ok": 1,
-    "last_lat": 627,
-    "country": "GB",
-    "proto": "hysteria2"
-  },
   "194.180.174.129:8477:hysteria2": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 762,
     "country": "MD",
     "proto": "hysteria2"
   },
   "sin1.nihaoschool.space:443:hysteria2": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 967,
     "country": "SG",
     "proto": "hysteria2"
   },
   "38.91.107.49:18000:vmess": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 291,
     "country": "US",
     "proto": "vmess"
   },
   "leviko-gb7091.shopingggg.ir:443:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 467,
     "country": "GB",
     "proto": "shadowsocks"
   },
   "5.188.181.201:9041:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 482,
     "country": "ES",
     "proto": "shadowsocks"
   },
   "38.128.66.212:1270:vmess": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 627,
     "country": "US",
     "proto": "vmess"
   },
   "clash.zehh.de5.net:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 299,
     "country": "US",
     "proto": "vless"
   },
   "82.38.31.217:8080:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 501,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "13.124.183.182:443:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 503,
     "country": "KR",
     "proto": "shadowsocks"
   },
   "82.38.31.213:8080:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 505,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "149.88.107.74:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 515,
     "country": "SG",
     "proto": "shadowsocks"
   },
   "149.88.106.74:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 522,
     "country": "SG",
     "proto": "shadowsocks"
   },
   "146.70.61.18:8080:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 533,
     "country": "GB",
     "proto": "shadowsocks"
   },
-  "129.150.59.74:14384:shadowsocks": {
-    "score": 0.729,
-    "ok": 1,
-    "last_lat": 544,
-    "country": "SG",
-    "proto": "shadowsocks"
-  },
   "185.164.175.81:19999:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 544,
     "country": "IT",
     "proto": "shadowsocks"
   },
   "128.1.186.132:8080:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 720,
     "country": "SG",
     "proto": "shadowsocks"
   },
   "45.76.100.165:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 581,
     "country": "JP",
     "proto": "vless"
   },
   "139.162.91.182:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 613,
     "country": "JP",
     "proto": "vless"
   },
   "201.4.100.9:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 647,
     "country": "SC",
     "proto": "vless"
   },
   "196.240.125.236:8443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 661,
     "country": "NL",
     "proto": "vless"
   },
   "186.190.215.47:52014:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 687,
     "country": "CH",
     "proto": "vless"
   },
   "151.244.72.56:3444:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 705,
     "country": "DE",
     "proto": "vless"
   },
   "45.61.138.145:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 713,
     "country": "GB",
     "proto": "vless"
   },
   "195.216.168.101:9543:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 715,
     "country": "FR",
     "proto": "vless"
   },
   "185.181.61.35:8443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 723,
     "country": "NO",
     "proto": "vless"
   },
   "140.245.113.33:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 768,
     "country": "SG",
     "proto": "vless"
   },
   "144.31.130.96:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 781,
     "country": "TR",
     "proto": "vless"
   },
   "shop-2pbd.sagereef.org:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 914,
     "country": "HR",
     "proto": "vless"
   },
-  "178.212.35.198:443:vless": {
-    "score": 0.729,
-    "ok": 1,
-    "last_lat": 932,
-    "country": "IN",
-    "proto": "vless"
-  },
   "kir3.crackerbinam.org:56026:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 942,
     "country": "VN",
     "proto": "vless"
   },
   "sclass-c2.catcat321.com:20003:trojan": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 718,
     "country": "DE",
     "proto": "trojan"
   },
   "34.251.50.14:443:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 601,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "15.204.233.41:8882:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1030,
     "country": "US",
     "proto": "shadowsocks"
   },
   "82.38.31.193:8080:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1149,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "51.79.64.198:8119:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1559,
     "country": "CA",
     "proto": "shadowsocks"
   },
   "45.86.158.235:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 721,
     "country": "NL",
     "proto": "vless"
   },
   "188.114.99.137:80:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 789,
     "country": "SG",
     "proto": "vless"
   },
   "170.168.43.28:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 870,
     "country": "BG",
     "proto": "vless"
   },
   "157.228.64.73:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1037,
     "country": "AM",
     "proto": "vless"
   },
   "45.145.56.45:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1180,
     "country": "SC",
     "proto": "vless"
   },
   "db66aft.ch1.h1clayd.click:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1241,
     "country": "CH",
     "proto": "vless"
   },
   "184.174.69.147:48048:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1200,
     "country": "US",
     "proto": "shadowsocks"
   },
   "196.240.125.26:8443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 751,
     "country": "NL",
     "proto": "vless"
   },
   "c3c488t.de27.hopnode.icu:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1029,
     "country": "DE",
     "proto": "vless"
   },
   "storage-finland.peregrine-sub.net:25353:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1324,
     "country": "FI",
     "proto": "vless"
   },
   "212.192.3.113:9543:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1350,
     "country": "AE",
     "proto": "vless"
   },
   "172.64.147.239:8443:vmess": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1407,
     "country": "US",
     "proto": "vmess"
   },
   "141.98.101.182:443:shadowsocks": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1081,
     "country": "GB",
     "proto": "shadowsocks"
   },
   "82.202.180.133:443:vless": {
-    "score": 0.729,
+    "score": 0.656,
     "ok": 1,
     "last_lat": 1039,
     "country": "GB",
     "proto": "vless"
   },
   "67.220.73.178:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 60,
     "country": "US",
     "proto": "shadowsocks"
   },
   "135.148.42.13:8388:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 91,
     "country": "US",
     "proto": "shadowsocks"
   },
   "40.160.86.43:8388:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 98,
     "country": "US",
     "proto": "shadowsocks"
   },
   "38.22.17.139:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 110,
     "country": "US",
     "proto": "shadowsocks"
   },
   "45.86.51.18:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 111,
     "country": "US",
     "proto": "shadowsocks"
   },
   "38.22.17.214:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 112,
     "country": "US",
     "proto": "shadowsocks"
   },
   "185.215.132.9:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 112,
     "country": "US",
     "proto": "shadowsocks"
   },
   "15.204.247.244:443:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 113,
     "country": "US",
     "proto": "shadowsocks"
   },
   "15.204.246.107:8888:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 145,
     "country": "US",
     "proto": "shadowsocks"
   },
   "200.102.179.179:8388:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 149,
     "country": "US",
     "proto": "shadowsocks"
   },
   "193.151.160.18:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 154,
     "country": "US",
     "proto": "shadowsocks"
   },
   "149.40.57.138:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 157,
     "country": "US",
     "proto": "shadowsocks"
   },
   "169.40.42.202:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 189,
     "country": "US",
     "proto": "vless"
   },
   "198.247.124.187:23456:hysteria2": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 408,
     "country": "US",
     "proto": "hysteria2"
   },
   "146.103.102.187:443:hysteria2": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 476,
     "country": "NL",
     "proto": "hysteria2"
   },
   "38.128.66.249:1270:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 145,
     "country": "US",
     "proto": "vmess"
   },
   "51.222.136.236:8882:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 225,
     "country": "CA",
     "proto": "shadowsocks"
   },
   "172.111.36.123:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 230,
     "country": "US",
     "proto": "shadowsocks"
   },
   "79.110.53.169:8080:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 256,
     "country": "US",
     "proto": "shadowsocks"
   },
   "38.121.43.18:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 258,
     "country": "US",
     "proto": "shadowsocks"
   },
   "108.181.133.138:443:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 291,
     "country": "US",
     "proto": "shadowsocks"
   },
   "169.40.42.231:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 213,
     "country": "US",
     "proto": "vless"
   },
   "38.91.106.247:52014:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 217,
     "country": "US",
     "proto": "vless"
   },
   "38.91.101.196:52014:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 222,
     "country": "US",
     "proto": "vless"
   },
   "104.16.66.53:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 232,
     "country": "US",
     "proto": "vless"
   },
   "172.235.50.209:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 253,
     "country": "US",
     "proto": "vless"
   },
   "149.40.57.135:52014:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 260,
     "country": "US",
     "proto": "vless"
   },
   "216.167.119.178:40410:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 268,
     "country": "US",
     "proto": "vless"
   },
   "172.235.32.253:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 307,
     "country": "US",
     "proto": "vless"
   },
   "169.40.42.163:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 319,
     "country": "US",
     "proto": "vless"
   },
   "172.64.155.42:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 326,
     "country": "US",
     "proto": "vless"
   },
   "169.40.42.74:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 356,
     "country": "US",
     "proto": "vless"
   },
   "169.40.42.168:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 385,
     "country": "US",
     "proto": "vless"
   },
   "mild-wolf.nyc.boxd.sh:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 390,
     "country": "US",
     "proto": "vless"
   },
   "169.40.42.35:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 463,
     "country": "US",
     "proto": "vless"
   },
   "169.40.42.89:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 467,
     "country": "US",
     "proto": "vless"
   },
   "47.89.232.46:8443:hysteria2": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 581,
     "country": "US",
     "proto": "hysteria2"
   },
   "31.58.118.183:443:hysteria2": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 722,
     "country": "DE",
     "proto": "hysteria2"
   },
   "169.197.141.159:443:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 241,
     "country": "US",
     "proto": "vmess"
   },
   "38.91.100.16:1270:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 244,
     "country": "US",
     "proto": "vmess"
   },
   "2.56.124.160:660:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 251,
     "country": "US",
     "proto": "vmess"
   },
   "169.197.142.22:18000:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 359,
     "country": "US",
     "proto": "vmess"
   },
   "23.150.152.65:1270:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 399,
     "country": "US",
     "proto": "vmess"
   },
-  "38.22.17.89:1270:vmess": {
-    "score": 0.656,
-    "ok": 1,
-    "last_lat": 466,
-    "country": "US",
-    "proto": "vmess"
-  },
   "82.38.31.157:8080:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 379,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "82.38.31.189:8080:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 382,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "leviko-de8824.shopingggg.ir:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 383,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "193.29.139.234:8080:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 392,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "109.201.152.181:443:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 403,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "47.91.91.123:443:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 414,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "82.38.31.165:443:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 436,
     "country": "NL",
     "proto": "shadowsocks"
   },
   "23.162.152.22:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 438,
     "country": "FR",
     "proto": "shadowsocks"
   },
   "15.204.246.111:5498:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 468,
     "country": "US",
     "proto": "shadowsocks"
   },
   "qvk5au-nl.happy-cozy.com:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 529,
     "country": "NL",
     "proto": "vless"
   },
   "129.225.181.46:8443:hysteria2": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 611,
     "country": "JP",
     "proto": "hysteria2"
   },
   "169.40.42.229:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 647,
     "country": "US",
     "proto": "vless"
   },
   "tr-bur-01.theunknows.com:444:hysteria2": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 745,
     "country": "TR",
     "proto": "hysteria2"
   },
-  "152.69.231.175:50160:hysteria2": {
-    "score": 0.656,
-    "ok": 1,
-    "last_lat": 799,
-    "country": "KR",
-    "proto": "hysteria2"
-  },
   "132.226.226.189:50160:hysteria2": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 818,
     "country": "KR",
     "proto": "hysteria2"
   },
   "172.111.38.246:1270:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 444,
     "country": "US",
     "proto": "vmess"
   },
   "6eceedt.tr2.safetunn.shop:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 772,
     "country": "TR",
     "proto": "vless"
   },
   "108.181.121.170:443:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 554,
     "country": "ES",
     "proto": "shadowsocks"
   },
   "185.135.86.175:9094:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 558,
     "country": "LV",
     "proto": "shadowsocks"
   },
   "91.201.65.122:9002:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 571,
     "country": "IT",
     "proto": "shadowsocks"
   },
   "leviko-at4270.shopingggg.ir:19999:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 667,
     "country": "AT",
     "proto": "shadowsocks"
   },
   "8.209.106.54:443:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 889,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "62.210.91.10:23576:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 508,
     "country": "FR",
     "proto": "vless"
   },
   "82.118.19.153:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 548,
     "country": "DE",
     "proto": "vless"
   },
   "172.99.189.133:52014:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 581,
     "country": "FR",
     "proto": "vless"
   },
   "178.104.236.189:8455:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 607,
     "country": "DE",
     "proto": "vless"
   },
   "195.206.235.74:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 629,
     "country": "NL",
     "proto": "vless"
   },
   "45.95.169.31:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 748,
     "country": "HR",
     "proto": "vless"
   },
   "ee-tcp.h1.vpnprime.ru:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 802,
     "country": "NL",
     "proto": "vless"
   },
   "45.95.169.44:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 848,
     "country": "HR",
     "proto": "vless"
   },
   "138.124.86.230:48115:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 926,
     "country": "SE",
     "proto": "vless"
   },
   "3ac64dg.msk5.hopnode.icu:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 978,
     "country": "RU",
     "proto": "vless"
   },
   "129.146.77.248:39495:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 239,
     "country": "US",
     "proto": "vmess"
   },
   "8.216.17.86:6666:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 439,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "23.162.152.127:1270:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 542,
     "country": "FR",
     "proto": "vmess"
   },
   "62.60.217.179:7777:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 559,
     "country": "DE",
     "proto": "vmess"
   },
   "149.7.16.228:1270:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 566,
     "country": "GB",
     "proto": "vmess"
   },
-  "138.199.55.230:1270:vmess": {
-    "score": 0.656,
-    "ok": 1,
-    "last_lat": 572,
-    "country": "SE",
-    "proto": "vmess"
-  },
   "91.134.35.72:1270:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 584,
     "country": "FR",
     "proto": "vmess"
   },
-  "154.47.19.225:1270:vmess": {
-    "score": 0.656,
-    "ok": 1,
-    "last_lat": 608,
-    "country": "AT",
-    "proto": "vmess"
-  },
   "186.190.215.4:1270:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 615,
     "country": "CH",
     "proto": "vmess"
   },
   "103.14.27.207:1270:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 676,
     "country": "BR",
     "proto": "vmess"
   },
   "129.154.61.196:800:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 707,
     "country": "KR",
     "proto": "vmess"
   },
   "149.88.107.51:1270:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 812,
     "country": "SG",
     "proto": "vmess"
   },
   "172.64.145.93:443:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 1595,
     "country": "US",
     "proto": "vmess"
   },
   "64.90.20.188:8388:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 586,
     "country": "HK",
     "proto": "shadowsocks"
   },
   "130.49.189.158:43558:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 612,
     "country": "RU",
     "proto": "shadowsocks"
   },
   "177.1.187.187:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 520,
     "country": "DE",
     "proto": "vless"
   },
   "sc-thenetherlands1.09vpn.com:80:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 729,
     "country": "NL",
     "proto": "vless"
   },
   "lond-1.turbo-tunnel.com:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 1041,
     "country": "GB",
     "proto": "vless"
   },
   "154.64.249.76:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 1141,
     "country": "HK",
     "proto": "vless"
   },
   "8.211.175.236:8443:hysteria2": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 1448,
     "country": "JP",
     "proto": "hysteria2"
   },
   "194.62.97.201:443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 1483,
     "country": "ES",
     "proto": "vless"
   },
   "8.211.56.98:443:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 595,
     "country": "DE",
     "proto": "shadowsocks"
   },
   "leviko-nl3664.shopingggg.ir:8443:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 536,
     "country": "NL",
     "proto": "vless"
   },
   "95.174.68.188:14430:vless": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 1091,
     "country": "AE",
     "proto": "vless"
   },
   "leviko-sg7036.shopingggg.ir:20003:trojan": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 1482,
     "country": "DE",
     "proto": "trojan"
   },
   "192.9.250.241:443:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 651,
     "country": "CA",
     "proto": "vmess"
   },
   "38.207.142.92:3443:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 1423,
     "country": "HK",
     "proto": "shadowsocks"
   },
   "54.64.16.147:8087:shadowsocks": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 1644,
     "country": "JP",
     "proto": "shadowsocks"
   },
   "104.26.0.1:8443:vmess": {
-    "score": 0.656,
+    "score": 0.59,
     "ok": 1,
     "last_lat": 1417,
     "country": "US",
