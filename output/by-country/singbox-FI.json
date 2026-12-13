@@ -6,42 +6,63 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01",
-      "server": "fin5.starmy.store",
+      "server": "84.75.64.40",
       "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "uuid": "51413ff2-53af-4354-9423-e6e375168439",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fin5.starmy.store",
+        "server_name": "f0d6a8t.fi10.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg",
-          "short_id": "4ea7e74904da4c0f"
+          "public_key": "pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs",
+          "short_id": "e4df9a46ae4246b7"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 02",
-      "server": "fin6.starmy.store",
+      "server": "filasssa2.white-aist.com",
       "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "uuid": "455cb695-7ba2-4e31-9b18-ab5574960110",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fin6.starmy.store",
+        "server_name": "filasssa2.white-aist.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw",
-          "short_id": "a1de153fb7a7709c"
+          "public_key": "sGlaNHK8ML5XFA2XDMhnKh6fOfGQPjdP0IXQWCWKsSA",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 03",
+      "server": "storage-finland.peregrine-sub.net",
+      "server_port": 25353,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage-finland.peregrine-sub.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
+          "short_id": "664b92f5168dd1b4"
         }
       }
     },
@@ -51,7 +72,8 @@
       "outbounds": [
         "auto",
         "🇫🇮 芬兰 (Finland) 01",
-        "🇫🇮 芬兰 (Finland) 02"
+        "🇫🇮 芬兰 (Finland) 02",
+        "🇫🇮 芬兰 (Finland) 03"
       ]
     },
     {
@@ -59,7 +81,8 @@
       "tag": "auto",
       "outbounds": [
         "🇫🇮 芬兰 (Finland) 01",
-        "🇫🇮 芬兰 (Finland) 02"
+        "🇫🇮 芬兰 (Finland) 02",
+        "🇫🇮 芬兰 (Finland) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

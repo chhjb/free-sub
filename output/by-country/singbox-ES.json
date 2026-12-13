@@ -12,25 +12,20 @@
       "password": "qItG8SueYQcP"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 02",
-      "server": "179.255.176.26",
-      "server_port": 20113,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "betmenvpn.store",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY",
-          "short_id": "fcfff30694e4a94b"
-        }
-      }
+      "server": "5.188.181.201",
+      "server_port": 9005,
+      "method": "aes-256-cfb",
+      "password": "ZET59LF6DvCC8KVt"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 03",
+      "server": "5.188.181.201",
+      "server_port": 9030,
+      "method": "aes-256-cfb",
+      "password": "GeregetR8cvQHzYr"
     },
     {
       "type": "selector",
@@ -38,7 +33,8 @@
       "outbounds": [
         "auto",
         "🇪🇸 西班牙 (Spain) 01",
-        "🇪🇸 西班牙 (Spain) 02"
+        "🇪🇸 西班牙 (Spain) 02",
+        "🇪🇸 西班牙 (Spain) 03"
       ]
     },
     {
@@ -46,7 +42,8 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇸 西班牙 (Spain) 01",
-        "🇪🇸 西班牙 (Spain) 02"
+        "🇪🇸 西班牙 (Spain) 02",
+        "🇪🇸 西班牙 (Spain) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

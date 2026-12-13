@@ -5,26 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: pl5.starmy.store
+  server: 80.47.13.96
   port: 443
   udp: true
   type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  uuid: 13e7cd2e-bffd-417e-a517-f843520ee675
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8
-    short-id: 0f8671ebcdfb3d6b
-  servername: pl5.starmy.store
-  client-fingerprint: edge
+    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
+  servername: pl01.importmsk.org
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 217.30.10.44
-  port: 9076
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S2zDyyPcmZN2h8EC
-- name: 🇵🇱 波兰 (Poland) 03
   server: 45.194.66.177
   port: 443
   udp: true
@@ -34,6 +26,32 @@ proxies:
   tls: true
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 03
+  server: 152.234.239.150
+  port: 443
+  udp: true
+  type: vless
+  uuid: 37f72dc8-0cac-4cab-a820-9c911d0011f7
+  tls: true
+  servername: fenjournal.novacelestia.live
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.pl.wifi.v1
+- name: 🇵🇱 波兰 (Poland) 04
+  server: 3642abt.pl4.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  tls: true
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+    short-id: 1fd40b10222db7e5
+  servername: 3642abt.pl4.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -42,6 +60,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
   - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -50,5 +69,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
   - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
 rules:
 - MATCH,PROXIES

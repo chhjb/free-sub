@@ -5,34 +5,13 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 01",
-      "server": "fin5.starmy.store",
+      "tag": "🇺🇸 美国 (United States) 01",
+      "server": "a2c.ir",
       "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
-      "flow": "xtls-rprx-vision",
+      "uuid": "bc591bd5-3fc9-9f3e-b194-939100000004",
       "tls": {
         "enabled": true,
-        "server_name": "fin5.starmy.store",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg",
-          "short_id": "4ea7e74904da4c0f"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇴 挪威 (Norway) 02",
-      "server": "dgmhuqm87ko3p.cloudfront.net",
-      "server_port": 443,
-      "uuid": "2647a7d7-a909-44b4-a670-684620df1c3a",
-      "tls": {
-        "enabled": true,
-        "server_name": "dgmhuqm87ko3p.cloudfront.net",
+        "server_name": "flow-turbo-727.deloy10120.workers.dev",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -40,7 +19,11 @@
         }
       },
       "transport": {
-        "type": "ws"
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "flow-turbo-727.deloy10120.workers.dev"
+        }
       }
     },
     {
@@ -48,16 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 芬兰 (Finland) 01",
-        "🇳🇴 挪威 (Norway) 02"
+        "🇺🇸 美国 (United States) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 芬兰 (Finland) 01",
-        "🇳🇴 挪威 (Norway) 02"
+        "🇺🇸 美国 (United States) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

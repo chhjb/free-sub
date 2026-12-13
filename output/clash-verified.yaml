@@ -4,45 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 芬兰 (Finland) 01
-  server: fin5.starmy.store
+- name: 🇺🇸 美国 (United States) 01
+  server: a2c.ir
   port: 443
   udp: true
   type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
+  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
   tls: true
-  reality-opts:
-    public-key: R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg
-    short-id: 4ea7e74904da4c0f
-  servername: fin5.starmy.store
-  client-fingerprint: edge
-- name: 🇳🇴 挪威 (Norway) 02
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
-  tls: true
-  servername: dgmhuqm87ko3p.cloudfront.net
+  servername: flow-turbo-727.deloy10120.workers.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
+    headers:
+      Host: flow-turbo-727.deloy10120.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇮 芬兰 (Finland) 01
-  - 🇳🇴 挪威 (Norway) 02
+  - 🇺🇸 美国 (United States) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 芬兰 (Finland) 01
-  - 🇳🇴 挪威 (Norway) 02
+  - 🇺🇸 美国 (United States) 01
 rules:
 - MATCH,PROXIES
