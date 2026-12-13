@@ -2689,9 +2689,9 @@ def is_quality_node(n: dict, strict: bool = False) -> bool:
         return False
     if strict:
         # CI 在海外测通 ≠ 国内可用：收紧延迟/吞吐，减少「测活过但客户端一半挂」
-        if lat > 900:
+        if lat > 1400:
             return False
-        if spd < 120_000:  # ~120KB/s
+        if spd < 60_000:  # ~120KB/s
             return False
         if node_quality_score(n) < 30:
             return False
@@ -2774,7 +2774,7 @@ def select_premium(nodes: list, limit: int = 40, per_country: int = 5, hist: dic
     pool.sort(key=lambda x: (-cn_usability_score(x, hist), x.get("latency_ms", 99999)))
     picked, cc_count, proto_count = [], {}, {}
     soft_proto = per_proto if per_proto > 0 else max(6, limit // 3)
-    max_ss = max(4, limit // 5)  # 公共 SS 最多约 20%，国内挂率高
+    max_ss = max(8, limit // 4)  # SS 适度保留，过严会导致国内几乎无节点
     for n in pool:
         cc = (n.get("country") or "XX").upper()
         pr = (n.get("proto") or "x").lower()
@@ -2825,7 +2825,7 @@ def export_all(unique_nodes, residential, non_residential):
     export_singbox_json(all_sb, os.path.join(OUTPUT_DIR, "singbox.json"))
 
     # 1b) 精品订阅（严格质量 + 国家均衡，默认最多 80）
-    PREMIUM_N = int(os.environ.get("PREMIUM_N", os.environ.get("TOP_N", "40")))
+    PREMIUM_N = int(os.environ.get("PREMIUM_N", os.environ.get("TOP_N", "60")))
     PER_CC = int(os.environ.get("PREMIUM_PER_COUNTRY", "5"))
     top_nodes = select_premium(unique_nodes, limit=PREMIUM_N, per_country=PER_CC)
     if not top_nodes:

@@ -2,7 +2,7 @@ name: Update Subscriptions
 
 on:
   schedule:
-    - cron: '0 */4 * * *'
+    - cron: '15 */3 * * *'
   workflow_dispatch:
 
 concurrency:
@@ -34,12 +34,12 @@ jobs:
         run: python scripts/main_v2.py
         env:
           PYTHONUNBUFFERED: '1'
-          MAX_PROBE: '800'
+          MAX_PROBE: '1200'
           VERIFIED_N: '35'
-          PREMIUM_N: '40'
+          PREMIUM_N: '60'
           PREMIUM_PER_COUNTRY: '5'
           ASIA_N: '80'
-          MAX_SOURCE_URLS: '55'
+          MAX_SOURCE_URLS: '70'
           CHINA_PROBE: '1'
           CHINA_PROBE_MAX: '35'
           GP_WAIT: '10'
