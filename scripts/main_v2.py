@@ -2643,21 +2643,39 @@ def filter_china_reachable(nodes: list, max_check: int = 80) -> list:
             soft_pass.append(n)
         # 轻微限速，避免打爆匿名额度
         time.sleep(float(os.environ.get("GP_GAP", "0.6")))
+    asia = get_asia_countries()
+    def asia_modern(pool, limit=40):
+        out = []
+        for n in pool:
+            cc = (n.get("country") or "").upper()
+            pr = (n.get("proto") or "").lower()
+            if pr in ("shadowsocks", "ss"):
+                continue
+            if cc in asia and pr in ("vless", "hysteria2", "trojan"):
+                out.append(n)
+            elif pr in ("vless", "hysteria2") and float(n.get("speed_bps") or 0) >= 200_000:
+                out.append(n)
+            if len(out) >= limit:
+                break
+        return out
+
     if ok_nodes:
         print(f"[+] 海内探针通过 {len(ok_nodes)}/{len(checked)}")
+        # 探针通过太少时，用亚洲现代协议补足，避免 verified 只剩 1 个
+        if len(ok_nodes) < 15:
+            extra = asia_modern(nodes, limit=35)
+            seen = {(x.get("server"), x.get("port"), x.get("proto")) for x in ok_nodes}
+            for n in extra:
+                k = (n.get("server"), n.get("port"), n.get("proto"))
+                if k not in seen:
+                    ok_nodes.append(n)
+                    seen.add(k)
+                if len(ok_nodes) >= 30:
+                    break
+            print(f"[*] verified 补足亚洲现代协议 → {len(ok_nodes)}")
         return ok_nodes
-    # 无通过：用亚洲+非 SS 做 verified 候选
     print("[!] 海内探针无明确通过，回退亚洲现代协议候选")
-    asia = get_asia_countries()
-    fb = []
-    for n in nodes:
-        cc = (n.get("country") or "").upper()
-        pr = (n.get("proto") or "").lower()
-        if cc in asia and pr in ("vless", "hysteria2", "trojan"):
-            fb.append(n)
-        if len(fb) >= 40:
-            break
-    return fb or soft_pass[:30]
+    return asia_modern(nodes, limit=40) or soft_pass[:30]
 
 
 def is_quality_node(n: dict, strict: bool = False) -> bool:
