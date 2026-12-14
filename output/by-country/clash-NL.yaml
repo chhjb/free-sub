@@ -5,50 +5,55 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: 193.29.139.198
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 02
-  server: 45.130.254.89
-  port: 443
+  server: 171.22.183.158
+  port: 42848
   udp: true
   type: hysteria2
-  password: 559d806f-8143-441f-b785-ae61898ce88b
-  sni: nl-112-p9dt.new-wave-split.site
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: 171.22.183.158
   skip-cert-verify: true
+- name: 🇳🇱 荷兰 (Netherlands) 02
+  server: 82.38.31.187
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 82.38.31.206
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 04
-  server: 82.38.31.198
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 05
-  server: 178.83.185.156
+  server: leviko-nl1514.shopingggg.ir
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 06
-  server: 82.38.31.210
-  port: 8080
+- name: 🇳🇱 荷兰 (Netherlands) 04
+  server: 109.66.98.222
+  port: 25360
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 07
-  server: free-amsterdam-node-1.cloudwidecdn.com
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k
+    short-id: 4a32765e4de4cfc9
+  servername: bd09cbr.nl10.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 05
+  server: 109.66.98.234
+  port: 443
+  udp: true
+  type: vless
+  uuid: 80d28ffe-b740-43cf-afb5-ed81bc67ef44
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KgB6-yQIke7GAT3ff88xCnaiTRko2D3OteXtHGka4Sc
+    short-id: 880a58547b9d2908
+  servername: 0bc585t.nl14.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 06
+  server: 86.54.28.75
   port: 443
   udp: true
   type: vless
@@ -59,33 +64,68 @@ proxies:
     public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
     short-id: 1d86d17709852910
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 07
+  server: 201.51.2.139
+  port: 443
+  udp: true
+  type: vless
+  uuid: f7f9a375-c628-4cd1-9f43-c2d3309e0ff7
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Y_8zRhUBa3u3IpIkQWE0HrT62UMSzSz4D6C20VpVgVg
+    short-id: f8beab26
+  servername: ads.x5.ru
+  client-fingerprint: qq
 - name: 🇳🇱 荷兰 (Netherlands) 08
-  server: nl4.nfnpx.online
-  port: 443
+  server: sc-thenetherlands2.09vpn.com
+  port: 80
   udp: true
   type: vless
-  uuid: 7e38bd8f-c4b6-49c4-8b53-4efb7055dce5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  servername: nl4.nfnpx.online
-  client-fingerprint: firefox
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  network: ws
+  ws-opts:
+    path: /vless/
 - name: 🇳🇱 荷兰 (Netherlands) 09
-  server: 84.75.64.157
+  server: 2.59.183.167
   port: 443
   udp: true
   type: vless
-  uuid: 639beca6-8b7c-4f26-b0ea-b06148eec3ce
-  flow: xtls-rprx-vision
+  uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
   tls: true
   reality-opts:
-    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
-    short-id: 9efb5271d6c5a1c1
-  servername: 3f5607t.nl20.safetunn.shop
+    public-key: OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4
+    short-id: a1b2c3d4
+  servername: www.samsung.com
+  client-fingerprint: ''
+- name: 🇳🇱 荷兰 (Netherlands) 10
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+  servername: 76574ct.nl8.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 11
+  server: 72.56.8.47
+  port: 443
+  udp: true
+  type: vless
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  tls: true
+  servername: frame47.northcreek.top
+  skip-cert-verify: false
   client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/frame/f47-nl
+    headers:
+      Host: frame47.northcreek.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,6 +140,8 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 07
   - 🇳🇱 荷兰 (Netherlands) 08
   - 🇳🇱 荷兰 (Netherlands) 09
+  - 🇳🇱 荷兰 (Netherlands) 10
+  - 🇳🇱 荷兰 (Netherlands) 11
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -114,5 +156,7 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 07
   - 🇳🇱 荷兰 (Netherlands) 08
   - 🇳🇱 荷兰 (Netherlands) 09
+  - 🇳🇱 荷兰 (Netherlands) 10
+  - 🇳🇱 荷兰 (Netherlands) 11
 rules:
 - MATCH,PROXIES

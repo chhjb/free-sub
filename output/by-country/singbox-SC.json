@@ -5,43 +5,43 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 01",
-      "server": "fin4.starmy.store",
-      "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 01",
+      "server": "169.40.37.218",
+      "server_port": 25330,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fin4.starmy.store",
+        "server_name": "35752dr.es1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "wzvSZSUinIr5O9B18dCSOV6KhUOWUMSpLlRJ7rriVHM",
-          "short_id": "babd90fce6c4baae"
+          "public_key": "-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8",
+          "short_id": "d5ecb7f638c7d229"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 02",
-      "server": "84.75.64.40",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 02",
+      "server": "196.242.3.52",
       "server_port": 443,
-      "uuid": "51413ff2-53af-4354-9423-e6e375168439",
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "f0d6a8t.fi10.hopnode.icu",
+        "server_name": "da1c91t.es2.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs",
-          "short_id": "e4df9a46ae4246b7"
+          "public_key": "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ",
+          "short_id": "495b02e4ce9bacd3"
         }
       }
     },
@@ -50,16 +50,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 芬兰 (Finland) 01",
-        "🇫🇮 芬兰 (Finland) 02"
+        "🇸🇨 塞舌尔 (Seychelles) 01",
+        "🇸🇨 塞舌尔 (Seychelles) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 芬兰 (Finland) 01",
-        "🇫🇮 芬兰 (Finland) 02"
+        "🇸🇨 塞舌尔 (Seychelles) 01",
+        "🇸🇨 塞舌尔 (Seychelles) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

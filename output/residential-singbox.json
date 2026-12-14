@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇱 AL 01",
-      "server": "151.123.187.193",
-      "server_port": 443,
-      "uuid": "13e7cd2e-bffd-417e-a517-f843520ee675",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽)",
+      "server": "66.132.239.9",
+      "server_port": 1443,
+      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "al03.importmsk.org",
+        "server_name": "v1-dy.ixigua.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ",
-          "short_id": ""
+          "public_key": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4",
+          "short_id": "c0056ef5"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01"
+        "🇺🇸 美国 (United States) 01 (家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01"
+        "🇺🇸 美国 (United States) 01 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

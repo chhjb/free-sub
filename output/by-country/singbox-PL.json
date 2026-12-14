@@ -7,28 +7,74 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01",
       "server": "217.30.10.44",
-      "server_port": 9095,
+      "server_port": 9042,
       "method": "aes-256-cfb",
-      "password": "N7j3pdTYkKmsy8CR"
+      "password": "S7KwUu7yBy58S3Ga"
     },
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "152.234.239.150",
+      "server": "pol.milas.top",
       "server_port": 443,
-      "uuid": "37f72dc8-0cac-4cab-a820-9c911d0011f7",
+      "uuid": "c1f0c792-b2d8-49f0-a56f-a8a304f2bfa6",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fenjournal.novacelestia.live",
-        "insecure": false,
+        "server_name": "pol.milas.top",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 03",
+      "server": "ru.sosun4ik.top",
+      "server_port": 443,
+      "uuid": "c8b7b627-d869-4e67-bc88-02eccec19724",
+      "tls": {
+        "enabled": true,
+        "server_name": "ru.sosun4ik.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ySyX4Mm_BgyhABKADbeP9EW9-CyNGBL_QkTfMWqrlSo",
+          "short_id": "36481eb5da1aa49b"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "glush.pl.wifi.v1"
+        "service_name": "grpc-matryoshka-rufi"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 04",
+      "server": "pl3.omgcloud.ru",
+      "server_port": 443,
+      "uuid": "7f595d0e-3400-40f3-b375-75dc9bc23f73",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl3.omgcloud.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM",
+          "short_id": ""
+        }
       }
     },
     {
@@ -37,7 +83,9 @@
       "outbounds": [
         "auto",
         "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇵🇱 波兰 (Poland) 02",
+        "🇵🇱 波兰 (Poland) 03",
+        "🇵🇱 波兰 (Poland) 04"
       ]
     },
     {
@@ -45,7 +93,9 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇵🇱 波兰 (Poland) 02",
+        "🇵🇱 波兰 (Poland) 03",
+        "🇵🇱 波兰 (Poland) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

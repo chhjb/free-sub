@@ -5,110 +5,105 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: 54.154.184.35
+  server: 54.247.223.133
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - name: 🇩🇪 德国 (Germany) 02
-  server: 3.252.125.160
+  server: 54.217.5.171
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - name: 🇩🇪 德国 (Germany) 03
-  server: 35.177.221.187
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: 🇩🇪 德国 (Germany) 04
   server: 13.37.225.213
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- name: 🇩🇪 德国 (Germany) 04
+  server: 9.247.23.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 05
-  server: 13.39.242.163
+  server: 9.247.23.209
   port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 06
-  server: 34.245.34.67
+  server: 82.118.19.153
   port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  type: vless
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+  servername: www.cloudflare.com
+  client-fingerprint: ''
 - name: 🇩🇪 德国 (Germany) 07
-  server: 217.217.222.230
-  port: 20003
-  udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 08
-  server: mojigr.fusetea.ir
-  port: 1202
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
-- name: 🇩🇪 德国 (Germany) 09
-  server: 146.70.20.147
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇩🇪 德国 (Germany) 10
-  server: 80.253.251.2
-  port: 1080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
-- name: 🇩🇪 德国 (Germany) 11
-  server: 185.125.50.21
+  server: 194.87.227.156
   port: 2053
   udp: true
   type: vless
   uuid: fbe22815-0718-4eae-816f-e91c67d15b54
   flow: xtls-rprx-vision
   tls: true
-  servername: 185.125.50.21
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 12
-  server: 159.200.231.22
+  servername: 194.87.227.156
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 08
+  server: ci.cloudof1.ir
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 6a1706a3-8e0d-40cc-ace9-377428207b71
+- name: 🇩🇪 德国 (Germany) 09
+  server: brookhaven.moltex.click
   port: 443
   udp: true
   type: vless
-  uuid: 13e7cd2e-bffd-417e-a517-f843520ee675
-  flow: xtls-rprx-vision
+  uuid: 55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8
   tls: true
-  reality-opts:
-    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
-  servername: de01.importmsk.org
+  servername: brookhaven.moltex.click
+  skip-cert-verify: false
   client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 13
-  server: 91.107.246.183
-  port: 443
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.wifi.v1
+- name: 🇩🇪 德国 (Germany) 10
+  server: 62.60.217.179
+  port: 7777
   udp: true
-  type: vless
-  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
+  type: vmess
+  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
-    path: /
-- name: 🇩🇪 德国 (Germany) 14
-  server: 193.108.117.61
+    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
+- name: 🇩🇪 德国 (Germany) 11
+  server: 193.108.119.87
   port: 1270
   udp: true
   type: vmess
@@ -118,41 +113,37 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 15
-  server: de-smart.rehan-iogsar.ir
-  port: 4680
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: 1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==
-- name: 🇩🇪 德国 (Germany) 16
-  server: 2.31.216.133
-  port: 2083
+- name: 🇩🇪 德国 (Germany) 12
+  server: ov-germany1.09vpn.com
+  port: 80
   udp: true
   type: vless
-  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY
-    short-id: e17a4b39c5853660
-  servername: tgju.org
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 17
-  server: journal14.pocketfern.top
+  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: OV-Germany1.09vpn.com
+- name: 🇩🇪 德国 (Germany) 13
+  server: gm4.omgcloud.ru
   port: 443
   udp: true
   type: vless
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
+  uuid: 7f595d0e-3400-40f3-b375-75dc9bc23f73
+  flow: xtls-rprx-vision
   tls: true
-  servername: journal14.pocketfern.top
-  skip-cert-verify: false
+  reality-opts:
+    public-key: esEeATk4ISYOZHzKEzrUrpw1HKGnrhrC1GTx_OL5zCs
+  servername: gm4.omgcloud.ru
   client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /api/editions/j14-de
-    headers:
-      Host: journal14.pocketfern.top
+- name: 🇩🇪 德国 (Germany) 14
+  server: 45.129.228.124
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -172,9 +163,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 12
   - 🇩🇪 德国 (Germany) 13
   - 🇩🇪 德国 (Germany) 14
-  - 🇩🇪 德国 (Germany) 15
-  - 🇩🇪 德国 (Germany) 16
-  - 🇩🇪 德国 (Germany) 17
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -194,8 +182,5 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 12
   - 🇩🇪 德国 (Germany) 13
   - 🇩🇪 德国 (Germany) 14
-  - 🇩🇪 德国 (Germany) 15
-  - 🇩🇪 德国 (Germany) 16
-  - 🇩🇪 德国 (Germany) 17
 rules:
 - MATCH,PROXIES
