@@ -5,43 +5,36 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01
-  server: ustv.hkdsync.com
-  port: 2083
+  server: us-vlh.w-mebel.pro
+  port: 443
   udp: true
-  type: vless
-  uuid: 1d7177e4-bd16-455e-888d-3ae272ddf52a
-  tls: true
-  servername: us-dl2.fileuscloud.xyz
+  type: hysteria2
+  password: f5d3b0f1-3b46-4d59-ba42-21de9c4b5171
+  sni: hy-us-102-154.w-mebel.pro
   skip-cert-verify: false
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /uslag
-    headers:
-      Host: us-dl2.fileuscloud.xyz
-- name: 🇺🇸 美国 (United States) 02
-  server: 154.40.137.87
+- name: 🇯🇵 日本 (Japan) 02
+  server: 116.206.93.33
   port: 443
   udp: true
   type: vless
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-    short-id: 93923204863bd5bd
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
   servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇺🇸 美国 (United States) 03
-  server: 172.236.241.130
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 03
+  server: 45.76.100.165
   port: 443
   udp: true
   type: vless
-  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
   tls: true
   reality-opts:
-    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
-    short-id: 51ecfe9e
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -49,29 +42,48 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇮🇱 以色列 (Israel) 04
-  server: 185.95.231.156
+- name: 🇯🇵 日本 (Japan) 04
+  server: 45.63.127.213
   port: 443
   udp: true
   type: vless
-  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
-  flow: xtls-rprx-vision
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
   tls: true
   reality-opts:
-    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
-    short-id: a3a578ab
-  servername: www.apple.com
-  client-fingerprint: random
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
 - name: 🇯🇵 日本 (Japan) 05
-  server: 139.162.91.247
+  server: 139.162.91.235
   port: 443
   udp: true
   type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
   tls: true
   reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇯🇵 日本 (Japan) 06
+  server: 139.162.91.182
+  port: 443
+  udp: true
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -79,29 +91,16 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 06
-  server: 38.125.120.177
+- name: 🇺🇸 美国 (United States) 07
+  server: 172.235.50.209
   port: 443
   udp: true
   type: vless
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-  flow: xtls-rprx-vision
+  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
   tls: true
   reality-opts:
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 07
-  server: 139.162.91.137
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  tls: true
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
+    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
+    short-id: 0c2ca327
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -110,105 +109,22 @@ proxies:
     headers:
       Host: itunes.apple.com
 - name: 🇺🇸 美国 (United States) 08
-  server: 172.233.129.172
+  server: 172.235.51.71
   port: 443
   udp: true
   type: vless
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
   tls: true
   reality-opts:
-    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-    short-id: 5818adc3
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
-- name: 🇪🇸 西班牙 (Spain) 09
-  server: 83.147.18.3
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
-    short-id: fd8cf7e1173f0edb
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 10
-  server: pol.milas.top
-  port: 443
-  udp: true
-  type: vless
-  uuid: c1f0c792-b2d8-49f0-a56f-a8a304f2bfa6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: pol.milas.top
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 11
-  server: 9.247.23.209
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 12
-  server: 86.54.28.75
-  port: 443
-  udp: true
-  type: vless
-  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
-    short-id: 1d86d17709852910
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 13
-  server: edge.bookmai.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: edge
-- name: 🇫🇷 法国 (France) 14
-  server: 54.37.136.194
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 9958519e-fd0b-4e73-8169-68d807f35c69
-  tls: true
-  reality-opts:
-    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
-    short-id: c11f8da39d01266b
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 15
-  server: 8.211.175.236
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  sni: 8.211.175.236
-  skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 16
-  server: 172.99.189.133
+- name: 🇺🇸 美国 (United States) 09
+  server: 38.83.114.83
   port: 52014
   udp: true
   type: vless
@@ -219,107 +135,111 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 17
-  server: 82.118.19.153
-  port: 443
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 10
+  server: 176.122.158.11
+  port: 2087
   udp: true
   type: vless
-  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+  uuid: 154c54e0-028d-4c8a-9512-7ad1588cce2a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
-    short-id: 670ed9f350bd8ee0
+    public-key: dV6-Xn1FCpiYvbJ1o79HjMr0IJg29xacSQcaD4jeKAM
+    short-id: f8d85e1a92219c3c
   servername: www.cloudflare.com
-  client-fingerprint: ''
-- name: 🇳🇱 荷兰 (Netherlands) 18
-  server: 109.66.98.222
-  port: 25360
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 11
+  server: 46.250.250.149
+  port: 2053
   udp: true
   type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
   tls: true
   reality-opts:
-    public-key: pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k
-    short-id: 4a32765e4de4cfc9
-  servername: bd09cbr.nl10.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 19
-  server: 109.66.98.234
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 12
+  server: leviko-nl5658.shopingggg.ir
   port: 443
   udp: true
   type: vless
-  uuid: 80d28ffe-b740-43cf-afb5-ed81bc67ef44
+  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: KgB6-yQIke7GAT3ff88xCnaiTRko2D3OteXtHGka4Sc
-    short-id: 880a58547b9d2908
-  servername: 0bc585t.nl14.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 20
-  server: 138.124.86.230
-  port: 48115
+    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
+    short-id: 1d86d17709852910
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇳🇱 荷兰 (Netherlands) 13
+  server: 171.22.183.158
+  port: 42848
+  udp: true
+  type: hysteria2
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: 171.22.183.158
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 14
+  server: 165.231.104.218
+  port: 8443
   udp: true
   type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  uuid: 6ce3e17c-4be9-4932-8941-78c72fc6061a
+  flow: xtls-rprx-vision
   tls: true
-  servername: 138-124-86-230.sslip.io
+  servername: admin.adhara.gripe
   skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 15
+  server: 128.254.186.38
+  port: 13337
+  udp: true
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01
-  - 🇺🇸 美国 (United States) 02
-  - 🇺🇸 美国 (United States) 03
-  - 🇮🇱 以色列 (Israel) 04
+  - 🇯🇵 日本 (Japan) 02
+  - 🇯🇵 日本 (Japan) 03
+  - 🇯🇵 日本 (Japan) 04
   - 🇯🇵 日本 (Japan) 05
-  - 🇺🇸 美国 (United States) 06
-  - 🇯🇵 日本 (Japan) 07
+  - 🇯🇵 日本 (Japan) 06
+  - 🇺🇸 美国 (United States) 07
   - 🇺🇸 美国 (United States) 08
-  - 🇪🇸 西班牙 (Spain) 09
-  - 🇵🇱 波兰 (Poland) 10
-  - 🇩🇪 德国 (Germany) 11
+  - 🇺🇸 美国 (United States) 09
+  - 🇺🇸 美国 (United States) 10
+  - 🇬🇧 英国 (United Kingdom) 11
   - 🇳🇱 荷兰 (Netherlands) 12
-  - 🇫🇷 法国 (France) 13
-  - 🇫🇷 法国 (France) 14
-  - 🇯🇵 日本 (Japan) 15
-  - 🇫🇷 法国 (France) 16
-  - 🇩🇪 德国 (Germany) 17
-  - 🇳🇱 荷兰 (Netherlands) 18
-  - 🇳🇱 荷兰 (Netherlands) 19
-  - 🇸🇪 瑞典 (Sweden) 20
+  - 🇳🇱 荷兰 (Netherlands) 13
+  - 🇳🇱 荷兰 (Netherlands) 14
+  - 🇬🇧 英国 (United Kingdom) 15
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01
-  - 🇺🇸 美国 (United States) 02
-  - 🇺🇸 美国 (United States) 03
-  - 🇮🇱 以色列 (Israel) 04
+  - 🇯🇵 日本 (Japan) 02
+  - 🇯🇵 日本 (Japan) 03
+  - 🇯🇵 日本 (Japan) 04
   - 🇯🇵 日本 (Japan) 05
-  - 🇺🇸 美国 (United States) 06
-  - 🇯🇵 日本 (Japan) 07
+  - 🇯🇵 日本 (Japan) 06
+  - 🇺🇸 美国 (United States) 07
   - 🇺🇸 美国 (United States) 08
-  - 🇪🇸 西班牙 (Spain) 09
-  - 🇵🇱 波兰 (Poland) 10
-  - 🇩🇪 德国 (Germany) 11
+  - 🇺🇸 美国 (United States) 09
+  - 🇺🇸 美国 (United States) 10
+  - 🇬🇧 英国 (United Kingdom) 11
   - 🇳🇱 荷兰 (Netherlands) 12
-  - 🇫🇷 法国 (France) 13
-  - 🇫🇷 法国 (France) 14
-  - 🇯🇵 日本 (Japan) 15
-  - 🇫🇷 法国 (France) 16
-  - 🇩🇪 德国 (Germany) 17
-  - 🇳🇱 荷兰 (Netherlands) 18
-  - 🇳🇱 荷兰 (Netherlands) 19
-  - 🇸🇪 瑞典 (Sweden) 20
+  - 🇳🇱 荷兰 (Netherlands) 13
+  - 🇳🇱 荷兰 (Netherlands) 14
+  - 🇬🇧 英国 (United Kingdom) 15
 rules:
 - MATCH,PROXIES

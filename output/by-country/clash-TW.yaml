@@ -10,19 +10,36 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
+  sni: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 02
+  server: 118.166.9.114
+  port: 443
+  udp: true
+  type: vless
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  tls: true
+  servername: senflarelink-node-572hnr.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-572hnr.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01
+  - 🇹🇼 中国台湾 (Taiwan) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01
+  - 🇹🇼 中国台湾 (Taiwan) 02
 rules:
 - MATCH,PROXIES

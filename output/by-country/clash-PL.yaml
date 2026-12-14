@@ -6,51 +6,45 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
   server: 217.30.10.44
-  port: 9042
+  port: 9063
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
+  password: aQqJbtwFGcCCaeL3
 - name: 🇵🇱 波兰 (Poland) 02
-  server: pol.milas.top
+  server: 151.115.101.142
   port: 443
   udp: true
-  type: vless
-  uuid: c1f0c792-b2d8-49f0-a56f-a8a304f2bfa6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: pol.milas.top
-  client-fingerprint: firefox
+  type: trojan
+  password: GpypB9ZZPsMGwZaVaP1wSTrW8d6jRtN1
+  sni: 151.115.101.142
+  skip-cert-verify: true
 - name: 🇵🇱 波兰 (Poland) 03
-  server: ru.sosun4ik.top
-  port: 443
+  server: 45.198.0.190
+  port: 2224
   udp: true
   type: vless
-  uuid: c8b7b627-d869-4e67-bc88-02eccec19724
-  tls: true
-  reality-opts:
-    public-key: ySyX4Mm_BgyhABKADbeP9EW9-CyNGBL_QkTfMWqrlSo
-    short-id: 36481eb5da1aa49b
-  servername: ru.sosun4ik.top
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-matryoshka-rufi
-- name: 🇵🇱 波兰 (Poland) 04
-  server: pl3.omgcloud.ru
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7f595d0e-3400-40f3-b375-75dc9bc23f73
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
-  servername: pl3.omgcloud.ru
-  client-fingerprint: edge
+    public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
+    short-id: cd
+  servername: www.nvidia.com
+  client-fingerprint: randomized
+- name: 🇵🇱 波兰 (Poland) 04
+  server: 109.66.98.2
+  port: 443
+  udp: true
+  type: vless
+  uuid: b8184434-4881-4b5a-92d0-f4852adea08f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
+    short-id: ade1cf236f098397
+  servername: 6a64d6t.pl1.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
