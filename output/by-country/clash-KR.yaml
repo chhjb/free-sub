@@ -5,21 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01
-  server: 3.38.108.70
-  port: 443
+  server: 152.67.200.82
+  port: 50160
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: speedtest.tinkoff.ru
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 02
-  server: 152.69.226.63
-  port: 25555
+  server: 161.118.136.62
+  port: 23620
   udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
     path: /
+    headers:
+      Host: 161.118.136.62
 proxy-groups:
 - name: PROXIES
   type: select

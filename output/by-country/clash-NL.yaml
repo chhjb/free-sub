@@ -5,110 +5,85 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: 171.22.183.158
-  port: 42848
-  udp: true
-  type: hysteria2
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  sni: 171.22.183.158
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 02
-  server: 51.15.16.68
-  port: 8444
-  udp: true
-  type: hysteria2
-  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: HVD1C0uyo38mMz8B
-- name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 82.38.31.201
+  server: 82.38.31.49
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 荷兰 (Netherlands) 02
+  server: 165.231.104.220
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 6242f4db-8206-42c5-b123-cd52e438d078
+  flow: xtls-rprx-vision
+  tls: true
+  servername: admin.adhara.gripe
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 03
+  server: 196.240.125.197
+  port: 8443
+  udp: true
+  type: vless
+  uuid: ec4d4019-f8a4-4507-9f23-7abbdacfde6d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: admin.adhara.gripe
+  skip-cert-verify: false
+  client-fingerprint: firefox
 - name: 🇳🇱 荷兰 (Netherlands) 04
-  server: 82.38.31.39
+  server: leviko-nl1514.shopingggg.ir
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇳🇱 荷兰 (Netherlands) 05
-  server: leviko-nl4754.shopingggg.ir
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 06
-  server: 178.83.185.156
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 07
-  server: leviko-nl5658.shopingggg.ir
+  server: 164.37.224.51
   port: 443
   udp: true
   type: vless
-  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 06
+  server: 31.59.197.10
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
-    short-id: 1d86d17709852910
-  servername: www.apple.com
-  client-fingerprint: random
-- name: 🇳🇱 荷兰 (Netherlands) 08
-  server: 165.231.104.218
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 6ce3e17c-4be9-4932-8941-78c72fc6061a
-  flow: xtls-rprx-vision
-  tls: true
-  servername: admin.adhara.gripe
-  skip-cert-verify: false
+    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
+    short-id: 4fa44664f6a566d3
+  servername: nld.milas.click
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 09
-  server: 188.166.81.135
-  port: 1270
+- name: 🇳🇱 荷兰 (Netherlands) 07
+  server: 82.38.31.205
+  port: 8080
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 10
-  server: 163.172.214.188
-  port: 80
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 08
+  server: 55661dt.nl15.fenwould.pics
+  port: 443
   udp: true
   type: vless
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: sc-thenetherlands1.09vpn.com
-- name: 🇳🇱 荷兰 (Netherlands) 11
-  server: 80.173.69.130
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 62deeb41-1e34-49e7-9b95-a06f31adce47
-  flow: xtls-rprx-vision
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   tls: true
   reality-opts:
-    public-key: 1SCVqx_7s9OAUBQwBXNpLkHsUuCz88hbdYdXdVIp5GE
-    short-id: a294e6ef57920b32
-  servername: www.google.com
-  client-fingerprint: qq
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl15.fenwould.pics
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -122,9 +97,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 06
   - 🇳🇱 荷兰 (Netherlands) 07
   - 🇳🇱 荷兰 (Netherlands) 08
-  - 🇳🇱 荷兰 (Netherlands) 09
-  - 🇳🇱 荷兰 (Netherlands) 10
-  - 🇳🇱 荷兰 (Netherlands) 11
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -138,8 +110,5 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 06
   - 🇳🇱 荷兰 (Netherlands) 07
   - 🇳🇱 荷兰 (Netherlands) 08
-  - 🇳🇱 荷兰 (Netherlands) 09
-  - 🇳🇱 荷兰 (Netherlands) 10
-  - 🇳🇱 荷兰 (Netherlands) 11
 rules:
 - MATCH,PROXIES
