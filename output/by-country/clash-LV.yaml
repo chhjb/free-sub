@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇪 瑞典 (Sweden) 01
-  server: 138.199.55.246
+- name: 🇱🇻 拉脱维亚 (Latvia) 01
+  server: 87.82.206.16
   port: 52014
   udp: true
   type: vless
@@ -16,9 +16,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: edge
-- name: 🇸🇪 瑞典 (Sweden) 02
-  server: 151.247.88.8
+  client-fingerprint: random
+- name: 🇱🇻 拉脱维亚 (Latvia) 02
+  server: 87.82.206.17
   port: 1270
   udp: true
   type: vmess
@@ -28,34 +28,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 03
-  server: 109.66.98.59
-  port: 443
-  udp: true
-  type: vless
-  uuid: e9ba22e6-6a65-404a-a117-7a512332506e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
-    short-id: 174f04d72624a174
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇪 瑞典 (Sweden) 01
-  - 🇸🇪 瑞典 (Sweden) 02
-  - 🇸🇪 瑞典 (Sweden) 03
+  - 🇱🇻 拉脱维亚 (Latvia) 01
+  - 🇱🇻 拉脱维亚 (Latvia) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇪 瑞典 (Sweden) 01
-  - 🇸🇪 瑞典 (Sweden) 02
-  - 🇸🇪 瑞典 (Sweden) 03
+  - 🇱🇻 拉脱维亚 (Latvia) 01
+  - 🇱🇻 拉脱维亚 (Latvia) 02
 rules:
 - MATCH,PROXIES

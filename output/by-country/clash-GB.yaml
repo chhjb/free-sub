@@ -5,20 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01
-  server: 128.254.186.213
-  port: 13337
-  udp: true
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: 'off'
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 02
-  server: 146.70.61.37
-  port: 8080
+  server: 38.114.120.221
+  port: 19999
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 02
+  server: lnd.onlysima.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7fea49de-12e9-4a44-adf9-a3ada7ad0cfb
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4
+  servername: lnd.onlysima.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
