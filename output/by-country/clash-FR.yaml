@@ -1,0 +1,60 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇫🇷 法国 (France) 01
+  server: 162.19.82.57
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 02
+  server: 82.25.63.64
+  port: 443
+  udp: true
+  type: vless
+  uuid: 035751c7-260e-5884-aba8-9f50273e0830
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jgDs6wm8w5FODCzLSawgKBkHSAyqUIf_mlKtOcij7zk
+    short-id: b08d1e33
+  servername: www.univ-amu.fr
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 03
+  server: 467753211adhhd26433.panlora.ir
+  port: 3390
+  udp: true
+  type: vless
+  uuid: 1cb82b51-4949-4f59-93b7-d51052454c9a
+  tls: true
+  reality-opts:
+    public-key: UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE
+    short-id: 9791feaccc1ca4d8
+  servername: www.hetzner.com
+  client-fingerprint: chrome
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇫🇷 法国 (France) 01
+  - 🇫🇷 法国 (France) 02
+  - 🇫🇷 法国 (France) 03
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇫🇷 法国 (France) 01
+  - 🇫🇷 法国 (France) 02
+  - 🇫🇷 法国 (France) 03
+rules:
+- MATCH,PROXIES

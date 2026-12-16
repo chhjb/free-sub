@@ -5,12 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: 15.237.187.247
-  port: 443
+  server: 158.173.140.209
+  port: 19999
   udp: true
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 02
   server: 176.34.148.10
   port: 443
@@ -19,135 +19,68 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - name: 🇩🇪 德国 (Germany) 03
-  server: 54.154.253.88
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 04
-  server: 3.10.223.250
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: 🇩🇪 德国 (Germany) 05
-  server: 217.217.222.230
-  port: 20003
-  udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 06
   server: 54.247.227.7
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 07
-  server: 52.30.25.48
-  port: 443
+- name: 🇩🇪 德国 (Germany) 04
+  server: 82.153.62.88
+  port: 52014
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 08
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇩🇪 德国 (Germany) 05
+  server: 82.153.62.115
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 06
   server: 13.38.76.129
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-- name: 🇩🇪 德国 (Germany) 09
-  server: 31.76.249.241
+- name: 🇩🇪 德国 (Germany) 07
+  server: 18.169.157.160
   port: 443
   udp: true
-  type: vless
-  uuid: 99da6992-4484-415b-b46f-6fd93b802bb6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
-    short-id: 4fa44664f6a566d3
-  servername: grr.milas.click
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 10
-  server: 31.172.71.141
-  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: 🇩🇪 德国 (Germany) 08
+  server: 140.225.209.132
+  port: 2083
   udp: true
   type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  flow: xtls-rprx-vision
+  uuid: 19f38aea-430c-4cb8-a446-9de155c2713d
   tls: true
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  servername: anytype.io
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 11
-  server: 93.152.211.149
-  port: 443
-  udp: true
-  type: vless
-  uuid: 035751c7-260e-5884-aba8-9f50273e0830
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: kgngbzTtv6RbWXRn8xlSZNkx6HUw-u1wbSXl8VF0ZyA
-    short-id: 665d61a5
-  servername: www.uni-goettingen.de
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 12
-  server: 217.60.190.121
-  port: 443
-  udp: true
-  type: vless
-  uuid: dea35e3c-ab1d-4ee5-af95-65777d393149
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
-    short-id: e496f788cd4b7402
-  servername: de.srv.hiddenmedia.pw
-  client-fingerprint: qq
-- name: 🇩🇪 德国 (Germany) 13
-  server: 217.60.190.137
-  port: 443
-  udp: true
-  type: vless
-  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
-  servername: gm.omgcloud.ru
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 14
-  server: gmb.khinikadze.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE
-  servername: gmb.khinikadze.com
-  client-fingerprint: ''
-- name: 🇩🇪 德国 (Germany) 15
-  server: 194.87.227.156
-  port: 2053
-  udp: true
-  type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 194.87.227.156
+  servername: speedtestmark.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 16
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: speedtestmark.com
+- name: 🇩🇪 德国 (Germany) 09
   server: brookhaven.moltex.click
   port: 443
   udp: true
@@ -160,57 +93,46 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: glush.wifi.v1
-- name: 🇩🇪 德国 (Germany) 17
-  server: 172.104.231.229
+- name: 🇩🇪 德国 (Germany) 10
+  server: 172.104.159.28
   port: 443
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: xALPnQ4lrtg4dyGGhgP9eReyi9BsT18UjGQckcg1RkM=
-- name: 🇩🇪 德国 (Germany) 18
-  server: ci.cloudof1.ir
-  port: 2053
+  cipher: xchacha20-ietf-poly1305
+  password: boj52l1lkjwgvr0vsjsi0wydsiwjoip
+- name: 🇩🇪 德国 (Germany) 11
+  server: 91.107.169.224
+  port: 80
   udp: true
-  type: vless
-  uuid: 870b0f3f-fb1b-400c-98e9-49a5ea0e9188
-- name: 🇩🇪 德国 (Germany) 19
-  server: hhhhh.apruxdomain.lol
+  type: vmess
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  alterId: 0
+  cipher: auto
+  network: httpupgrade
+- name: 🇩🇪 德国 (Germany) 12
+  server: 178.208.178.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 13
+  server: vellum.filnex.baby
   port: 443
   udp: true
   type: vless
-  uuid: c4512a04-c2db-4996-bcb5-9fab168c348a
-  flow: xtls-rprx-vision
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
   tls: true
-  reality-opts:
-    public-key: sh1Y8SZ3DlOjWzho6BarJ8xTfBeSTSZnyrlYdl6APFk
-    short-id: 3f0f2f4e
-  servername: hhhhh.apruxdomain.lol
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 20
-  server: leviko-de6323.shopingggg.ir
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  servername: www.asus.com
+  servername: rookery.moltex.click
+  skip-cert-verify: false
   client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 21
-  server: 138.124.61.93
-  port: 443
-  udp: true
-  type: vless
-  uuid: fdd16d2f-df34-4c0c-87bc-2e49b5c1de1c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: esEeATk4ISYOZHzKEzrUrpw1HKGnrhrC1GTx_OL5zCs
-  servername: gm4.omgcloud.ru
-  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de3.v1
 proxy-groups:
 - name: PROXIES
   type: select
@@ -229,14 +151,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 11
   - 🇩🇪 德国 (Germany) 12
   - 🇩🇪 德国 (Germany) 13
-  - 🇩🇪 德国 (Germany) 14
-  - 🇩🇪 德国 (Germany) 15
-  - 🇩🇪 德国 (Germany) 16
-  - 🇩🇪 德国 (Germany) 17
-  - 🇩🇪 德国 (Germany) 18
-  - 🇩🇪 德国 (Germany) 19
-  - 🇩🇪 德国 (Germany) 20
-  - 🇩🇪 德国 (Germany) 21
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -255,13 +169,5 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 11
   - 🇩🇪 德国 (Germany) 12
   - 🇩🇪 德国 (Germany) 13
-  - 🇩🇪 德国 (Germany) 14
-  - 🇩🇪 德国 (Germany) 15
-  - 🇩🇪 德国 (Germany) 16
-  - 🇩🇪 德国 (Germany) 17
-  - 🇩🇪 德国 (Germany) 18
-  - 🇩🇪 德国 (Germany) 19
-  - 🇩🇪 德国 (Germany) 20
-  - 🇩🇪 德国 (Germany) 21
 rules:
 - MATCH,PROXIES

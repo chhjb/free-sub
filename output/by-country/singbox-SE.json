@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 01",
-      "server": "87.82.206.16",
+      "tag": "🇸🇪 瑞典 (Sweden) 01",
+      "server": "62.93.166.132",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -25,16 +25,23 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 02",
-      "server": "87.82.206.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 02",
+      "server": "85.117.240.159",
+      "server_port": 443,
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+          "short_id": "5d790b096b251cd7"
+        }
       }
     },
     {
@@ -42,16 +49,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 拉脱维亚 (Latvia) 01",
-        "🇱🇻 拉脱维亚 (Latvia) 02"
+        "🇸🇪 瑞典 (Sweden) 01",
+        "🇸🇪 瑞典 (Sweden) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 拉脱维亚 (Latvia) 01",
-        "🇱🇻 拉脱维亚 (Latvia) 02"
+        "🇸🇪 瑞典 (Sweden) 01",
+        "🇸🇪 瑞典 (Sweden) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,6 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
+  server: 144.31.171.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 02
+  server: 82.40.62.137
+  port: 8443
+  udp: true
+  type: vless
+  uuid: d7111544-b755-5ee9-9e1e-97faf99bc6a0
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A
+    short-id: 52c92aac1925af3b
+  servername: pl.illusion-vpn.ru
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 03
   server: 31.59.159.31
   port: 443
   udp: true
@@ -17,30 +42,32 @@ proxies:
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 02
-  server: 2.27.255.205
-  port: 9443
+- name: 🇵🇱 波兰 (Poland) 04
+  server: 31.59.159.28
+  port: 443
   udp: true
   type: vless
-  uuid: f3e57f3e-5d15-4b81-92ce-6caa011e28d8
-  flow: xtls-rprx-vision
-  tls: true
-  servername: stonearchive.makhkets.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 03
-  server: 45.198.0.190
-  port: 2224
-  udp: true
-  type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  uuid: a341fa62-790d-47d5-919d-33d7c183b9a1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
-    short-id: cd
-  servername: www.nvidia.com
-  client-fingerprint: chrome
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 05
+  server: 31.59.159.24
+  port: 443
+  udp: true
+  type: vless
+  uuid: f9817ce9-0df4-4440-b58f-62349e0a2b6c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +76,8 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
   - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
+  - 🇵🇱 波兰 (Poland) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +86,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
   - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
+  - 🇵🇱 波兰 (Poland) 05
 rules:
 - MATCH,PROXIES

@@ -6,6 +6,45 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 01",
+      "server": "144.31.171.1",
+      "server_port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 02",
+      "server": "82.40.62.137",
+      "server_port": 8443,
+      "uuid": "d7111544-b755-5ee9-9e1e-97faf99bc6a0",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl.illusion-vpn.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A",
+          "short_id": "52c92aac1925af3b"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 03",
       "server": "31.59.159.31",
       "server_port": 443,
       "uuid": "bd433ebf-41a3-44e1-98d7-4d5006b93def",
@@ -26,42 +65,43 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "2.27.255.205",
-      "server_port": 9443,
-      "uuid": "f3e57f3e-5d15-4b81-92ce-6caa011e28d8",
+      "tag": "🇵🇱 波兰 (Poland) 04",
+      "server": "31.59.159.28",
+      "server_port": 443,
+      "uuid": "a341fa62-790d-47d5-919d-33d7c183b9a1",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "stonearchive.makhkets.ru",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "plk.milas.click",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 03",
-      "server": "45.198.0.190",
-      "server_port": 2224,
-      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
+      "tag": "🇵🇱 波兰 (Poland) 05",
+      "server": "31.59.159.24",
+      "server_port": 443,
+      "uuid": "f9817ce9-0df4-4440-b58f-62349e0a2b6c",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.nvidia.com",
+        "server_name": "plk.milas.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0",
-          "short_id": "cd"
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
         }
       }
     },
@@ -72,7 +112,9 @@
         "auto",
         "🇵🇱 波兰 (Poland) 01",
         "🇵🇱 波兰 (Poland) 02",
-        "🇵🇱 波兰 (Poland) 03"
+        "🇵🇱 波兰 (Poland) 03",
+        "🇵🇱 波兰 (Poland) 04",
+        "🇵🇱 波兰 (Poland) 05"
       ]
     },
     {
@@ -81,7 +123,9 @@
       "outbounds": [
         "🇵🇱 波兰 (Poland) 01",
         "🇵🇱 波兰 (Poland) 02",
-        "🇵🇱 波兰 (Poland) 03"
+        "🇵🇱 波兰 (Poland) 03",
+        "🇵🇱 波兰 (Poland) 04",
+        "🇵🇱 波兰 (Poland) 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
