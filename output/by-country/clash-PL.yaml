@@ -5,32 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 144.31.171.1
-  port: 443
+  server: 217.30.10.44
+  port: 9095
   udp: true
-  type: vless
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
+  type: ss
+  cipher: aes-256-cfb
+  password: N7j3pdTYkKmsy8CR
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 82.40.62.137
-  port: 8443
-  udp: true
-  type: vless
-  uuid: d7111544-b755-5ee9-9e1e-97faf99bc6a0
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A
-    short-id: 52c92aac1925af3b
-  servername: pl.illusion-vpn.ru
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 03
-  server: 31.59.159.31
+  server: 31.59.159.21
   port: 443
   udp: true
   type: vless
@@ -41,8 +23,8 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 04
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 03
   server: 31.59.159.28
   port: 443
   udp: true
@@ -54,13 +36,39 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 05
-  server: 31.59.159.24
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 04
+  server: 31.59.159.28
   port: 443
   udp: true
   type: vless
-  uuid: f9817ce9-0df4-4440-b58f-62349e0a2b6c
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: ''
+- name: 🇵🇱 波兰 (Poland) 05
+  server: 31.59.159.30
+  port: 443
+  udp: true
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 06
+  server: 31.59.159.27
+  port: 443
+  udp: true
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -78,6 +86,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 03
   - 🇵🇱 波兰 (Poland) 04
   - 🇵🇱 波兰 (Poland) 05
+  - 🇵🇱 波兰 (Poland) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,5 +97,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 03
   - 🇵🇱 波兰 (Poland) 04
   - 🇵🇱 波兰 (Poland) 05
+  - 🇵🇱 波兰 (Poland) 06
 rules:
 - MATCH,PROXIES

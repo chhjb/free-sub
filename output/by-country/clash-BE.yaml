@@ -5,8 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 比利时 (Belgium) 01
-  server: 82.152.192.64
-  port: 11371
+  server: 82.152.192.118
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -16,19 +16,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 02
-  server: 82.152.192.21
+  server: 82.152.192.183
   port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 03
-  server: 82.152.192.118
-  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -44,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇧🇪 比利时 (Belgium) 01
   - 🇧🇪 比利时 (Belgium) 02
-  - 🇧🇪 比利时 (Belgium) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -52,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇧🇪 比利时 (Belgium) 01
   - 🇧🇪 比利时 (Belgium) 02
-  - 🇧🇪 比利时 (Belgium) 03
 rules:
 - MATCH,PROXIES
