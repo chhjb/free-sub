@@ -5,47 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: 157.254.38.210
-  port: 20003
-  udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: 157.254.38.210
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 02
-  server: 82.153.62.9
+  server: 82.153.62.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 03
-  server: 64.204.147.70
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 04
-  server: 82.153.62.88
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 05
+- name: 🇩🇪 德国 (Germany) 02
   server: 82.153.62.179
   port: 52014
   udp: true
@@ -58,8 +24,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 06
-  server: 217.216.242.7
+- name: 🇩🇪 德国 (Germany) 03
+  server: 82.153.62.88
   port: 52014
   udp: true
   type: vless
@@ -71,26 +37,16 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 07
-  server: 140.225.209.136
-  port: 24443
-  udp: true
-  type: vless
-  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: 630ef6ed156efe69
-  servername: cdn.onecloudstream.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 08
-  server: 13.38.54.58
+- name: 🇩🇪 德国 (Germany) 04
+  server: hhhhh.apruxdomain.lol
   port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  type: hysteria2
+  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+  sni: hhhhh.apruxdomain.lol
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,10 +56,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 02
   - 🇩🇪 德国 (Germany) 03
   - 🇩🇪 德国 (Germany) 04
-  - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06
-  - 🇩🇪 德国 (Germany) 07
-  - 🇩🇪 德国 (Germany) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -113,9 +65,5 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 02
   - 🇩🇪 德国 (Germany) 03
   - 🇩🇪 德国 (Germany) 04
-  - 🇩🇪 德国 (Germany) 05
-  - 🇩🇪 德国 (Germany) 06
-  - 🇩🇪 德国 (Germany) 07
-  - 🇩🇪 德国 (Germany) 08
 rules:
 - MATCH,PROXIES
