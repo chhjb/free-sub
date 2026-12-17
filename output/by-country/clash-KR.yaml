@@ -5,21 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01
-  server: 158.247.233.85
-  port: 19999
+  server: 132.226.226.189
+  port: 50160
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: www.bing.com
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 02
-  server: 141.164.34.105
-  port: 19999
+  server: 152.69.226.63
+  port: 25555
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
 - name: 🇰🇷 韩国 (South Korea) 03
-  server: 141.164.54.56
+  server: 158.247.233.85
   port: 11371
   udp: true
   type: vmess
@@ -30,7 +33,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 04
-  server: 141.164.34.105
+  server: 158.247.225.206
   port: 1270
   udp: true
   type: vmess
