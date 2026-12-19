@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 01",
-      "server": "178.93.212.108",
+      "server": "178.93.212.99",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 02",
-      "server": "178.93.212.36",
+      "server": "178.93.212.180",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,23 +22,28 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 03",
-      "server": "192.99.151.230",
-      "server_port": 8388,
+      "server": "178.93.212.36",
+      "server_port": 19999,
       "method": "aes-256-gcm",
-      "password": "itzvpn@321"
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 04",
-      "server": "23.162.200.198",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto"
+      "server": "178.93.212.125",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 05",
-      "server": "178.93.212.42",
+      "server": "178.93.212.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -51,8 +56,8 @@
     {
       "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 06",
-      "server": "178.93.212.204",
-      "server_port": 11371,
+      "server": "178.93.212.224",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -62,10 +67,18 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 07",
-      "server": "178.93.212.143",
-      "server_port": 1270,
+      "server": "178.93.212.117",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 08",
+      "server": "178.93.212.105",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -85,7 +98,8 @@
         "🇨🇦 加拿大 (Canada) 04",
         "🇨🇦 加拿大 (Canada) 05",
         "🇨🇦 加拿大 (Canada) 06",
-        "🇨🇦 加拿大 (Canada) 07"
+        "🇨🇦 加拿大 (Canada) 07",
+        "🇨🇦 加拿大 (Canada) 08"
       ]
     },
     {
@@ -98,7 +112,8 @@
         "🇨🇦 加拿大 (Canada) 04",
         "🇨🇦 加拿大 (Canada) 05",
         "🇨🇦 加拿大 (Canada) 06",
-        "🇨🇦 加拿大 (Canada) 07"
+        "🇨🇦 加拿大 (Canada) 07",
+        "🇨🇦 加拿大 (Canada) 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

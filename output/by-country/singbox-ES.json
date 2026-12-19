@@ -5,16 +5,16 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇧🇩 孟加拉 (Bangladesh) 01",
-      "server": "155.117.215.18",
+      "tag": "🇪🇸 西班牙 (Spain) 01",
+      "server": "93.177.115.54",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇧🇩 孟加拉 (Bangladesh) 02",
-      "server": "155.117.215.8",
+      "tag": "🇪🇸 西班牙 (Spain) 02",
+      "server": "151.247.78.53",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -29,16 +29,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 孟加拉 (Bangladesh) 01",
-        "🇧🇩 孟加拉 (Bangladesh) 02"
+        "🇪🇸 西班牙 (Spain) 01",
+        "🇪🇸 西班牙 (Spain) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 孟加拉 (Bangladesh) 01",
-        "🇧🇩 孟加拉 (Bangladesh) 02"
+        "🇪🇸 西班牙 (Spain) 01",
+        "🇪🇸 西班牙 (Spain) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
