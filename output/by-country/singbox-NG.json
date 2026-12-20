@@ -4,30 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇦🇺 澳大利亚 (Australia) 01",
-      "server": "glad-mallard.otter826.click",
-      "server_port": 443,
-      "password": "UX82473651",
-      "tls": {
-        "enabled": true,
-        "server_name": "glad-mallard.otter826.click",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "🇳🇬 尼日利亚 (Nigeria) 01",
+      "server": "31.57.98.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇺 澳大利亚 (Australia) 01"
+        "🇳🇬 尼日利亚 (Nigeria) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇺 澳大利亚 (Australia) 01"
+        "🇳🇬 尼日利亚 (Nigeria) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
