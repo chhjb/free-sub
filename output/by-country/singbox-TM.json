@@ -5,15 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 01",
-      "server": "87.76.154.28",
-      "server_port": 57231,
-      "uuid": "c34a41b6-598f-46ac-bea3-8b39a906f922"
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 02",
-      "server": "leviko-ua6265.shopingggg.ir",
+      "tag": "🇹🇲 TM 01",
+      "server": "212.60.154.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -36,16 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇦 乌克兰 (Ukraine) 01",
-        "🇺🇦 乌克兰 (Ukraine) 02"
+        "🇹🇲 TM 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇦 乌克兰 (Ukraine) 01",
-        "🇺🇦 乌克兰 (Ukraine) 02"
+        "🇹🇲 TM 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

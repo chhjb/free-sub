@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇮🇱 以色列 (Israel) 01",
-      "server": "leviko-il7994.shopingggg.ir",
+      "tag": "🇸🇰 斯洛伐克 (Slovakia) 01",
+      "server": "217.79.119.67",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -16,14 +16,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇱 以色列 (Israel) 01"
+        "🇸🇰 斯洛伐克 (Slovakia) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇱 以色列 (Israel) 01"
+        "🇸🇰 斯洛伐克 (Slovakia) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,14 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇦 乌克兰 (Ukraine) 01
-  server: 87.76.154.28
-  port: 57231
-  udp: true
-  type: vless
-  uuid: c34a41b6-598f-46ac-bea3-8b39a906f922
-- name: 🇺🇦 乌克兰 (Ukraine) 02
-  server: leviko-ua6265.shopingggg.ir
+- name: 🇹🇲 TM 01
+  server: 212.60.154.16
   port: 52014
   udp: true
   type: vless
@@ -28,14 +22,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇺🇦 乌克兰 (Ukraine) 01
-  - 🇺🇦 乌克兰 (Ukraine) 02
+  - 🇹🇲 TM 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇦 乌克兰 (Ukraine) 01
-  - 🇺🇦 乌克兰 (Ukraine) 02
+  - 🇹🇲 TM 01
 rules:
 - MATCH,PROXIES

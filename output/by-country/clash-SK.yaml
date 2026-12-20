@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇬 尼日利亚 (Nigeria) 01
-  server: 31.57.98.18
+- name: 🇸🇰 斯洛伐克 (Slovakia) 01
+  server: 217.79.119.67
   port: 19999
   udp: true
   type: ss
@@ -16,12 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇳🇬 尼日利亚 (Nigeria) 01
+  - 🇸🇰 斯洛伐克 (Slovakia) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇬 尼日利亚 (Nigeria) 01
+  - 🇸🇰 斯洛伐克 (Slovakia) 01
 rules:
 - MATCH,PROXIES
