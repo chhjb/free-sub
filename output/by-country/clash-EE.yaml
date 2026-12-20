@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇰 斯洛伐克 (Slovakia) 01
-  server: 217.79.119.67
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01
+  server: leviko-ee6815.shopingggg.ir
   port: 19999
   udp: true
   type: ss
@@ -16,12 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇸🇰 斯洛伐克 (Slovakia) 01
+  - 🇪🇪 爱沙尼亚 (Estonia) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇰 斯洛伐克 (Slovakia) 01
+  - 🇪🇪 爱沙尼亚 (Estonia) 01
 rules:
 - MATCH,PROXIES
