@@ -5,58 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01
-  server: 185.164.175.88
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇹 意大利 (Italy) 02
-  server: leviko-it3944.shopingggg.ir
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 03
-  server: 202.50.253.115
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇹 意大利 (Italy) 04
-  server: 202.50.253.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇹 意大利 (Italy) 05
   server: 185.164.175.151
   port: 11371
   udp: true
@@ -67,8 +15,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 06
-  server: 202.50.253.132
+- name: 🇮🇹 意大利 (Italy) 02
+  server: 202.50.253.105
   port: 11371
   udp: true
   type: vmess
@@ -85,10 +33,6 @@ proxy-groups:
   - AUTO
   - 🇮🇹 意大利 (Italy) 01
   - 🇮🇹 意大利 (Italy) 02
-  - 🇮🇹 意大利 (Italy) 03
-  - 🇮🇹 意大利 (Italy) 04
-  - 🇮🇹 意大利 (Italy) 05
-  - 🇮🇹 意大利 (Italy) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -96,9 +40,5 @@ proxy-groups:
   proxies:
   - 🇮🇹 意大利 (Italy) 01
   - 🇮🇹 意大利 (Italy) 02
-  - 🇮🇹 意大利 (Italy) 03
-  - 🇮🇹 意大利 (Italy) 04
-  - 🇮🇹 意大利 (Italy) 05
-  - 🇮🇹 意大利 (Italy) 06
 rules:
 - MATCH,PROXIES

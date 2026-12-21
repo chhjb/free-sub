@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇵🇭 菲律宾 (Philippines) 01",
-      "server": "217.119.143.9",
+      "tag": "🇸🇬 新加坡 (Singapore) 01",
+      "server": "178.83.114.88",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -27,62 +27,72 @@
     {
       "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 02",
-      "server": "104.105.137.70",
-      "server_port": 1081,
-      "method": "chacha20-ietf-poly1305",
-      "password": "l687GgWVkR2hOKCmp799zA"
+      "server": "8.209.222.150",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 03",
+      "server": "158.247.233.85",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 03",
-      "server": "149.88.107.38",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04",
+      "server": "46.8.224.142",
+      "server_port": 2087,
+      "uuid": "1e842b6b-fb14-41a1-8e77-d14a52b5eaf1",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 04",
-      "server": "82.47.148.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "vlessvx.ir",
         "insecure": false
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/"
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 05",
-      "server": "178.83.114.69",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 05",
+      "server": "47.81.145.184",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     },
     {
-      "type": "vmess",
+      "type": "trojan",
       "tag": "🇯🇵 日本 (Japan) 06",
-      "server": "82.47.148.8",
+      "server": "logical-kodiak.otter826.click",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "logical-kodiak.otter826.click",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 07",
+      "server": "178.83.114.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 08",
+      "server": "178.83.114.98",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -93,8 +103,53 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 09",
+      "server": "178.83.114.96",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 10",
+      "server": "52.78.238.26",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇭 泰国 (Thailand) 11",
+      "server": "158.173.247.130",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 12",
+      "server": "158.173.142.209",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 13",
+      "server": "152.233.3.33",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 07",
+      "tag": "🇹🇭 泰国 (Thailand) 14",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
       "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
@@ -108,9 +163,77 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 08 (家宽)",
-      "server": "dog-tw.kunlun01dns.com",
-      "server_port": 21034,
+      "tag": "🇵🇭 菲律宾 (Philippines) 15",
+      "server": "217.119.143.8",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 16",
+      "server": "178.83.114.60",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 17",
+      "server": "dog-sg.kunlun01dns.com",
+      "server_port": 21029,
+      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
+      "security": "auto"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 18",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "transport": {
+        "type": "ws",
+        "path": "/yay",
+        "headers": {
+          "Host": "d37bawnvqx75hf.cloudfront.net"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 19",
+      "server": "168.138.43.75",
+      "server_port": 80,
+      "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/cctv13.m3u8"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 20",
+      "server": "dog-jp.kunlun01dns.com",
+      "server_port": 21017,
+      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
+      "security": "auto"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇷 韩国 (South Korea) 21",
+      "server": "dog-kr.kunlun01dns.com",
+      "server_port": 21004,
       "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
       "security": "auto"
     },
@@ -119,28 +242,54 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇭 菲律宾 (Philippines) 01",
+        "🇸🇬 新加坡 (Singapore) 01",
         "🇯🇵 日本 (Japan) 02",
-        "🇸🇬 新加坡 (Singapore) 03",
-        "🇯🇵 日本 (Japan) 04",
-        "🇸🇬 新加坡 (Singapore) 05",
+        "🇰🇷 韩国 (South Korea) 03",
+        "🇭🇰 中国香港 (Hong Kong) 04",
+        "🇲🇾 马来西亚 (Malaysia) 05",
         "🇯🇵 日本 (Japan) 06",
-        "🇹🇭 泰国 (Thailand) 07",
-        "🇹🇼 中国台湾 (Taiwan) 08 (家宽)"
+        "🇸🇬 新加坡 (Singapore) 07",
+        "🇸🇬 新加坡 (Singapore) 08",
+        "🇸🇬 新加坡 (Singapore) 09",
+        "🇰🇷 韩国 (South Korea) 10",
+        "🇹🇭 泰国 (Thailand) 11",
+        "🇸🇬 新加坡 (Singapore) 12",
+        "🇲🇾 马来西亚 (Malaysia) 13",
+        "🇹🇭 泰国 (Thailand) 14",
+        "🇵🇭 菲律宾 (Philippines) 15",
+        "🇸🇬 新加坡 (Singapore) 16",
+        "🇸🇬 新加坡 (Singapore) 17",
+        "🇹🇭 泰国 (Thailand) 18",
+        "🇯🇵 日本 (Japan) 19",
+        "🇯🇵 日本 (Japan) 20",
+        "🇰🇷 韩国 (South Korea) 21"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇭 菲律宾 (Philippines) 01",
+        "🇸🇬 新加坡 (Singapore) 01",
         "🇯🇵 日本 (Japan) 02",
-        "🇸🇬 新加坡 (Singapore) 03",
-        "🇯🇵 日本 (Japan) 04",
-        "🇸🇬 新加坡 (Singapore) 05",
+        "🇰🇷 韩国 (South Korea) 03",
+        "🇭🇰 中国香港 (Hong Kong) 04",
+        "🇲🇾 马来西亚 (Malaysia) 05",
         "🇯🇵 日本 (Japan) 06",
-        "🇹🇭 泰国 (Thailand) 07",
-        "🇹🇼 中国台湾 (Taiwan) 08 (家宽)"
+        "🇸🇬 新加坡 (Singapore) 07",
+        "🇸🇬 新加坡 (Singapore) 08",
+        "🇸🇬 新加坡 (Singapore) 09",
+        "🇰🇷 韩国 (South Korea) 10",
+        "🇹🇭 泰国 (Thailand) 11",
+        "🇸🇬 新加坡 (Singapore) 12",
+        "🇲🇾 马来西亚 (Malaysia) 13",
+        "🇹🇭 泰国 (Thailand) 14",
+        "🇵🇭 菲律宾 (Philippines) 15",
+        "🇸🇬 新加坡 (Singapore) 16",
+        "🇸🇬 新加坡 (Singapore) 17",
+        "🇹🇭 泰国 (Thailand) 18",
+        "🇯🇵 日本 (Japan) 19",
+        "🇯🇵 日本 (Japan) 20",
+        "🇰🇷 韩国 (South Korea) 21"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

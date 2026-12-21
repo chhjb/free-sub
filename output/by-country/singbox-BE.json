@@ -6,26 +6,52 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇪 比利时 (Belgium) 01",
-      "server": "82.152.192.226",
+      "server": "82.152.192.154",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇧🇪 比利时 (Belgium) 02",
-      "server": "leviko-be3244.shopingggg.ir",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "82.152.192.65",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇧🇪 比利时 (Belgium) 03",
-      "server": "leviko-be9118.shopingggg.ir",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "82.152.192.224",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
     },
     {
       "type": "vless",
@@ -51,28 +77,7 @@
     {
       "type": "vless",
       "tag": "🇧🇪 比利时 (Belgium) 05",
-      "server": "188.191.111.47",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇪 比利时 (Belgium) 06",
-      "server": "82.152.192.78",
+      "server": "82.152.192.240",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -91,31 +96,10 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇧🇪 比利时 (Belgium) 07",
-      "server": "leviko-be5155.shopingggg.ir",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇧🇪 比利时 (Belgium) 08",
-      "server": "82.152.192.108",
-      "server_port": 11371,
+      "tag": "🇧🇪 比利时 (Belgium) 06",
+      "server": "leviko-be2658.shopingggg.ir",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -134,9 +118,7 @@
         "🇧🇪 比利时 (Belgium) 03",
         "🇧🇪 比利时 (Belgium) 04",
         "🇧🇪 比利时 (Belgium) 05",
-        "🇧🇪 比利时 (Belgium) 06",
-        "🇧🇪 比利时 (Belgium) 07",
-        "🇧🇪 比利时 (Belgium) 08"
+        "🇧🇪 比利时 (Belgium) 06"
       ]
     },
     {
@@ -148,9 +130,7 @@
         "🇧🇪 比利时 (Belgium) 03",
         "🇧🇪 比利时 (Belgium) 04",
         "🇧🇪 比利时 (Belgium) 05",
-        "🇧🇪 比利时 (Belgium) 06",
-        "🇧🇪 比利时 (Belgium) 07",
-        "🇧🇪 比利时 (Belgium) 08"
+        "🇧🇪 比利时 (Belgium) 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
