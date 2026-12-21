@@ -4,44 +4,55 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "hysteria2",
       "tag": "🇯🇵 日本 (Japan) 01",
-      "server": "8.209.222.150",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "trojan",
-      "tag": "🇯🇵 日本 (Japan) 02",
-      "server": "logical-kodiak.otter826.click",
+      "server": "185.184.223.135",
       "server_port": 443,
-      "password": "UX82473651",
+      "password": "9df5fd4683520f3ca1b87bf140efd3e3",
       "tls": {
         "enabled": true,
-        "server_name": "logical-kodiak.otter826.click",
-        "insecure": false
+        "server_name": "bing.com",
+        "insecure": true
       }
     },
     {
-      "type": "vmess",
+      "type": "hysteria2",
+      "tag": "🇯🇵 日本 (Japan) 02",
+      "server": "8.211.175.236",
+      "server_port": 8443,
+      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
+      "tls": {
+        "enabled": true,
+        "server_name": "off,jp,jp,jp",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇯🇵 日本 (Japan) 03",
-      "server": "168.138.43.75",
-      "server_port": 80,
-      "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
-      "security": "auto",
+      "server": "172.105.197.24",
+      "server_port": 443,
+      "uuid": "81f4e114-5a60-41b5-9038-8d742380c84f",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms",
+          "short_id": "772bef67"
+        }
+      },
       "transport": {
         "type": "ws",
-        "path": "/cctv13.m3u8"
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
       }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 04",
-      "server": "dog-jp.kunlun01dns.com",
-      "server_port": 21017,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
     },
     {
       "type": "selector",
@@ -50,8 +61,7 @@
         "auto",
         "🇯🇵 日本 (Japan) 01",
         "🇯🇵 日本 (Japan) 02",
-        "🇯🇵 日本 (Japan) 03",
-        "🇯🇵 日本 (Japan) 04"
+        "🇯🇵 日本 (Japan) 03"
       ]
     },
     {
@@ -60,8 +70,7 @@
       "outbounds": [
         "🇯🇵 日本 (Japan) 01",
         "🇯🇵 日本 (Japan) 02",
-        "🇯🇵 日本 (Japan) 03",
-        "🇯🇵 日本 (Japan) 04"
+        "🇯🇵 日本 (Japan) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

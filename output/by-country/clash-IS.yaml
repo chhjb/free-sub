@@ -4,8 +4,15 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 立陶宛 (Lithuania) 01
-  server: 87.86.208.8
+- name: 🇮🇸 冰岛 (Iceland) 01
+  server: 158.173.199.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇸 冰岛 (Iceland) 02
+  server: 158.173.199.8
   port: 1270
   udp: true
   type: vmess
@@ -15,26 +22,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇹 立陶宛 (Lithuania) 02
-  server: 195.238.126.20
-  port: 9078
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: JCJpbRbQZNw9XFZG
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 立陶宛 (Lithuania) 01
-  - 🇱🇹 立陶宛 (Lithuania) 02
+  - 🇮🇸 冰岛 (Iceland) 01
+  - 🇮🇸 冰岛 (Iceland) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 立陶宛 (Lithuania) 01
-  - 🇱🇹 立陶宛 (Lithuania) 02
+  - 🇮🇸 冰岛 (Iceland) 01
+  - 🇮🇸 冰岛 (Iceland) 02
 rules:
 - MATCH,PROXIES

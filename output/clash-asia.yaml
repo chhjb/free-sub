@@ -5,7 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01
-  server: 178.83.114.88
+  server: 178.83.114.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 02
+  server: 185.184.223.135
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 03
+  server: 141.164.34.105
   port: 52014
   udp: true
   type: vless
@@ -17,52 +38,29 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 02
-  server: 8.209.222.150
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇰🇷 韩国 (South Korea) 03
-  server: 158.247.233.85
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 (Hong Kong) 04
-  server: 46.8.224.142
-  port: 2087
+- name: 🇸🇬 新加坡 (Singapore) 04
+  server: 66.90.116.78
+  port: 443
   udp: true
   type: vless
-  uuid: 1e842b6b-fb14-41a1-8e77-d14a52b5eaf1
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
   tls: true
-  servername: vlessvx.ir
-  skip-cert-verify: false
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /
-    headers:
-      Host: ''
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  servername: www.apple.com
+  client-fingerprint: firefox
 - name: 🇲🇾 马来西亚 (Malaysia) 05
-  server: 47.81.145.184
+  server: 47.250.112.63
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇯🇵 日本 (Japan) 06
-  server: logical-kodiak.otter826.click
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: logical-kodiak.otter826.click
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 07
-  server: 178.83.114.15
-  port: 11371
+- name: 🇸🇬 新加坡 (Singapore) 06
+  server: 178.83.114.71
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -71,7 +69,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 08
+- name: 🇸🇬 新加坡 (Singapore) 07
   server: 178.83.114.98
   port: 1270
   udp: true
@@ -82,46 +80,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 09
-  server: 178.83.114.96
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 10
-  server: 52.78.238.26
-  port: 443
+- name: 🇸🇬 新加坡 (Singapore) 08
+  server: 128.199.172.224
+  port: 8080
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇹🇭 泰国 (Thailand) 11
-  server: 158.173.247.130
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 12
-  server: 158.173.142.209
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇾 马来西亚 (Malaysia) 13
-  server: 152.233.3.33
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇭 泰国 (Thailand) 14
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇹🇭 泰国 (Thailand) 09
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -132,8 +98,19 @@ proxies:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇵🇭 菲律宾 (Philippines) 15
-  server: 217.119.143.8
+- name: 🇹🇼 中国台湾 (Taiwan) 10
+  server: 136.176.200.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 11
+  server: 136.176.200.15
   port: 11371
   udp: true
   type: vmess
@@ -143,8 +120,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 16
-  server: 178.83.114.60
+- name: 🇸🇬 新加坡 (Singapore) 12
+  server: 178.83.114.87
   port: 11371
   udp: true
   type: vmess
@@ -154,7 +131,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 17
+- name: 🇸🇬 新加坡 (Singapore) 13
   server: dog-sg.kunlun01dns.com
   port: 21029
   udp: true
@@ -162,37 +139,7 @@ proxies:
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
   alterId: 0
   cipher: auto
-- name: 🇹🇭 泰国 (Thailand) 18
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇯🇵 日本 (Japan) 19
-  server: 168.138.43.75
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-- name: 🇯🇵 日本 (Japan) 20
-  server: dog-jp.kunlun01dns.com
-  port: 21017
-  udp: true
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
-- name: 🇰🇷 韩国 (South Korea) 21
+- name: 🇰🇷 韩国 (South Korea) 14
   server: dog-kr.kunlun01dns.com
   port: 21004
   udp: true
@@ -200,6 +147,47 @@ proxies:
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
   alterId: 0
   cipher: auto
+- name: 🇯🇵 日本 (Japan) 15
+  server: 8.211.175.236
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: off,jp,jp,jp
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 16
+  server: zaobasg.890718.xyz
+  port: 16435
+  udp: true
+  type: hysteria2
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  sni: zaobasg.890718.xyz%2csg
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 17 (家宽)
+  server: a54ge.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 18
+  server: 172.105.197.24
+  port: 443
+  udp: true
+  type: vless
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  tls: true
+  reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -208,24 +196,21 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 01
   - 🇯🇵 日本 (Japan) 02
   - 🇰🇷 韩国 (South Korea) 03
-  - 🇭🇰 中国香港 (Hong Kong) 04
+  - 🇸🇬 新加坡 (Singapore) 04
   - 🇲🇾 马来西亚 (Malaysia) 05
-  - 🇯🇵 日本 (Japan) 06
+  - 🇸🇬 新加坡 (Singapore) 06
   - 🇸🇬 新加坡 (Singapore) 07
   - 🇸🇬 新加坡 (Singapore) 08
-  - 🇸🇬 新加坡 (Singapore) 09
-  - 🇰🇷 韩国 (South Korea) 10
-  - 🇹🇭 泰国 (Thailand) 11
+  - 🇹🇭 泰国 (Thailand) 09
+  - 🇹🇼 中国台湾 (Taiwan) 10
+  - 🇹🇼 中国台湾 (Taiwan) 11
   - 🇸🇬 新加坡 (Singapore) 12
-  - 🇲🇾 马来西亚 (Malaysia) 13
-  - 🇹🇭 泰国 (Thailand) 14
-  - 🇵🇭 菲律宾 (Philippines) 15
+  - 🇸🇬 新加坡 (Singapore) 13
+  - 🇰🇷 韩国 (South Korea) 14
+  - 🇯🇵 日本 (Japan) 15
   - 🇸🇬 新加坡 (Singapore) 16
-  - 🇸🇬 新加坡 (Singapore) 17
-  - 🇹🇭 泰国 (Thailand) 18
-  - 🇯🇵 日本 (Japan) 19
-  - 🇯🇵 日本 (Japan) 20
-  - 🇰🇷 韩国 (South Korea) 21
+  - 🇹🇼 中国台湾 (Taiwan) 17 (家宽)
+  - 🇯🇵 日本 (Japan) 18
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -234,23 +219,20 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 01
   - 🇯🇵 日本 (Japan) 02
   - 🇰🇷 韩国 (South Korea) 03
-  - 🇭🇰 中国香港 (Hong Kong) 04
+  - 🇸🇬 新加坡 (Singapore) 04
   - 🇲🇾 马来西亚 (Malaysia) 05
-  - 🇯🇵 日本 (Japan) 06
+  - 🇸🇬 新加坡 (Singapore) 06
   - 🇸🇬 新加坡 (Singapore) 07
   - 🇸🇬 新加坡 (Singapore) 08
-  - 🇸🇬 新加坡 (Singapore) 09
-  - 🇰🇷 韩国 (South Korea) 10
-  - 🇹🇭 泰国 (Thailand) 11
+  - 🇹🇭 泰国 (Thailand) 09
+  - 🇹🇼 中国台湾 (Taiwan) 10
+  - 🇹🇼 中国台湾 (Taiwan) 11
   - 🇸🇬 新加坡 (Singapore) 12
-  - 🇲🇾 马来西亚 (Malaysia) 13
-  - 🇹🇭 泰国 (Thailand) 14
-  - 🇵🇭 菲律宾 (Philippines) 15
+  - 🇸🇬 新加坡 (Singapore) 13
+  - 🇰🇷 韩国 (South Korea) 14
+  - 🇯🇵 日本 (Japan) 15
   - 🇸🇬 新加坡 (Singapore) 16
-  - 🇸🇬 新加坡 (Singapore) 17
-  - 🇹🇭 泰国 (Thailand) 18
-  - 🇯🇵 日本 (Japan) 19
-  - 🇯🇵 日本 (Japan) 20
-  - 🇰🇷 韩国 (South Korea) 21
+  - 🇹🇼 中国台湾 (Taiwan) 17 (家宽)
+  - 🇯🇵 日本 (Japan) 18
 rules:
 - MATCH,PROXIES

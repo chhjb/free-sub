@@ -6,7 +6,14 @@
     {
       "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 01",
-      "server": "83.245.45.7",
+      "server": "57.129.131.200",
+      "server_port": 4443,
+      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 02",
+      "server": "87.83.1.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -15,7 +22,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -25,35 +32,9 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 02",
-      "server": "87.82.61.114",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 03",
-      "server": "212.135.83.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 04",
-      "server": "leviko-gb5870.shopingggg.ir",
+      "tag": "🇬🇧 英国 (United Kingdom) 03",
+      "server": "87.85.245.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -73,33 +54,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 05",
-      "server": "87.83.1.24",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 06",
-      "server": "149.7.16.240",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 07",
+      "tag": "🇬🇧 英国 (United Kingdom) 04",
       "server": "142.202.51.47",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -112,8 +67,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 08",
-      "server": "leviko-us0357.shopingggg.ir",
+      "tag": "🇬🇧 英国 (United Kingdom) 05",
+      "server": "158.173.134.208",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -124,11 +79,45 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇬🇧 英国 (United Kingdom) 06",
+      "server": "87.83.1.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 09",
-      "server": "46.250.240.80",
+      "tag": "🇬🇧 英国 (United Kingdom) 07",
+      "server": "87.82.61.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 08",
+      "server": "46.250.250.149",
       "server_port": 2053,
-      "uuid": "85d72005-1b03-442e-b7db-c5c72caac94e",
+      "uuid": "d332aa6e-b515-4fb0-bd4e-76c153e540b6",
       "tls": {
         "enabled": true,
         "server_name": "www.cloudflare.com",
@@ -138,8 +127,8 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
-          "short_id": "3611e663b53177f2"
+          "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
+          "short_id": "1ae3e2a180b2e0f8"
         }
       }
     },
@@ -155,8 +144,7 @@
         "🇬🇧 英国 (United Kingdom) 05",
         "🇬🇧 英国 (United Kingdom) 06",
         "🇬🇧 英国 (United Kingdom) 07",
-        "🇬🇧 英国 (United Kingdom) 08",
-        "🇬🇧 英国 (United Kingdom) 09"
+        "🇬🇧 英国 (United Kingdom) 08"
       ]
     },
     {
@@ -170,8 +158,7 @@
         "🇬🇧 英国 (United Kingdom) 05",
         "🇬🇧 英国 (United Kingdom) 06",
         "🇬🇧 英国 (United Kingdom) 07",
-        "🇬🇧 英国 (United Kingdom) 08",
-        "🇬🇧 英国 (United Kingdom) 09"
+        "🇬🇧 英国 (United Kingdom) 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,9 +4,17 @@
   },
   "outbounds": [
     {
+      "type": "shadowsocks",
+      "tag": "🇮🇸 冰岛 (Iceland) 01",
+      "server": "158.173.199.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vmess",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 01",
-      "server": "87.86.208.8",
+      "tag": "🇮🇸 冰岛 (Iceland) 02",
+      "server": "158.173.199.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -17,28 +25,20 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 02",
-      "server": "195.238.126.20",
-      "server_port": 9078,
-      "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 立陶宛 (Lithuania) 01",
-        "🇱🇹 立陶宛 (Lithuania) 02"
+        "🇮🇸 冰岛 (Iceland) 01",
+        "🇮🇸 冰岛 (Iceland) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 立陶宛 (Lithuania) 01",
-        "🇱🇹 立陶宛 (Lithuania) 02"
+        "🇮🇸 冰岛 (Iceland) 01",
+        "🇮🇸 冰岛 (Iceland) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
