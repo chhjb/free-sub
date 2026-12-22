@@ -12,92 +12,48 @@
       "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇸🇬 新加坡 (Singapore) 02",
-      "server": "68.183.235.240",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
+      "server": "178.83.114.105",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇸🇬 新加坡 (Singapore) 03",
-      "server": "178.83.114.61",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "178.83.114.35",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇸🇬 新加坡 (Singapore) 04",
-      "server": "178.83.114.79",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "178.83.114.24",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇸🇬 新加坡 (Singapore) 05",
-      "server": "149.88.107.54",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇸🇬 新加坡 (Singapore) 06",
-      "server": "168.138.161.153",
-      "server_port": 16435,
-      "password": "dca14e9f-0501-4b65-b740-b801c09fd80c",
-      "tls": {
-        "enabled": true,
-        "server_name": "zaobasg.890718.xyz",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 07",
-      "server": "178.83.114.98",
+      "server": "151.247.107.26",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -109,9 +65,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 08",
-      "server": "178.83.114.107",
-      "server_port": 1270,
+      "tag": "🇸🇬 新加坡 (Singapore) 06",
+      "server": "178.83.114.69",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -122,7 +78,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 09",
+      "tag": "🇸🇬 新加坡 (Singapore) 07",
       "server": "149.88.106.81",
       "server_port": 8443,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -142,18 +98,6 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇸🇬 新加坡 (Singapore) 10",
-      "server": "31.56.184.37",
-      "server_port": 37447,
-      "password": "4e6e5846-ba8a-4282-8ba4-83f7512ea07a",
-      "tls": {
-        "enabled": true,
-        "server_name": "sin.wolfrzb.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -164,10 +108,7 @@
         "🇸🇬 新加坡 (Singapore) 04",
         "🇸🇬 新加坡 (Singapore) 05",
         "🇸🇬 新加坡 (Singapore) 06",
-        "🇸🇬 新加坡 (Singapore) 07",
-        "🇸🇬 新加坡 (Singapore) 08",
-        "🇸🇬 新加坡 (Singapore) 09",
-        "🇸🇬 新加坡 (Singapore) 10"
+        "🇸🇬 新加坡 (Singapore) 07"
       ]
     },
     {
@@ -180,10 +121,7 @@
         "🇸🇬 新加坡 (Singapore) 04",
         "🇸🇬 新加坡 (Singapore) 05",
         "🇸🇬 新加坡 (Singapore) 06",
-        "🇸🇬 新加坡 (Singapore) 07",
-        "🇸🇬 新加坡 (Singapore) 08",
-        "🇸🇬 新加坡 (Singapore) 09",
-        "🇸🇬 新加坡 (Singapore) 10"
+        "🇸🇬 新加坡 (Singapore) 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

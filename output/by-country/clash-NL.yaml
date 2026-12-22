@@ -5,76 +5,72 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: 82.38.31.195
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 02
-  server: 82.38.31.48
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 89.222.112.201
+  server: 95.155.131.135
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 荷兰 (Netherlands) 02
+  server: 217.217.212.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 荷兰 (Netherlands) 03
+  server: 82.38.31.35
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇳🇱 荷兰 (Netherlands) 04
-  server: hysteria.udpgw.com
-  port: 8443
+  server: 82.23.165.79
+  port: 52014
   udp: true
-  type: hysteria2
-  password: HowdyHysteria2023w0W
-  sni: hysteria.udpgw.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: HysteriaHowdy
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇳🇱 荷兰 (Netherlands) 05
-  server: 199.195.198.44
-  port: 443
+  server: 95.155.131.42
+  port: 11371
   udp: true
-  type: vless
-  uuid: 89fe9fc2-c19b-5a13-ac5d-13edc7a408e8
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: pU6GeeLYaSzkwHX9DYSsXoCOKqxwNW516OqWC51EAFE
-    short-id: 7c5ccad252201846
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇳🇱 荷兰 (Netherlands) 06
-  server: 79.182.39.135
-  port: 443
+  server: 188.221.171.15
+  port: 11371
   udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇳🇱 荷兰 (Netherlands) 07
-  server: 195.2.78.181
+  server: 138.16.160.132
   port: 443
   udp: true
   type: vless
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+  uuid: Fluffy_VPN-IrUwcGXw
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig
-    short-id: fc8ad4c8bcdf2be7
-  servername: dzen.ru
+    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
+  servername: ya.ru
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES

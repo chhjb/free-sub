@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 02:41:41 UTC",
+  "updated": "2026-12-22 10:14:46 UTC",
   "count": 70,
   "urls": [
     "https://cdn.jsdelivr.net/gh/LeilaoMi/AutoMergePublicNodes-Optimized@main/output/verified.txt",
@@ -66,11 +66,11 @@
     "https://clashfree.cc/sub/v2ray.txt",
     "https://radarhub.top/v2ray.txt",
     "https://raw.githubusercontent.com/ts-sf/fly/main/clash",
-    "https://github.com/free18/v2ray",
-    "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml",
     "https://github.com/snakem982/proxypool",
     "https://raw.githubusercontent.com/snakem982/proxypool/main/source/sing-box-2.json",
     "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
-    "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt"
+    "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
+    "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+    "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt"
   ]
 }
