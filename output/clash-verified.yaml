@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01
-  server: 67.220.73.115
+  server: 31.56.102.34
   port: 52014
   udp: true
   type: vless
@@ -18,7 +18,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
 - name: 🇺🇸 美国 (United States) 02
-  server: 45.43.192.70
+  server: 173.232.186.16
   port: 52014
   udp: true
   type: vless
@@ -30,8 +30,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇲🇽 墨西哥 (Mexico) 03
-  server: 151.242.20.34
+- name: 🇺🇸 美国 (United States) 03
+  server: 38.128.66.160
   port: 52014
   udp: true
   type: vless
@@ -42,9 +42,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇺🇸 美国 (United States) 04
-  server: 162.251.61.225
+  server: 31.56.102.16
   port: 52014
   udp: true
   type: vless
@@ -55,9 +55,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇺🇸 美国 (United States) 05
-  server: 176.126.194.43
+  client-fingerprint: chrome
+- name: 🇨🇦 加拿大 (Canada) 05
+  server: 178.93.212.160
   port: 52014
   udp: true
   type: vless
@@ -70,7 +70,20 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇺🇸 美国 (United States) 06
-  server: 216.152.155.89
+  server: 40.27.216.52
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇦 加拿大 (Canada) 07
+  server: 178.93.212.151
   port: 52014
   udp: true
   type: vless
@@ -82,42 +95,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 07
-  server: 45.63.127.213
-  port: 443
-  udp: true
-  type: vless
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
-  tls: true
-  reality-opts:
-    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-    short-id: b68f7194
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 08
-  server: 45.76.100.165
-  port: 443
-  udp: true
-  type: vless
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  tls: true
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: 9dde1fdb
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇰🇷 韩国 (South Korea) 09
-  server: 158.247.233.85
+- name: 🇹🇼 中国台湾 (Taiwan) 08
+  server: 136.176.200.7
   port: 52014
   udp: true
   type: vless
@@ -129,8 +108,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇨🇦 加拿大 (Canada) 10
-  server: 178.93.212.232
+- name: 🇱🇹 立陶宛 (Lithuania) 09
+  server: 87.86.208.7
   port: 52014
   udp: true
   type: vless
@@ -142,29 +121,47 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 11
-  server: 178.93.212.79
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 12
-  server: 185.184.223.135
+- name: 🇦🇹 奥地利 (Austria) 10
+  server: 62.60.239.64
   port: 443
   udp: true
-  type: hysteria2
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  sni: 185.184.223.135
-  skip-cert-verify: true
-- name: 🇪🇸 西班牙 (Spain) 13
-  server: 93.177.115.25
+  type: vless
+  uuid: 8be01479-c393-53a3-aa52-2793f97f54cc
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Lt3GnE-zQF-EY4k041mX1Dk0CF0MaAF7Z8IvdoynpFE
+    short-id: 702d9123b1ff57d9
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 11
+  server: 178.95.224.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+- name: 🇩🇪 德国 (Germany) 12
+  server: 151.242.31.79
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+- name: 🇩🇪 德国 (Germany) 13
+  server: 151.242.31.7
   port: 52014
   udp: true
   type: vless
@@ -176,8 +173,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 14
-  server: 178.93.91.16
+- name: 🇳🇱 荷兰 (Netherlands) 14
+  server: 217.217.212.34
   port: 52014
   udp: true
   type: vless
@@ -189,34 +186,21 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇴 哥伦比亚 (Colombia) 15
-  server: 78.105.114.7
-  port: 52014
+- name: 🇩🇪 德国 (Germany) 15
+  server: 170.62.194.100
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇧🇪 比利时 (Belgium) 16
-  server: 82.152.192.192
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 17
-  server: 62.93.166.164
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+  client-fingerprint: ''
+- name: 🇮🇹 意大利 (Italy) 16
+  server: 185.164.175.34
   port: 52014
   udp: true
   type: vless
@@ -228,8 +212,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇷 克罗地亚 (Croatia) 18
-  server: 82.47.142.7
+- name: 🇮🇹 意大利 (Italy) 17
+  server: 185.164.175.143
   port: 52014
   udp: true
   type: vless
@@ -241,21 +225,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 19
-  server: 64.204.147.70
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 20
-  server: 87.82.61.61
+- name: 🇦🇹 奥地利 (Austria) 18
+  server: 82.110.60.79
   port: 52014
   udp: true
   type: vless
@@ -267,8 +238,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇳🇱 荷兰 (Netherlands) 21
-  server: 82.23.165.79
+- name: 🇧🇪 比利时 (Belgium) 19
+  server: leviko-be1683.shopingggg.ir
   port: 52014
   udp: true
   type: vless
@@ -280,21 +251,60 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 22
-  server: 187.55.163.227
-  port: 443
+- name: 🇦🇹 奥地利 (Austria) 20
+  server: 82.110.60.25
+  port: 52014
   udp: true
   type: vless
-  uuid: e819b866-a00e-4880-9186-8051e5c0030d
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  servername: northfield-photo.shop
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 23
-  server: 185.164.175.152
+- name: 🇸🇪 瑞典 (Sweden) 21
+  server: 138.199.55.233
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 22
+  server: 57.129.76.128
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+- name: 🇨🇭 瑞士 (Switzerland) 23
+  server: 82.153.233.61
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 24
+  server: 87.83.1.16
   port: 52014
   udp: true
   type: vless
@@ -313,27 +323,28 @@ proxy-groups:
   - AUTO
   - 🇺🇸 美国 (United States) 01
   - 🇺🇸 美国 (United States) 02
-  - 🇲🇽 墨西哥 (Mexico) 03
+  - 🇺🇸 美国 (United States) 03
   - 🇺🇸 美国 (United States) 04
-  - 🇺🇸 美国 (United States) 05
+  - 🇨🇦 加拿大 (Canada) 05
   - 🇺🇸 美国 (United States) 06
-  - 🇯🇵 日本 (Japan) 07
-  - 🇯🇵 日本 (Japan) 08
-  - 🇰🇷 韩国 (South Korea) 09
-  - 🇨🇦 加拿大 (Canada) 10
-  - 🇨🇦 加拿大 (Canada) 11
-  - 🇯🇵 日本 (Japan) 12
-  - 🇪🇸 西班牙 (Spain) 13
-  - 🇫🇷 法国 (France) 14
-  - 🇨🇴 哥伦比亚 (Colombia) 15
-  - 🇧🇪 比利时 (Belgium) 16
-  - 🇸🇪 瑞典 (Sweden) 17
-  - 🇭🇷 克罗地亚 (Croatia) 18
-  - 🇩🇪 德国 (Germany) 19
-  - 🇬🇧 英国 (United Kingdom) 20
-  - 🇳🇱 荷兰 (Netherlands) 21
-  - 🇩🇪 德国 (Germany) 22
-  - 🇮🇹 意大利 (Italy) 23
+  - 🇨🇦 加拿大 (Canada) 07
+  - 🇹🇼 中国台湾 (Taiwan) 08
+  - 🇱🇹 立陶宛 (Lithuania) 09
+  - 🇦🇹 奥地利 (Austria) 10
+  - 🇵🇱 波兰 (Poland) 11
+  - 🇩🇪 德国 (Germany) 12
+  - 🇩🇪 德国 (Germany) 13
+  - 🇳🇱 荷兰 (Netherlands) 14
+  - 🇩🇪 德国 (Germany) 15
+  - 🇮🇹 意大利 (Italy) 16
+  - 🇮🇹 意大利 (Italy) 17
+  - 🇦🇹 奥地利 (Austria) 18
+  - 🇧🇪 比利时 (Belgium) 19
+  - 🇦🇹 奥地利 (Austria) 20
+  - 🇸🇪 瑞典 (Sweden) 21
+  - 🇫🇷 法国 (France) 22
+  - 🇨🇭 瑞士 (Switzerland) 23
+  - 🇬🇧 英国 (United Kingdom) 24
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -341,26 +352,27 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国 (United States) 01
   - 🇺🇸 美国 (United States) 02
-  - 🇲🇽 墨西哥 (Mexico) 03
+  - 🇺🇸 美国 (United States) 03
   - 🇺🇸 美国 (United States) 04
-  - 🇺🇸 美国 (United States) 05
+  - 🇨🇦 加拿大 (Canada) 05
   - 🇺🇸 美国 (United States) 06
-  - 🇯🇵 日本 (Japan) 07
-  - 🇯🇵 日本 (Japan) 08
-  - 🇰🇷 韩国 (South Korea) 09
-  - 🇨🇦 加拿大 (Canada) 10
-  - 🇨🇦 加拿大 (Canada) 11
-  - 🇯🇵 日本 (Japan) 12
-  - 🇪🇸 西班牙 (Spain) 13
-  - 🇫🇷 法国 (France) 14
-  - 🇨🇴 哥伦比亚 (Colombia) 15
-  - 🇧🇪 比利时 (Belgium) 16
-  - 🇸🇪 瑞典 (Sweden) 17
-  - 🇭🇷 克罗地亚 (Croatia) 18
-  - 🇩🇪 德国 (Germany) 19
-  - 🇬🇧 英国 (United Kingdom) 20
-  - 🇳🇱 荷兰 (Netherlands) 21
-  - 🇩🇪 德国 (Germany) 22
-  - 🇮🇹 意大利 (Italy) 23
+  - 🇨🇦 加拿大 (Canada) 07
+  - 🇹🇼 中国台湾 (Taiwan) 08
+  - 🇱🇹 立陶宛 (Lithuania) 09
+  - 🇦🇹 奥地利 (Austria) 10
+  - 🇵🇱 波兰 (Poland) 11
+  - 🇩🇪 德国 (Germany) 12
+  - 🇩🇪 德国 (Germany) 13
+  - 🇳🇱 荷兰 (Netherlands) 14
+  - 🇩🇪 德国 (Germany) 15
+  - 🇮🇹 意大利 (Italy) 16
+  - 🇮🇹 意大利 (Italy) 17
+  - 🇦🇹 奥地利 (Austria) 18
+  - 🇧🇪 比利时 (Belgium) 19
+  - 🇦🇹 奥地利 (Austria) 20
+  - 🇸🇪 瑞典 (Sweden) 21
+  - 🇫🇷 法国 (France) 22
+  - 🇨🇭 瑞士 (Switzerland) 23
+  - 🇬🇧 英国 (United Kingdom) 24
 rules:
 - MATCH,PROXIES
