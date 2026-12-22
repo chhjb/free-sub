@@ -6,159 +6,49 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 (Italy) 01",
-      "server": "57.131.27.21",
-      "server_port": 8388,
+      "server": "202.50.253.54",
+      "server_port": 2999,
       "method": "aes-256-gcm",
-      "password": "itzvpn@321"
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇮🇹 意大利 (Italy) 02",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 03",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 04",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 05",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 06",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 07",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 08",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 09",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 10",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 11",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 12",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 13",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 14",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 15",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 16",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 17",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 18",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 19",
-      "server": "57.131.27.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
+      "server": "202.50.253.25",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
     },
     {
       "type": "vmess",
-      "tag": "🇮🇹 意大利 (Italy) 20",
-      "server": "202.50.253.33",
+      "tag": "🇮🇹 意大利 (Italy) 03",
+      "server": "185.164.175.62",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇹 意大利 (Italy) 04",
+      "server": "185.164.175.69",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -176,23 +66,7 @@
         "🇮🇹 意大利 (Italy) 01",
         "🇮🇹 意大利 (Italy) 02",
         "🇮🇹 意大利 (Italy) 03",
-        "🇮🇹 意大利 (Italy) 04",
-        "🇮🇹 意大利 (Italy) 05",
-        "🇮🇹 意大利 (Italy) 06",
-        "🇮🇹 意大利 (Italy) 07",
-        "🇮🇹 意大利 (Italy) 08",
-        "🇮🇹 意大利 (Italy) 09",
-        "🇮🇹 意大利 (Italy) 10",
-        "🇮🇹 意大利 (Italy) 11",
-        "🇮🇹 意大利 (Italy) 12",
-        "🇮🇹 意大利 (Italy) 13",
-        "🇮🇹 意大利 (Italy) 14",
-        "🇮🇹 意大利 (Italy) 15",
-        "🇮🇹 意大利 (Italy) 16",
-        "🇮🇹 意大利 (Italy) 17",
-        "🇮🇹 意大利 (Italy) 18",
-        "🇮🇹 意大利 (Italy) 19",
-        "🇮🇹 意大利 (Italy) 20"
+        "🇮🇹 意大利 (Italy) 04"
       ]
     },
     {
@@ -202,23 +76,7 @@
         "🇮🇹 意大利 (Italy) 01",
         "🇮🇹 意大利 (Italy) 02",
         "🇮🇹 意大利 (Italy) 03",
-        "🇮🇹 意大利 (Italy) 04",
-        "🇮🇹 意大利 (Italy) 05",
-        "🇮🇹 意大利 (Italy) 06",
-        "🇮🇹 意大利 (Italy) 07",
-        "🇮🇹 意大利 (Italy) 08",
-        "🇮🇹 意大利 (Italy) 09",
-        "🇮🇹 意大利 (Italy) 10",
-        "🇮🇹 意大利 (Italy) 11",
-        "🇮🇹 意大利 (Italy) 12",
-        "🇮🇹 意大利 (Italy) 13",
-        "🇮🇹 意大利 (Italy) 14",
-        "🇮🇹 意大利 (Italy) 15",
-        "🇮🇹 意大利 (Italy) 16",
-        "🇮🇹 意大利 (Italy) 17",
-        "🇮🇹 意大利 (Italy) 18",
-        "🇮🇹 意大利 (Italy) 19",
-        "🇮🇹 意大利 (Italy) 20"
+        "🇮🇹 意大利 (Italy) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

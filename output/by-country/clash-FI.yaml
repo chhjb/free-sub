@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇬 埃及 (Egypt) 01
-  server: 87.83.235.8
+- name: 🇫🇮 芬兰 (Finland) 01
+  server: 107.149.35.17
   port: 1270
   udp: true
   type: vmess
@@ -15,8 +15,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇬 埃及 (Egypt) 02
-  server: 87.83.235.6
+- name: 🇫🇮 芬兰 (Finland) 02
+  server: leviko-fi1385.shopingggg.ir
   port: 11371
   udp: true
   type: vmess
@@ -31,14 +31,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇪🇬 埃及 (Egypt) 01
-  - 🇪🇬 埃及 (Egypt) 02
+  - 🇫🇮 芬兰 (Finland) 01
+  - 🇫🇮 芬兰 (Finland) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇬 埃及 (Egypt) 01
-  - 🇪🇬 埃及 (Egypt) 02
+  - 🇫🇮 芬兰 (Finland) 01
+  - 🇫🇮 芬兰 (Finland) 02
 rules:
 - MATCH,PROXIES
