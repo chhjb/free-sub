@@ -4,42 +4,29 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇫🇷 法国 (France) 01",
-      "server": "178.93.91.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 02",
-      "server": "172.99.189.239",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "172.99.189.113",
+      "server_port": 8443,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 03",
-      "server": "167.17.64.39",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "adfstat.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 04",
+      "tag": "🇫🇷 法国 (France) 02",
       "server": "57.129.76.128",
       "server_port": 8443,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -60,8 +47,47 @@
     },
     {
       "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 03",
+      "server": "178.92.58.33",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 04",
+      "server": "91.134.82.254",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "🇫🇷 法国 (France) 05",
-      "server": "167.17.64.193",
+      "server": "178.92.58.24",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 06",
+      "server": "172.99.189.239",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -69,6 +95,22 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷 法国 (France) 07",
+      "server": "152.175.12.244",
+      "server_port": 55619,
+      "password": "ca51d8ac-3ad4-4266-b038-bfc478c068d5",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     },
     {
@@ -80,7 +122,9 @@
         "🇫🇷 法国 (France) 02",
         "🇫🇷 法国 (France) 03",
         "🇫🇷 法国 (France) 04",
-        "🇫🇷 法国 (France) 05"
+        "🇫🇷 法国 (France) 05",
+        "🇫🇷 法国 (France) 06",
+        "🇫🇷 法国 (France) 07"
       ]
     },
     {
@@ -91,7 +135,9 @@
         "🇫🇷 法国 (France) 02",
         "🇫🇷 法国 (France) 03",
         "🇫🇷 法国 (France) 04",
-        "🇫🇷 法国 (France) 05"
+        "🇫🇷 法国 (France) 05",
+        "🇫🇷 法国 (France) 06",
+        "🇫🇷 法国 (France) 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
