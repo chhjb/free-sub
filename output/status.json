@@ -1,64 +1,64 @@
 {
-  "updated": "2026-12-23 10:10:43 UTC",
-  "elapsed_sec": 626.7,
-  "fetched": 148968,
+  "updated": "2026-12-23 19:09:36 UTC",
+  "elapsed_sec": 593.1,
+  "fetched": 154765,
   "candidates": 1200,
-  "alive": 4803,
-  "unique": 260,
+  "alive": 4825,
+  "unique": 249,
   "residential": 1,
   "quality_note": "verified: no SS + CN GlobalPing port probe + history; top: Asia/VLESS/Hy2 bias; overseas CI alone is not enough",
   "by_type": {
-    "datacenter": 247,
-    "unknown": 12,
+    "datacenter": 238,
+    "unknown": 10,
     "residential": 1
   },
   "by_proto": {
-    "shadowsocks": 69,
-    "vless": 65,
+    "shadowsocks": 99,
+    "vless": 55,
     "hysteria2": 3,
-    "vmess": 121,
-    "trojan": 2
+    "vmess": 88,
+    "trojan": 4
   },
   "top_countries": [
     [
       "US",
-      111
+      106
     ],
     [
       "DE",
-      20
+      24
     ],
     [
       "BE",
-      15
-    ],
-    [
-      "NL",
       14
     ],
     [
-      "CH",
-      8
+      "NL",
+      11
     ],
     [
       "SG",
-      8
-    ],
-    [
-      "JP",
-      7
+      11
     ],
     [
       "CA",
-      7
+      9
+    ],
+    [
+      "CH",
+      9
+    ],
+    [
+      "GB",
+      8
+    ],
+    [
+      "SE",
+      8
     ],
     [
       "IT",
-      7
-    ],
-    [
-      "ES",
-      7
+      8
     ]
   ],
   "feeds": {
