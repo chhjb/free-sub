@@ -4,9 +4,46 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 01",
-      "server": "142.202.51.47",
+      "server": "142.202.51.22",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 02",
+      "server": "87.82.61.45",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 03",
+      "server": "87.82.61.88",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇬🇧 英国 (United Kingdom) 04",
+      "server": "142.202.51.113",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -17,17 +54,12 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 02",
-      "server": "185.176.206.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 05",
+      "server": "172.99.190.19",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
@@ -35,7 +67,10 @@
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02"
+        "🇬🇧 英国 (United Kingdom) 02",
+        "🇬🇧 英国 (United Kingdom) 03",
+        "🇬🇧 英国 (United Kingdom) 04",
+        "🇬🇧 英国 (United Kingdom) 05"
       ]
     },
     {
@@ -43,7 +78,10 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02"
+        "🇬🇧 英国 (United Kingdom) 02",
+        "🇬🇧 英国 (United Kingdom) 03",
+        "🇬🇧 英国 (United Kingdom) 04",
+        "🇬🇧 英国 (United Kingdom) 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,66 +5,72 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇭 瑞士 (Switzerland) 01
-  server: 79.127.184.112
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 02
-  server: 82.153.233.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 03
-  server: 178.83.209.135
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 04
-  server: 178.83.209.117
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 05
   server: 134.195.199.19
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 06
-  server: cli3068.ch2-dlw31.wcloud.su
-  port: 8443
+- name: 🇨🇭 瑞士 (Switzerland) 02
+  server: 186.190.215.171
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 03
+  server: 178.83.209.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 04
+  server: 178.83.209.169
+  port: 52014
   udp: true
   type: vless
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-  tls: true
-  servername: cli3068.ch2-dlw31.wcloud.su
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇨🇭 瑞士 (Switzerland) 07
-  server: app-twr-5.worlds-aii-agents.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2c6a3a26-6971-4011-8f09-3caa3338d775
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: NB0dUNUoBhdQpIxh4u2H9lVfeLZnqWCmMQzwfWXELX0
-    short-id: 9df11200c6c70f3b
-  servername: assets-twr-5.worlds-aii-agents.com
-  client-fingerprint: chrome
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇭 瑞士 (Switzerland) 05
+  server: 178.83.209.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 06
+  server: 178.83.209.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 07
+  server: 178.83.209.96
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇨🇭 瑞士 (Switzerland) 08
   server: 82.153.233.6
   port: 11371
@@ -76,24 +82,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 09
-  server: 178.83.209.132
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 10
-  server: 82.153.233.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -107,8 +95,6 @@ proxy-groups:
   - 🇨🇭 瑞士 (Switzerland) 06
   - 🇨🇭 瑞士 (Switzerland) 07
   - 🇨🇭 瑞士 (Switzerland) 08
-  - 🇨🇭 瑞士 (Switzerland) 09
-  - 🇨🇭 瑞士 (Switzerland) 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -122,7 +108,5 @@ proxy-groups:
   - 🇨🇭 瑞士 (Switzerland) 06
   - 🇨🇭 瑞士 (Switzerland) 07
   - 🇨🇭 瑞士 (Switzerland) 08
-  - 🇨🇭 瑞士 (Switzerland) 09
-  - 🇨🇭 瑞士 (Switzerland) 10
 rules:
 - MATCH,PROXIES

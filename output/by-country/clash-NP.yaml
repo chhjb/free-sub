@@ -4,8 +4,15 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇰 斯洛伐克 (Slovakia) 01
-  server: leviko-sk4030.shopingggg.ir
+- name: 🇳🇵 尼泊尔 (Nepal) 01
+  server: 147.136.86.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇵 尼泊尔 (Nepal) 02
+  server: 147.136.86.7
   port: 52014
   udp: true
   type: vless
@@ -16,31 +23,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇰 斯洛伐克 (Slovakia) 02
-  server: 178.83.150.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇰 斯洛伐克 (Slovakia) 01
-  - 🇸🇰 斯洛伐克 (Slovakia) 02
+  - 🇳🇵 尼泊尔 (Nepal) 01
+  - 🇳🇵 尼泊尔 (Nepal) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇰 斯洛伐克 (Slovakia) 01
-  - 🇸🇰 斯洛伐克 (Slovakia) 02
+  - 🇳🇵 尼泊尔 (Nepal) 01
+  - 🇳🇵 尼泊尔 (Nepal) 02
 rules:
 - MATCH,PROXIES

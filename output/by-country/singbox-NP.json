@@ -4,9 +4,17 @@
   },
   "outbounds": [
     {
+      "type": "shadowsocks",
+      "tag": "🇳🇵 尼泊尔 (Nepal) 01",
+      "server": "147.136.86.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
-      "tag": "🇸🇰 斯洛伐克 (Slovakia) 01",
-      "server": "leviko-sk4030.shopingggg.ir",
+      "tag": "🇳🇵 尼泊尔 (Nepal) 02",
+      "server": "147.136.86.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -15,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -25,33 +33,20 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇰 斯洛伐克 (Slovakia) 02",
-      "server": "178.83.150.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇰 斯洛伐克 (Slovakia) 01",
-        "🇸🇰 斯洛伐克 (Slovakia) 02"
+        "🇳🇵 尼泊尔 (Nepal) 01",
+        "🇳🇵 尼泊尔 (Nepal) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇰 斯洛伐克 (Slovakia) 01",
-        "🇸🇰 斯洛伐克 (Slovakia) 02"
+        "🇳🇵 尼泊尔 (Nepal) 01",
+        "🇳🇵 尼泊尔 (Nepal) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
