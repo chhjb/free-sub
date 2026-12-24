@@ -5,52 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: hysteria.udpgw.com
-  port: 8443
+  server: 217.217.212.9
+  port: 19999
   udp: true
-  type: hysteria2
-  password: HowdyHysteria2023w0W
-  sni: hysteria.udpgw.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: HysteriaHowdy
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇱 荷兰 (Netherlands) 02
-  server: 95.155.131.153
+  server: leviko-nl6758.shopingggg.ir
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 89.222.112.203
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 04
-  server: 95.155.131.171
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 05
-  server: 82.38.31.61
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 06
-  server: 82.38.31.162
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 07
-  server: 95.155.131.142
+  server: 82.23.165.25
   port: 52014
   udp: true
   type: vless
@@ -62,29 +31,34 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 08
-  server: app.streamru16.net
+- name: 🇳🇱 荷兰 (Netherlands) 04
+  server: 164.37.224.245
   port: 443
   udp: true
   type: vless
-  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
-  flow: xtls-rprx-vision
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  servername: app.streamru16.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 09
-  server: 209.38.42.238
-  port: 1270
+  reality-opts:
+    public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
+    short-id: 6d289ff0f47c0aac
+  servername: 961ec0g.nl13.h1clayd.click
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7d5abcd7d8a1
+- name: 🇳🇱 荷兰 (Netherlands) 05
+  server: 79.182.70.220
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 10
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 06
   server: 188.221.171.8
   port: 1270
   udp: true
@@ -95,16 +69,41 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 11
-  server: 91.211.27.231
-  port: 42848
+- name: 🇳🇱 荷兰 (Netherlands) 07
+  server: 217.217.212.6
+  port: 11371
   udp: true
-  type: hysteria2
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  sni: 171.22.183.158
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 12
-  server: 217.217.212.7
+- name: 🇳🇱 荷兰 (Netherlands) 08
+  server: 109.66.98.131
+  port: 443
+  udp: true
+  type: vless
+  uuid: db454a20-48b6-4003-8d7a-9990507a23ec
+  tls: true
+  reality-opts:
+    public-key: 8H28co0SYxzVaS-mCGXF0MsNUWktak0b3LV5E9XsmD8
+    short-id: 171b9d812e93e16a
+  servername: b668cag.nl26.kettlemoor.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 9b0e0f920da9
+- name: 🇳🇱 荷兰 (Netherlands) 09
+  server: 51.170.180.118
+  port: 45819
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: zhhtUg8exw2TxsQbk5au7KC2UDR+H7NwHwBojOPYwm0=
+- name: 🇳🇱 荷兰 (Netherlands) 10
+  server: 217.217.212.25
   port: 52014
   udp: true
   type: vless
@@ -115,6 +114,33 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 11
+  server: 82.24.154.98
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  reality-opts:
+    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
+    short-id: fc8e5fe34703dbb7
+  servername: a5f590g.nl15.fenwould.pics
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 929bd1552ca3
+- name: 🇳🇱 荷兰 (Netherlands) 12
+  server: 79.182.72.77
+  port: 443
+  udp: true
+  type: vless
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  tls: true
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  servername: 4d4f0et.ee5.tidalnest.shop
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES

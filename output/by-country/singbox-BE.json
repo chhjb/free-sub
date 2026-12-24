@@ -4,9 +4,41 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇧🇪 比利时 (Belgium) 01",
-      "server": "82.152.192.207",
+      "server": "82.152.192.103",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇪 比利时 (Belgium) 02",
+      "server": "leviko-be3244.shopingggg.ir",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇪 比利时 (Belgium) 03",
+      "server": "82.152.192.226",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇪 比利时 (Belgium) 04",
+      "server": "188.191.111.19",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 05",
+      "server": "82.152.192.21",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -17,9 +49,22 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 06",
+      "server": "82.152.192.161",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇧🇪 比利时 (Belgium) 02",
-      "server": "leviko-be5155.shopingggg.ir",
+      "tag": "🇧🇪 比利时 (Belgium) 07",
+      "server": "82.152.192.20",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -28,7 +73,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -39,8 +84,21 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇪 比利时 (Belgium) 03",
-      "server": "82.152.192.50",
+      "tag": "🇧🇪 比利时 (Belgium) 08",
+      "server": "82.152.192.167",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 09",
+      "server": "leviko-be5197.shopingggg.ir",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -57,7 +115,13 @@
         "auto",
         "🇧🇪 比利时 (Belgium) 01",
         "🇧🇪 比利时 (Belgium) 02",
-        "🇧🇪 比利时 (Belgium) 03"
+        "🇧🇪 比利时 (Belgium) 03",
+        "🇧🇪 比利时 (Belgium) 04",
+        "🇧🇪 比利时 (Belgium) 05",
+        "🇧🇪 比利时 (Belgium) 06",
+        "🇧🇪 比利时 (Belgium) 07",
+        "🇧🇪 比利时 (Belgium) 08",
+        "🇧🇪 比利时 (Belgium) 09"
       ]
     },
     {
@@ -66,7 +130,13 @@
       "outbounds": [
         "🇧🇪 比利时 (Belgium) 01",
         "🇧🇪 比利时 (Belgium) 02",
-        "🇧🇪 比利时 (Belgium) 03"
+        "🇧🇪 比利时 (Belgium) 03",
+        "🇧🇪 比利时 (Belgium) 04",
+        "🇧🇪 比利时 (Belgium) 05",
+        "🇧🇪 比利时 (Belgium) 06",
+        "🇧🇪 比利时 (Belgium) 07",
+        "🇧🇪 比利时 (Belgium) 08",
+        "🇧🇪 比利时 (Belgium) 09"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇸🇬 新加坡 (Singapore) 01",
-      "server": "178.83.114.34",
+      "server": "178.83.114.43",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -27,7 +27,7 @@
     {
       "type": "vless",
       "tag": "🇸🇬 新加坡 (Singapore) 02",
-      "server": "178.83.114.88",
+      "server": "178.83.114.61",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -36,7 +36,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -46,37 +46,34 @@
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇸🇬 新加坡 (Singapore) 03",
-      "server": "172.104.58.226",
+      "server": "43.156.36.253",
       "server_port": 443,
-      "uuid": "b57c4221-a838-408c-8ca6-2e7ca1329ae1",
+      "password": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0",
       "tls": {
         "enabled": true,
-        "server_name": "freenettunneling.sahanwickraramasinghe.tech",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "server_name": "tx-hy2",
+        "insecure": true
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vmess",
       "tag": "🇸🇬 新加坡 (Singapore) 04",
-      "server": "66.90.116.144",
-      "server_port": 443,
-      "password": "ff7af332-575f-4078-b4cc-0c6945a90fa6",
+      "server": "178.83.114.53",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "app.streamru30.net",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
     {
       "type": "vmess",
       "tag": "🇸🇬 新加坡 (Singapore) 05",
-      "server": "178.83.114.51",
+      "server": "178.83.114.33",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",

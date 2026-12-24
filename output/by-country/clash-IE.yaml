@@ -5,29 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01
-  server: aws32-6220.ir-learn.com
+  server: 63.33.112.153
   port: 443
   udp: true
   type: vless
-  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
+  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
   tls: true
-  servername: aws32-6220.ir-learn.com
+  servername: aws95-03d6.ir-learn.com
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
+    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
+- name: 🇮🇪 爱尔兰 (Ireland) 02
+  server: aws5.ir-learn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
+  tls: true
+  servername: aws5.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=65sef1es23f4ef1s6ef4se3f1se5f4s569663639526
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇪 爱尔兰 (Ireland) 01
+  - 🇮🇪 爱尔兰 (Ireland) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇪 爱尔兰 (Ireland) 01
+  - 🇮🇪 爱尔兰 (Ireland) 02
 rules:
 - MATCH,PROXIES
