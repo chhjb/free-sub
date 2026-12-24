@@ -5,16 +5,16 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 01",
-      "server": "103.14.27.239",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 01",
+      "server": "82.22.99.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 02",
-      "server": "151.245.115.18",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 02",
+      "server": "82.22.99.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -24,16 +24,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇷 巴西 (Brazil) 01",
-        "🇧🇷 巴西 (Brazil) 02"
+        "🇧🇬 保加利亚 (Bulgaria) 01",
+        "🇧🇬 保加利亚 (Bulgaria) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇷 巴西 (Brazil) 01",
-        "🇧🇷 巴西 (Brazil) 02"
+        "🇧🇬 保加利亚 (Bulgaria) 01",
+        "🇧🇬 保加利亚 (Bulgaria) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

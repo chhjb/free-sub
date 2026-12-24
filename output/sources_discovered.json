@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 18:59:46 UTC",
+  "updated": "2026-12-24 01:29:08 UTC",
   "count": 70,
   "urls": [
     "https://cdn.jsdelivr.net/gh/LeilaoMi/AutoMergePublicNodes-Optimized@main/output/verified.txt",
@@ -50,27 +50,27 @@
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt",
     "https://raw.githubusercontent.com/python-net-dev/anytls-vless-reality-hysteria2-tuic-ss/refs/heads/main/.github/links/v2.txt",
     "https://tglaoshiji.github.io/nodeshare/v2ray.txt",
-    "https://node.nodefree.me/2026/12/20261223.txt",
+    "https://node.nodefree.me/2026/12/20261224.txt",
     "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt",
     "https://raw.githubusercontent.com/clashv2ray-hub/v2rayfree/refs/heads/main/v2ray.txt",
     "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
-    "https://oss.oneclash.cc/2026/12/20261223.txt",
-    "https://static.v2rayshare.net/2026/12/20261223.txt",
-    "https://nodesub.clashstair.com/2026/12/clashstair-20261223.txt",
-    "https://nodesub.shareclash.com/2026/12/shareclash-20261223.txt",
-    "https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-20261223.txt",
-    "https://nodesub.freenodesub.com/2026/12/freenodesub-20261223.txt",
+    "https://oss.oneclash.cc/2026/12/20261224.txt",
+    "https://static.v2rayshare.net/2026/12/20261224.txt",
+    "https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-20261224.txt",
     "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt",
     "https://raw.githubusercontent.com/WLget/V2Ray_configs_64/refs/heads/master/ConfigSub_list.txt",
     "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/top100.txt",
     "https://clashfree.cc/sub/v2ray.txt",
     "https://radarhub.top/v2ray.txt",
     "https://raw.githubusercontent.com/chaishpish/free_server_v2ray/main/@TFMTProto",
-    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
     "https://raw.githubusercontent.com/ts-sf/fly/main/clash",
     "https://github.com/snakem982/proxypool",
     "https://raw.githubusercontent.com/snakem982/proxypool/main/source/sing-box-2.json",
     "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
-    "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt"
+    "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
+    "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+    "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
+    "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml",
+    "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/base64.txt"
   ]
 }
