@@ -4,64 +4,18 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇸🇬 新加坡 (Singapore) 01",
-      "server": "178.83.114.43",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 02",
-      "server": "178.83.114.61",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇸🇬 新加坡 (Singapore) 03",
-      "server": "43.156.36.253",
-      "server_port": 443,
-      "password": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0",
-      "tls": {
-        "enabled": true,
-        "server_name": "tx-hy2",
-        "insecure": true
-      }
+      "server": "68.183.235.240",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 04",
-      "server": "178.83.114.53",
-      "server_port": 1270,
+      "tag": "🇸🇬 新加坡 (Singapore) 02",
+      "server": "178.83.114.60",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -72,8 +26,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 05",
-      "server": "178.83.114.33",
+      "tag": "🇸🇬 新加坡 (Singapore) 03",
+      "server": "178.83.114.24",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -90,9 +44,7 @@
         "auto",
         "🇸🇬 新加坡 (Singapore) 01",
         "🇸🇬 新加坡 (Singapore) 02",
-        "🇸🇬 新加坡 (Singapore) 03",
-        "🇸🇬 新加坡 (Singapore) 04",
-        "🇸🇬 新加坡 (Singapore) 05"
+        "🇸🇬 新加坡 (Singapore) 03"
       ]
     },
     {
@@ -101,9 +53,7 @@
       "outbounds": [
         "🇸🇬 新加坡 (Singapore) 01",
         "🇸🇬 新加坡 (Singapore) 02",
-        "🇸🇬 新加坡 (Singapore) 03",
-        "🇸🇬 新加坡 (Singapore) 04",
-        "🇸🇬 新加坡 (Singapore) 05"
+        "🇸🇬 新加坡 (Singapore) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

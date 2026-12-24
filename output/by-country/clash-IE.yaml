@@ -5,31 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01
-  server: 63.33.112.153
+  server: 40.180.36.153
   port: 443
   udp: true
   type: vless
-  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
+  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
   tls: true
-  servername: aws95-03d6.ir-learn.com
+  servername: aws32-6220.ir-learn.com
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
+    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
 - name: 🇮🇪 爱尔兰 (Ireland) 02
-  server: aws5.ir-learn.com
+  server: aws4873-91dd.ir-learn.com
   port: 443
   udp: true
   type: vless
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
+  uuid: 50dbb011-4bed-4354-b657-eb464aea0a05
   tls: true
-  servername: aws5.ir-learn.com
+  servername: aws4873-91dd.ir-learn.com
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=65sef1es23f4ef1s6ef4se3f1se5f4s569663639526
+    path: /Cpanel/Api/Logs/key=qsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx
 proxy-groups:
 - name: PROXIES
   type: select
