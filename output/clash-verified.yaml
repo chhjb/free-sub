@@ -4,21 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01
-  server: 88.216.193.204
-  port: 443
-  udp: true
-  type: vless
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
-    short-id: cb8f5700dbc2f15f
-  servername: jp.bvps.cloud
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 02
-  server: 45.43.206.88
+- name: 🇺🇸 美国 (United States) 01
+  server: 173.232.186.34
   port: 52014
   udp: true
   type: vless
@@ -30,16 +17,34 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 03
-  server: 185.184.223.135
-  port: 443
+- name: 🇺🇸 美国 (United States) 02
+  server: 169.197.141.182
+  port: 52014
   udp: true
-  type: hysteria2
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  sni: 'off'
-  skip-cert-verify: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 03
+  server: 38.91.101.183
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇺🇸 美国 (United States) 04
-  server: 15.204.106.176
+  server: 38.91.100.181
   port: 52014
   udp: true
   type: vless
@@ -52,7 +57,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇺🇸 美国 (United States) 05
-  server: 45.43.206.97
+  server: 31.56.102.16
   port: 52014
   udp: true
   type: vless
@@ -64,8 +69,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 06
-  server: 45.43.192.25
+- name: 🇨🇦 加拿大 (Canada) 06
+  server: 178.93.212.205
   port: 52014
   udp: true
   type: vless
@@ -76,9 +81,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 07
-  server: 172.252.128.34
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 07
+  server: 178.93.212.196
   port: 52014
   udp: true
   type: vless
@@ -91,7 +96,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇯🇵 日本 (Japan) 08
-  server: 31.76.91.98
+  server: fuji.etherhub.cc
   port: 443
   udp: true
   type: vless
@@ -102,35 +107,9 @@ proxies:
     public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
     short-id: bd6f67b6b2152b45
   servername: fuji.etherhub.cc
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 09
-  server: 158.247.239.153
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇲🇽 墨西哥 (Mexico) 10
-  server: 151.242.20.25
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 11
-  server: 178.83.114.25
+  client-fingerprint: firefox
+- name: 🇧🇪 比利时 (Belgium) 09
+  server: 82.152.192.224
   port: 52014
   udp: true
   type: vless
@@ -142,8 +121,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 12
-  server: 178.93.212.223
+- name: 🇧🇪 比利时 (Belgium) 10
+  server: 82.152.192.192
   port: 52014
   udp: true
   type: vless
@@ -155,8 +134,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 13
-  server: 178.93.212.79
+- name: 🇪🇸 西班牙 (Spain) 11
+  server: 151.247.78.61
   port: 52014
   udp: true
   type: vless
@@ -168,41 +147,52 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇪🇸 西班牙 (Spain) 12
+  server: 93.177.115.61
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01
+  - 🇺🇸 美国 (United States) 01
   - 🇺🇸 美国 (United States) 02
-  - 🇯🇵 日本 (Japan) 03
+  - 🇺🇸 美国 (United States) 03
   - 🇺🇸 美国 (United States) 04
   - 🇺🇸 美国 (United States) 05
-  - 🇺🇸 美国 (United States) 06
-  - 🇺🇸 美国 (United States) 07
+  - 🇨🇦 加拿大 (Canada) 06
+  - 🇨🇦 加拿大 (Canada) 07
   - 🇯🇵 日本 (Japan) 08
-  - 🇰🇷 韩国 (South Korea) 09
-  - 🇲🇽 墨西哥 (Mexico) 10
-  - 🇸🇬 新加坡 (Singapore) 11
-  - 🇨🇦 加拿大 (Canada) 12
-  - 🇨🇦 加拿大 (Canada) 13
+  - 🇧🇪 比利时 (Belgium) 09
+  - 🇧🇪 比利时 (Belgium) 10
+  - 🇪🇸 西班牙 (Spain) 11
+  - 🇪🇸 西班牙 (Spain) 12
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01
+  - 🇺🇸 美国 (United States) 01
   - 🇺🇸 美国 (United States) 02
-  - 🇯🇵 日本 (Japan) 03
+  - 🇺🇸 美国 (United States) 03
   - 🇺🇸 美国 (United States) 04
   - 🇺🇸 美国 (United States) 05
-  - 🇺🇸 美国 (United States) 06
-  - 🇺🇸 美国 (United States) 07
+  - 🇨🇦 加拿大 (Canada) 06
+  - 🇨🇦 加拿大 (Canada) 07
   - 🇯🇵 日本 (Japan) 08
-  - 🇰🇷 韩国 (South Korea) 09
-  - 🇲🇽 墨西哥 (Mexico) 10
-  - 🇸🇬 新加坡 (Singapore) 11
-  - 🇨🇦 加拿大 (Canada) 12
-  - 🇨🇦 加拿大 (Canada) 13
+  - 🇧🇪 比利时 (Belgium) 09
+  - 🇧🇪 比利时 (Belgium) 10
+  - 🇪🇸 西班牙 (Spain) 11
+  - 🇪🇸 西班牙 (Spain) 12
 rules:
 - MATCH,PROXIES
