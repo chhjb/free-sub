@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 爱尔兰 (Ireland) 01
-  server: 151.245.149.16
+- name: 🇧🇷 巴西 (Brazil) 01
+  server: 151.244.213.7
   port: 52014
   udp: true
   type: vless
@@ -17,22 +17,22 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇮🇪 爱尔兰 (Ireland) 02
-  server: 51.24.71.12
-  port: 443
+- name: 🇧🇷 巴西 (Brazil) 02
+  server: 151.245.115.16
+  port: 52014
   udp: true
   type: vless
-  uuid: 576e7234-470e-4fef-b094-6d1ddad49d35
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: aws49-1d3e.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo
-- name: 🇮🇪 爱尔兰 (Ireland) 03
-  server: 151.245.149.17
-  port: 1270
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇧🇷 巴西 (Brazil) 03
+  server: 151.244.213.33
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -46,16 +46,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 爱尔兰 (Ireland) 01
-  - 🇮🇪 爱尔兰 (Ireland) 02
-  - 🇮🇪 爱尔兰 (Ireland) 03
+  - 🇧🇷 巴西 (Brazil) 01
+  - 🇧🇷 巴西 (Brazil) 02
+  - 🇧🇷 巴西 (Brazil) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 爱尔兰 (Ireland) 01
-  - 🇮🇪 爱尔兰 (Ireland) 02
-  - 🇮🇪 爱尔兰 (Ireland) 03
+  - 🇧🇷 巴西 (Brazil) 01
+  - 🇧🇷 巴西 (Brazil) 02
+  - 🇧🇷 巴西 (Brazil) 03
 rules:
 - MATCH,PROXIES
