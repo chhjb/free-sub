@@ -6,35 +6,33 @@
     {
       "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 01",
-      "server": "40.180.36.153",
-      "server_port": 443,
-      "uuid": "b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4",
+      "server": "151.245.149.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "aws32-6220.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol"
       }
     },
     {
       "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 02",
-      "server": "aws4873-91dd.ir-learn.com",
+      "server": "51.24.71.12",
       "server_port": 443,
-      "uuid": "50dbb011-4bed-4354-b657-eb464aea0a05",
+      "uuid": "576e7234-470e-4fef-b094-6d1ddad49d35",
       "tls": {
         "enabled": true,
-        "server_name": "aws4873-91dd.ir-learn.com",
+        "server_name": "aws49-1d3e.ir-learn.com",
         "insecure": false,
         "alpn": [
           "http/1.1"
@@ -46,7 +44,20 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=qsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx"
+        "path": "/Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 03",
+      "server": "151.245.149.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -55,7 +66,8 @@
       "outbounds": [
         "auto",
         "🇮🇪 爱尔兰 (Ireland) 01",
-        "🇮🇪 爱尔兰 (Ireland) 02"
+        "🇮🇪 爱尔兰 (Ireland) 02",
+        "🇮🇪 爱尔兰 (Ireland) 03"
       ]
     },
     {
@@ -63,7 +75,8 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇪 爱尔兰 (Ireland) 01",
-        "🇮🇪 爱尔兰 (Ireland) 02"
+        "🇮🇪 爱尔兰 (Ireland) 02",
+        "🇮🇪 爱尔兰 (Ireland) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

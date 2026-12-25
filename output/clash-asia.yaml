@@ -4,8 +4,72 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01
-  server: 151.247.44.7
+- name: 🇸🇬 新加坡 (Singapore) 01
+  server: 162.159.152.81
+  port: 443
+  udp: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇮🇩 印尼 (Indonesia) 02
+  server: www.musinsa.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇹🇼 中国台湾 (Taiwan) 03
+  server: 136.176.200.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 04
+  server: 8.211.174.191
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 05
+  server: 88.216.193.165
+  port: 443
+  udp: true
+  type: vless
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
+    short-id: cb8f5700dbc2f15f
+  servername: jp.bvps.cloud
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 06
+  server: 84.247.155.196
+  port: 80
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇵🇭 菲律宾 (Philippines) 07
+  server: 217.119.143.9
   port: 52014
   udp: true
   type: vless
@@ -17,7 +81,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 02
+- name: 🇹🇭 泰国 (Thailand) 08
   server: 82.110.49.7
   port: 52014
   udp: true
@@ -30,30 +94,129 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇻🇳 越南 (Vietnam) 03 (家宽)
-  server: 123.31.38.177
+- name: 🇮🇩 印尼 (Indonesia) 09
+  server: 87.229.48.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 04
-  server: 68.183.235.240
-  port: 8080
+- name: 🇰🇷 韩国 (South Korea) 10
+  server: 158.247.239.153
+  port: 52014
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇭🇰 中国香港 (Hong Kong) 05
-  server: peaceful-lamprey.otter826.click
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 11
+  server: 187.54.52.254
+  port: 15670
+  udp: true
+  type: vless
+  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
+    short-id: d405e0cb146f67f2
+  servername: www.lovelive-anime.jp
+  client-fingerprint: ios
+- name: 🇸🇬 新加坡 (Singapore) 12
+  server: 149.88.107.38
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 13
+  server: 91.124.168.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 14
+  server: 149.88.106.68
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇹🇼 中国台湾 (Taiwan) 15
+  server: 103.115.109.49
   port: 443
   udp: true
-  type: trojan
-  password: UX82473651
-  sni: peaceful-lamprey.otter826.click
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 06
-  server: 178.83.114.24
+- name: 🇯🇵 日本 (Japan) 16
+  server: 104.19.34.37
+  port: 443
+  udp: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇸🇬 新加坡 (Singapore) 17
+  server: 172.66.40.229
+  port: 2096
+  udp: true
+  type: vless
+  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- name: 🇯🇵 日本 (Japan) 18
+  server: 82.47.148.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 19
+  server: 178.83.114.105
   port: 11371
   udp: true
   type: vmess
@@ -63,8 +226,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 07
-  server: 178.83.114.60
+- name: 🇸🇬 新加坡 (Singapore) 20
+  server: 149.88.107.51
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 21
+  server: 178.83.114.78
   port: 11371
   udp: true
   type: vmess
@@ -74,48 +248,118 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 08
-  server: 84.247.155.196
-  port: 80
+- name: 🇭🇰 中国香港 (Hong Kong) 22
+  server: 151.247.44.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇻🇳 越南 (Vietnam) 23
+  server: 150.95.109.109
+  port: 2086
+  udp: true
+  type: vless
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+- name: 🇯🇵 日本 (Japan) 24
+  server: 188.114.99.0
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 25
+  server: 8.211.128.146
+  port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇭🇰 中国香港 (Hong Kong) 09
-  server: 103.73.67.112
-  port: 8402
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 26
+  server: 188.120.225.85
+  port: 41448
   udp: true
-  type: hysteria2
-  password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
-  sni: 103.73.67.112
-  skip-cert-verify: true
+  type: vless
+  uuid: 3f65c8c2-43e1-4552-89f1-912fa683ad41
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
+    short-id: 09f696119a54ea3c
+  servername: www.booking.com
+  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01
-  - 🇹🇭 泰国 (Thailand) 02
-  - 🇻🇳 越南 (Vietnam) 03 (家宽)
-  - 🇸🇬 新加坡 (Singapore) 04
-  - 🇭🇰 中国香港 (Hong Kong) 05
-  - 🇸🇬 新加坡 (Singapore) 06
-  - 🇸🇬 新加坡 (Singapore) 07
-  - 🇯🇵 日本 (Japan) 08
-  - 🇭🇰 中国香港 (Hong Kong) 09
+  - 🇸🇬 新加坡 (Singapore) 01
+  - 🇮🇩 印尼 (Indonesia) 02
+  - 🇹🇼 中国台湾 (Taiwan) 03
+  - 🇯🇵 日本 (Japan) 04
+  - 🇯🇵 日本 (Japan) 05
+  - 🇯🇵 日本 (Japan) 06
+  - 🇵🇭 菲律宾 (Philippines) 07
+  - 🇹🇭 泰国 (Thailand) 08
+  - 🇮🇩 印尼 (Indonesia) 09
+  - 🇰🇷 韩国 (South Korea) 10
+  - 🇭🇰 中国香港 (Hong Kong) 11
+  - 🇸🇬 新加坡 (Singapore) 12
+  - 🇸🇬 新加坡 (Singapore) 13
+  - 🇸🇬 新加坡 (Singapore) 14
+  - 🇹🇼 中国台湾 (Taiwan) 15
+  - 🇯🇵 日本 (Japan) 16
+  - 🇸🇬 新加坡 (Singapore) 17
+  - 🇯🇵 日本 (Japan) 18
+  - 🇸🇬 新加坡 (Singapore) 19
+  - 🇸🇬 新加坡 (Singapore) 20
+  - 🇸🇬 新加坡 (Singapore) 21
+  - 🇭🇰 中国香港 (Hong Kong) 22
+  - 🇻🇳 越南 (Vietnam) 23
+  - 🇯🇵 日本 (Japan) 24
+  - 🇯🇵 日本 (Japan) 25
+  - 🇯🇵 日本 (Japan) 26
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01
-  - 🇹🇭 泰国 (Thailand) 02
-  - 🇻🇳 越南 (Vietnam) 03 (家宽)
-  - 🇸🇬 新加坡 (Singapore) 04
-  - 🇭🇰 中国香港 (Hong Kong) 05
-  - 🇸🇬 新加坡 (Singapore) 06
-  - 🇸🇬 新加坡 (Singapore) 07
-  - 🇯🇵 日本 (Japan) 08
-  - 🇭🇰 中国香港 (Hong Kong) 09
+  - 🇸🇬 新加坡 (Singapore) 01
+  - 🇮🇩 印尼 (Indonesia) 02
+  - 🇹🇼 中国台湾 (Taiwan) 03
+  - 🇯🇵 日本 (Japan) 04
+  - 🇯🇵 日本 (Japan) 05
+  - 🇯🇵 日本 (Japan) 06
+  - 🇵🇭 菲律宾 (Philippines) 07
+  - 🇹🇭 泰国 (Thailand) 08
+  - 🇮🇩 印尼 (Indonesia) 09
+  - 🇰🇷 韩国 (South Korea) 10
+  - 🇭🇰 中国香港 (Hong Kong) 11
+  - 🇸🇬 新加坡 (Singapore) 12
+  - 🇸🇬 新加坡 (Singapore) 13
+  - 🇸🇬 新加坡 (Singapore) 14
+  - 🇹🇼 中国台湾 (Taiwan) 15
+  - 🇯🇵 日本 (Japan) 16
+  - 🇸🇬 新加坡 (Singapore) 17
+  - 🇯🇵 日本 (Japan) 18
+  - 🇸🇬 新加坡 (Singapore) 19
+  - 🇸🇬 新加坡 (Singapore) 20
+  - 🇸🇬 新加坡 (Singapore) 21
+  - 🇭🇰 中国香港 (Hong Kong) 22
+  - 🇻🇳 越南 (Vietnam) 23
+  - 🇯🇵 日本 (Japan) 24
+  - 🇯🇵 日本 (Japan) 25
+  - 🇯🇵 日本 (Japan) 26
 rules:
 - MATCH,PROXIES

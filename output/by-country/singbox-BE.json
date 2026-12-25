@@ -4,30 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇧🇪 比利时 (Belgium) 01",
-      "server": "82.152.192.232",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
+      "server": "195.86.42.144",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
       "tag": "🇧🇪 比利时 (Belgium) 02",
-      "server": "188.191.111.47",
+      "server": "82.152.192.51",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -36,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -48,7 +35,7 @@
     {
       "type": "vless",
       "tag": "🇧🇪 比利时 (Belgium) 03",
-      "server": "82.152.192.248",
+      "server": "82.152.192.184",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -69,7 +56,7 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 04",
-      "server": "82.152.192.77",
+      "server": "82.152.192.43",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -82,7 +69,33 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 05",
-      "server": "82.152.192.31",
+      "server": "82.152.192.108",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 06",
+      "server": "188.191.111.16",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 07",
+      "server": "82.152.192.217",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -101,7 +114,9 @@
         "🇧🇪 比利时 (Belgium) 02",
         "🇧🇪 比利时 (Belgium) 03",
         "🇧🇪 比利时 (Belgium) 04",
-        "🇧🇪 比利时 (Belgium) 05"
+        "🇧🇪 比利时 (Belgium) 05",
+        "🇧🇪 比利时 (Belgium) 06",
+        "🇧🇪 比利时 (Belgium) 07"
       ]
     },
     {
@@ -112,7 +127,9 @@
         "🇧🇪 比利时 (Belgium) 02",
         "🇧🇪 比利时 (Belgium) 03",
         "🇧🇪 比利时 (Belgium) 04",
-        "🇧🇪 比利时 (Belgium) 05"
+        "🇧🇪 比利时 (Belgium) 05",
+        "🇧🇪 比利时 (Belgium) 06",
+        "🇧🇪 比利时 (Belgium) 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

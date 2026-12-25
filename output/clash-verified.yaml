@@ -4,47 +4,48 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01
-  server: 104.247.222.34
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 02
-  server: 23.238.110.6
+- name: 🇯🇵 日本 (Japan) 01
+  server: 88.216.193.165
   port: 443
   udp: true
   type: vless
-  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
-    short-id: b53f8b8c
-  servername: apple.com
-  client-fingerprint: random
-- name: 🇺🇸 美国 (United States) 03
-  server: 167.88.61.143
-  port: 52014
+    public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
+    short-id: cb8f5700dbc2f15f
+  servername: jp.bvps.cloud
+  client-fingerprint: firefox
+- name: 🇺🇸 美国 (United States) 02
+  server: 15.204.73.189
+  port: 80
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  uuid: 46eb36a9-1ac0-4127-9c62-671c55e6f3da
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+    public-key: eNKogugQcLeYNThGzdlaD07Gc1aYyxnOUBRCAy6kaxs
+    short-id: badc3dc14ab0
+  servername: journalofbigdata.springeropen.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 03
+  server: 162.159.152.81
+  port: 443
+  udp: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇺🇸 美国 (United States) 04
-  server: 45.43.206.52
+  server: 15.204.106.185
   port: 52014
   udp: true
   type: vless
@@ -57,7 +58,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇺🇸 美国 (United States) 05
-  server: 173.232.201.7
+  server: 45.43.206.61
   port: 52014
   udp: true
   type: vless
@@ -69,8 +70,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 06
-  server: 151.247.44.7
+- name: 🇺🇸 美国 (United States) 06
+  server: 45.43.206.88
   port: 52014
   udp: true
   type: vless
@@ -82,8 +83,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇨🇦 加拿大 (Canada) 07
-  server: 178.93.212.115
+- name: 🇲🇽 墨西哥 (Mexico) 07
+  server: 151.242.20.34
   port: 52014
   udp: true
   type: vless
@@ -95,8 +96,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇨🇦 加拿大 (Canada) 08
-  server: 178.93.212.223
+- name: 🇰🇷 韩国 (South Korea) 08
+  server: 158.247.239.153
   port: 52014
   udp: true
   type: vless
@@ -108,8 +109,34 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇨🇦 加拿大 (Canada) 09
-  server: 178.93.212.52
+- name: 🇭🇰 中国香港 (Hong Kong) 09
+  server: 187.54.52.254
+  port: 15670
+  udp: true
+  type: vless
+  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
+    short-id: d405e0cb146f67f2
+  servername: www.lovelive-anime.jp
+  client-fingerprint: ios
+- name: 🇸🇬 新加坡 (Singapore) 10
+  server: 149.88.107.38
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 11
+  server: 91.124.168.7
   port: 52014
   udp: true
   type: vless
@@ -121,33 +148,112 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 12
+  server: 149.88.106.68
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 美国 (United States) 13
+  server: 162.251.61.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇲🇽 墨西哥 (Mexico) 14
+  server: 151.242.20.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 15
+  server: 178.93.212.61
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 16
+  server: 178.93.212.187
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01
+  - 🇯🇵 日本 (Japan) 01
   - 🇺🇸 美国 (United States) 02
-  - 🇺🇸 美国 (United States) 03
+  - 🇸🇬 新加坡 (Singapore) 03
   - 🇺🇸 美国 (United States) 04
   - 🇺🇸 美国 (United States) 05
-  - 🇭🇰 中国香港 (Hong Kong) 06
-  - 🇨🇦 加拿大 (Canada) 07
-  - 🇨🇦 加拿大 (Canada) 08
-  - 🇨🇦 加拿大 (Canada) 09
+  - 🇺🇸 美国 (United States) 06
+  - 🇲🇽 墨西哥 (Mexico) 07
+  - 🇰🇷 韩国 (South Korea) 08
+  - 🇭🇰 中国香港 (Hong Kong) 09
+  - 🇸🇬 新加坡 (Singapore) 10
+  - 🇸🇬 新加坡 (Singapore) 11
+  - 🇸🇬 新加坡 (Singapore) 12
+  - 🇺🇸 美国 (United States) 13
+  - 🇲🇽 墨西哥 (Mexico) 14
+  - 🇨🇦 加拿大 (Canada) 15
+  - 🇨🇦 加拿大 (Canada) 16
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01
+  - 🇯🇵 日本 (Japan) 01
   - 🇺🇸 美国 (United States) 02
-  - 🇺🇸 美国 (United States) 03
+  - 🇸🇬 新加坡 (Singapore) 03
   - 🇺🇸 美国 (United States) 04
   - 🇺🇸 美国 (United States) 05
-  - 🇭🇰 中国香港 (Hong Kong) 06
-  - 🇨🇦 加拿大 (Canada) 07
-  - 🇨🇦 加拿大 (Canada) 08
-  - 🇨🇦 加拿大 (Canada) 09
+  - 🇺🇸 美国 (United States) 06
+  - 🇲🇽 墨西哥 (Mexico) 07
+  - 🇰🇷 韩国 (South Korea) 08
+  - 🇭🇰 中国香港 (Hong Kong) 09
+  - 🇸🇬 新加坡 (Singapore) 10
+  - 🇸🇬 新加坡 (Singapore) 11
+  - 🇸🇬 新加坡 (Singapore) 12
+  - 🇺🇸 美国 (United States) 13
+  - 🇲🇽 墨西哥 (Mexico) 14
+  - 🇨🇦 加拿大 (Canada) 15
+  - 🇨🇦 加拿大 (Canada) 16
 rules:
 - MATCH,PROXIES
