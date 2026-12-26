@@ -5,8 +5,29 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇧🇷 巴西 (Brazil) 01",
-      "server": "151.244.213.25",
+      "tag": "🇳🇿 新西兰 (New Zealand) 01",
+      "server": "151.241.36.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇿 新西兰 (New Zealand) 02",
+      "server": "151.241.36.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -26,9 +47,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 02",
-      "server": "103.14.27.207",
-      "server_port": 1270,
+      "tag": "🇳🇿 新西兰 (New Zealand) 03",
+      "server": "151.241.36.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -39,9 +60,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 03",
-      "server": "151.245.115.8",
-      "server_port": 1270,
+      "tag": "🇳🇿 新西兰 (New Zealand) 04",
+      "server": "151.241.36.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -55,18 +76,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇷 巴西 (Brazil) 01",
-        "🇧🇷 巴西 (Brazil) 02",
-        "🇧🇷 巴西 (Brazil) 03"
+        "🇳🇿 新西兰 (New Zealand) 01",
+        "🇳🇿 新西兰 (New Zealand) 02",
+        "🇳🇿 新西兰 (New Zealand) 03",
+        "🇳🇿 新西兰 (New Zealand) 04"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇷 巴西 (Brazil) 01",
-        "🇧🇷 巴西 (Brazil) 02",
-        "🇧🇷 巴西 (Brazil) 03"
+        "🇳🇿 新西兰 (New Zealand) 01",
+        "🇳🇿 新西兰 (New Zealand) 02",
+        "🇳🇿 新西兰 (New Zealand) 03",
+        "🇳🇿 新西兰 (New Zealand) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,15 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇵 尼泊尔 (Nepal) 01
-  server: 147.136.86.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇵 尼泊尔 (Nepal) 02
-  server: 147.136.86.18
+- name: 🇬🇧 英国 (United Kingdom) 01 (家宽)
+  server: 87.82.61.108
   port: 19999
   udp: true
   type: ss
@@ -23,14 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇳🇵 尼泊尔 (Nepal) 01
-  - 🇳🇵 尼泊尔 (Nepal) 02
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇵 尼泊尔 (Nepal) 01
-  - 🇳🇵 尼泊尔 (Nepal) 02
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽)
 rules:
 - MATCH,PROXIES
