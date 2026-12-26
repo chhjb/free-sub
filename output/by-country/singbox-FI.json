@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 01",
-      "server": "151.245.149.7",
+      "tag": "🇫🇮 芬兰 (Finland) 01",
+      "server": "107.149.35.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -26,25 +26,18 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 02",
-      "server": "54.77.118.105",
-      "server_port": 443,
-      "uuid": "23edfcca-b804-4fbf-a284-f54ca645192c",
+      "tag": "🇫🇮 芬兰 (Finland) 02",
+      "server": "s.vnexjet.ir",
+      "server_port": 9443,
+      "uuid": "VnexVpn",
       "tls": {
         "enabled": true,
-        "server_name": "aws50-3e74.ir-learn.com",
+        "server_name": "s.vnexjet.ir",
         "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai"
       }
     },
     {
@@ -52,16 +45,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 爱尔兰 (Ireland) 01",
-        "🇮🇪 爱尔兰 (Ireland) 02"
+        "🇫🇮 芬兰 (Finland) 01",
+        "🇫🇮 芬兰 (Finland) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 爱尔兰 (Ireland) 01",
-        "🇮🇪 爱尔兰 (Ireland) 02"
+        "🇫🇮 芬兰 (Finland) 01",
+        "🇫🇮 芬兰 (Finland) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

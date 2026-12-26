@@ -16,7 +16,7 @@ proxies:
     headers:
       Host: 152.53.33.156
 - name: 🇦🇹 奥地利 (Austria) 02
-  server: 154.47.19.45
+  server: 82.110.60.106
   port: 52014
   udp: true
   type: vless
@@ -27,22 +27,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇦🇹 奥地利 (Austria) 03
-  server: 82.110.60.34
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇦🇹 奥地利 (Austria) 04
-  server: 95.177.87.46
+  server: 82.110.60.69
   port: 11371
   udp: true
   type: vmess
@@ -60,7 +47,6 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01
   - 🇦🇹 奥地利 (Austria) 02
   - 🇦🇹 奥地利 (Austria) 03
-  - 🇦🇹 奥地利 (Austria) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -69,6 +55,5 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01
   - 🇦🇹 奥地利 (Austria) 02
   - 🇦🇹 奥地利 (Austria) 03
-  - 🇦🇹 奥地利 (Austria) 04
 rules:
 - MATCH,PROXIES
