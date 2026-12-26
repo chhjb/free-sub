@@ -12,43 +12,18 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽)",
-      "server": "104.18.47.151",
-      "server_port": 443,
-      "uuid": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk5-cdn.xyn.lgbt",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/0e188904-0919-4ce7-b017-a83dfd14f308",
-        "headers": {
-          "Host": "hk5-cdn.xyn.lgbt"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 英国 (United Kingdom) 01 (家宽)",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽)"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 英国 (United Kingdom) 01 (家宽)",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽)"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
