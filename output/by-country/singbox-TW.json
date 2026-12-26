@@ -5,22 +5,39 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇹 奥地利 (Austria) 01",
-      "server": "152.53.33.156",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 01",
+      "server": "104.18.40.199",
       "server_port": 443,
-      "uuid": "9056b54b-fee1-4c05-a7a2-bacfb296eb7a",
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
         "path": "/",
         "headers": {
-          "Host": "152.53.33.156"
+          "Host": "xx.jimobenpao.com"
         }
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02",
+      "server": "vpn-tw-002.fastervpn.world",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "off",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇦🇹 奥地利 (Austria) 02",
-      "server": "82.110.60.106",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03",
+      "server": "136.176.200.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -29,7 +46,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -39,35 +56,22 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 03",
-      "server": "82.110.60.69",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇹 奥地利 (Austria) 01",
-        "🇦🇹 奥地利 (Austria) 02",
-        "🇦🇹 奥地利 (Austria) 03"
+        "🇹🇼 中国台湾 (Taiwan) 01",
+        "🇹🇼 中国台湾 (Taiwan) 02",
+        "🇹🇼 中国台湾 (Taiwan) 03"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇹 奥地利 (Austria) 01",
-        "🇦🇹 奥地利 (Austria) 02",
-        "🇦🇹 奥地利 (Austria) 03"
+        "🇹🇼 中国台湾 (Taiwan) 01",
+        "🇹🇼 中国台湾 (Taiwan) 02",
+        "🇹🇼 中国台湾 (Taiwan) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

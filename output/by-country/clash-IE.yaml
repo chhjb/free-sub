@@ -1,0 +1,33 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇮🇪 爱尔兰 (Ireland) 01
+  server: 149.33.28.231
+  port: 443
+  udp: true
+  type: vless
+  uuid: c2b8afb8-4421-4dd6-acc4-4000d6a9378d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU
+    short-id: 6a6680c01e3f601a
+  servername: www.ubuntu.com
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇮🇪 爱尔兰 (Ireland) 01
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇪 爱尔兰 (Ireland) 01
+rules:
+- MATCH,PROXIES
