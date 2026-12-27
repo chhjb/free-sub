@@ -4,32 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 爱尔兰 (Ireland) 01
-  server: 34.255.236.200
+- name: 🇦🇺 澳大利亚 (Australia) 01
+  server: 104.21.87.80
   port: 443
   udp: true
   type: vless
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
-  servername: aws23-5f99.ir-learn.com
+  servername: xx.jimobenpao.com
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    path: /
     headers:
-      Host: aws23-5f99.ir-learn.com
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 爱尔兰 (Ireland) 01
+  - 🇦🇺 澳大利亚 (Australia) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 爱尔兰 (Ireland) 01
+  - 🇦🇺 澳大利亚 (Australia) 01
 rules:
 - MATCH,PROXIES

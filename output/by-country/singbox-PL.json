@@ -4,17 +4,9 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 01",
-      "server": "84.20.4.84",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "82.24.145.26",
+      "tag": "🇵🇱 波兰 (Poland) 01",
+      "server": "82.41.188.91",
       "server_port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "tls": {
@@ -40,16 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇵🇱 波兰 (Poland) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇵🇱 波兰 (Poland) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,96 +4,48 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 01",
-      "server": "140.238.55.215",
-      "server_port": 46935,
-      "uuid": "7a87d516-058e-495a-bc09-e527178639b4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "yahoo.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4",
-          "short_id": "e582410c5e3ccd68"
-        }
-      }
+      "server": "8.216.18.139",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
     },
     {
-      "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 02",
-      "server": "104.18.45.170",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "type": "trojan",
+      "tag": "🇯🇵 日本 (Japan) 02",
+      "server": "193.123.160.109",
+      "server_port": 8443,
+      "password": "F3NzMNuYnG7akU2mSlBY",
       "tls": {
         "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "193.123.160.109",
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
-      },
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 03",
+      "server": "141.11.139.102",
+      "server_port": 32515,
+      "uuid": "081dbf5a-d8b6-40c8-96f8-3c4ca9f50442",
+      "security": "auto"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 04",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/put",
         "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 03",
-      "server": "104.16.117.219",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 04",
-      "server": "177.3.88.104",
-      "server_port": 46977,
-      "uuid": "5ace207a-c6e5-4d76-9341-c0726e628fe1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.amazon.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0",
-          "short_id": ""
+          "Host": "ds6fb3q8fg3nh.cloudfront.net"
         }
       }
     },
@@ -103,9 +55,9 @@
       "outbounds": [
         "auto",
         "🇯🇵 日本 (Japan) 01",
-        "🇸🇬 新加坡 (Singapore) 02",
-        "🇸🇬 新加坡 (Singapore) 03",
-        "🇯🇵 日本 (Japan) 04"
+        "🇯🇵 日本 (Japan) 02",
+        "🇯🇵 日本 (Japan) 03",
+        "🇹🇭 泰国 (Thailand) 04"
       ]
     },
     {
@@ -113,9 +65,9 @@
       "tag": "auto",
       "outbounds": [
         "🇯🇵 日本 (Japan) 01",
-        "🇸🇬 新加坡 (Singapore) 02",
-        "🇸🇬 新加坡 (Singapore) 03",
-        "🇯🇵 日本 (Japan) 04"
+        "🇯🇵 日本 (Japan) 02",
+        "🇯🇵 日本 (Japan) 03",
+        "🇹🇭 泰国 (Thailand) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

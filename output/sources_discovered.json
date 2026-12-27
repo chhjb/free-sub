@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 13:18:06 UTC",
+  "updated": "2026-12-27 19:47:49 UTC",
   "count": 70,
   "urls": [
     "https://cdn.jsdelivr.net/gh/LeilaoMi/AutoMergePublicNodes-Optimized@main/output/verified.txt",
@@ -47,7 +47,6 @@
     "https://raw.githubusercontent.com/10ium/telegram-configs-collector/main/security/tls",
     "https://raw.githubusercontent.com/mehrtat/vless-collector/main/sub.txt",
     "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt",
-    "https://tizimap.net/dingyue/v2ray",
     "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
     "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt",
     "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_BASE64.txt",
@@ -71,6 +70,7 @@
     "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/base64.txt",
     "https://raw.githubusercontent.com/dongchengjie/airport/refs/heads/main/subs/merged/tested_within.yaml",
     "https://github.com/ishalumi/proxy-node-collector",
-    "https://github.com/free-nodes/v2rayfree"
+    "https://github.com/free-nodes/v2rayfree",
+    "https://github.com/zhuhaiuk/free-nodes"
   ]
 }
