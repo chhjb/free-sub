@@ -5,18 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01
-  server: 149.33.28.231
+  server: 18.171.108.153
   port: 443
   udp: true
   type: vless
-  uuid: c2b8afb8-4421-4dd6-acc4-4000d6a9378d
-  flow: xtls-rprx-vision
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
   tls: true
-  reality-opts:
-    public-key: eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU
-    short-id: 6a6680c01e3f601a
-  servername: www.ubuntu.com
-  client-fingerprint: firefox
+  servername: aws13-e282.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
 proxy-groups:
 - name: PROXIES
   type: select

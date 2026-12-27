@@ -28,23 +28,38 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇸🇪 瑞典 (Sweden) 02",
-      "server": "109.66.98.61",
-      "server_port": 443,
-      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+      "server": "bgp2.abyssvpn.com",
+      "server_port": 31172,
+      "password": "0768f4c8-8aaa-4f69-aff7-dcc462b93320",
       "tls": {
         "enabled": true,
-        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "server_name": "bgp2.abyssvpn.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 03",
+      "server": "13.61.204.146",
+      "server_port": 443,
+      "uuid": "63c3eab5-4333-463c-aaff-e2b1dfbadad5",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws92-a1f3.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
-          "short_id": "5d790b096b251cd7"
+          "fingerprint": "chrome"
         }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n"
       }
     },
     {
@@ -53,7 +68,8 @@
       "outbounds": [
         "auto",
         "🇸🇪 瑞典 (Sweden) 01",
-        "🇸🇪 瑞典 (Sweden) 02"
+        "🇸🇪 瑞典 (Sweden) 02",
+        "🇸🇪 瑞典 (Sweden) 03"
       ]
     },
     {
@@ -61,7 +77,8 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇪 瑞典 (Sweden) 01",
-        "🇸🇪 瑞典 (Sweden) 02"
+        "🇸🇪 瑞典 (Sweden) 02",
+        "🇸🇪 瑞典 (Sweden) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

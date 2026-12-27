@@ -5,26 +5,25 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 01",
-      "server": "92.246.136.77",
-      "server_port": 8544,
-      "uuid": "c3b671ab-3673-4ec9-9a98-e027401c8e08",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 01",
+      "server": "104.18.2.92",
+      "server_port": 443,
+      "uuid": "538193f3-8f09-483f-9a0c-4ee2b2af9d0e",
       "tls": {
         "enabled": true,
-        "server_name": "pl.crovani.com",
+        "server_name": "abibas.nl.eu.org",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "00OTJZ6FoqHVoluWjZHLDrD_BOcV-RVJd_KWfW98lmo",
-          "short_id": ""
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "grpcsvc"
+        "type": "ws",
+        "path": "/l33tLhx0SFASG4l9FERJ1g",
+        "headers": {
+          "Host": "abibas.nl.eu.org"
+        }
       }
     },
     {
@@ -32,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01"
+        "🇱🇺 卢森堡 (Luxembourg) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01"
+        "🇱🇺 卢森堡 (Luxembourg) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

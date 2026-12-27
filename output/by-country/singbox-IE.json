@@ -6,22 +6,24 @@
     {
       "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 01",
-      "server": "149.33.28.231",
+      "server": "18.171.108.153",
       "server_port": 443,
-      "uuid": "c2b8afb8-4421-4dd6-acc4-4000d6a9378d",
-      "flow": "xtls-rprx-vision",
+      "uuid": "80e679e1-36ba-4f0d-a0b6-6f14674e18ef",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
+        "server_name": "aws13-e282.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU",
-          "short_id": "6a6680c01e3f601a"
+          "fingerprint": "chrome"
         }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh"
       }
     },
     {
