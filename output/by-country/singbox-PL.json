@@ -7,70 +7,49 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01",
       "server": "217.30.10.44",
-      "server_port": 9052,
+      "server_port": 9076,
       "method": "aes-256-cfb",
-      "password": "jt2ekBNc9HuVtm2a"
+      "password": "S2zDyyPcmZN2h8EC"
     },
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "5.129.223.168",
-      "server_port": 443,
-      "uuid": "187a5654-dea9-4637-b072-eb0580387ea6",
+      "server": "178.95.224.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "get-84.antiviruses.cc",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "13gaRgcnBGygbn2LLz8NPOXEgDSIGVbVqPeijiWo3Hk",
-          "short_id": "f0893d2020594e2d"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 03",
-      "server": "179.253.101.158",
-      "server_port": 443,
-      "uuid": "187a5654-dea9-4637-b072-eb0580387ea6",
+      "server": "178.95.224.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "tls-101-158.antiviruses.cc",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 04",
-      "server": "cache-33.antiviruses.cc",
-      "server_port": 443,
-      "uuid": "187a5654-dea9-4637-b072-eb0580387ea6",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cache-33.antiviruses.cc",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "gOt8zu8oLVqcCPqTMm8iXpJW3sYAZi2PIWWffoWTrho",
-          "short_id": "1433fb27c80e792b"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
@@ -81,8 +60,7 @@
         "auto",
         "🇵🇱 波兰 (Poland) 01",
         "🇵🇱 波兰 (Poland) 02",
-        "🇵🇱 波兰 (Poland) 03",
-        "🇵🇱 波兰 (Poland) 04"
+        "🇵🇱 波兰 (Poland) 03"
       ]
     },
     {
@@ -91,8 +69,7 @@
       "outbounds": [
         "🇵🇱 波兰 (Poland) 01",
         "🇵🇱 波兰 (Poland) 02",
-        "🇵🇱 波兰 (Poland) 03",
-        "🇵🇱 波兰 (Poland) 04"
+        "🇵🇱 波兰 (Poland) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
