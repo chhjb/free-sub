@@ -6,31 +6,48 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
   server: 217.30.10.44
-  port: 9062
+  port: 9052
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
+  password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 217.30.10.44
-  port: 9099
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
-- name: 🇵🇱 波兰 (Poland) 03
-  server: 109.66.98.207
+  server: 5.129.223.168
   port: 443
   udp: true
   type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
-    short-id: 4fe1be6dc5eb3a59
-  servername: c739cet.pl6.hopnode.icu
-  client-fingerprint: random
+    public-key: 13gaRgcnBGygbn2LLz8NPOXEgDSIGVbVqPeijiWo3Hk
+    short-id: f0893d2020594e2d
+  servername: get-84.antiviruses.cc
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 03
+  server: 179.253.101.158
+  port: 443
+  udp: true
+  type: vless
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: tls-101-158.antiviruses.cc
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 04
+  server: cache-33.antiviruses.cc
+  port: 443
+  udp: true
+  type: vless
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: gOt8zu8oLVqcCPqTMm8iXpJW3sYAZi2PIWWffoWTrho
+    short-id: 1433fb27c80e792b
+  servername: cache-33.antiviruses.cc
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +56,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
   - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -47,5 +65,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
   - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
 rules:
 - MATCH,PROXIES
