@@ -5,37 +5,64 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01
-  server: 96.62.214.20
-  port: 443
+  server: 129.225.216.246
+  port: 2053
   udp: true
   type: vless
-  uuid: de992a29-f171-457c-9ef3-ee6c74c55097
+  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
-    short-id: 4c9c63a5f4c30175
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
+    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+    short-id: 4cec9735d61bb53e
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 - name: 🇯🇵 日本 (Japan) 02
-  server: 8.216.9.15
-  port: 5555
+  server: 43.130.226.85
+  port: 443
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: '123456'
+  password: Asd1234567@
 - name: 🇯🇵 日本 (Japan) 03
-  server: 177.3.88.104
-  port: 46977
+  server: 139.162.91.182
+  port: 443
   udp: true
   type: vless
-  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
-  flow: xtls-rprx-vision
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
   tls: true
   reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-  servername: www.amazon.com
-  client-fingerprint: firefox
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 04
+  server: 82.47.148.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 05
+  server: 163.8.44.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -44,6 +71,8 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 01
   - 🇯🇵 日本 (Japan) 02
   - 🇯🇵 日本 (Japan) 03
+  - 🇯🇵 日本 (Japan) 04
+  - 🇯🇵 日本 (Japan) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -52,5 +81,7 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 01
   - 🇯🇵 日本 (Japan) 02
   - 🇯🇵 日本 (Japan) 03
+  - 🇯🇵 日本 (Japan) 04
+  - 🇯🇵 日本 (Japan) 05
 rules:
 - MATCH,PROXIES
