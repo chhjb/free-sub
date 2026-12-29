@@ -4,9 +4,30 @@
   },
   "outbounds": [
     {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 (Brazil) 01",
+      "server": "151.244.213.62",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 02",
+      "server": "103.14.27.29",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 01",
-      "server": "87.82.206.7",
+      "tag": "🇧🇷 巴西 (Brazil) 03",
+      "server": "151.245.115.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -26,8 +47,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 02",
-      "server": "87.82.206.6",
+      "tag": "🇧🇷 巴西 (Brazil) 04",
+      "server": "151.244.213.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -42,16 +63,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 拉脱维亚 (Latvia) 01",
-        "🇱🇻 拉脱维亚 (Latvia) 02"
+        "🇧🇷 巴西 (Brazil) 01",
+        "🇧🇷 巴西 (Brazil) 02",
+        "🇧🇷 巴西 (Brazil) 03",
+        "🇧🇷 巴西 (Brazil) 04"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 拉脱维亚 (Latvia) 01",
-        "🇱🇻 拉脱维亚 (Latvia) 02"
+        "🇧🇷 巴西 (Brazil) 01",
+        "🇧🇷 巴西 (Brazil) 02",
+        "🇧🇷 巴西 (Brazil) 03",
+        "🇧🇷 巴西 (Brazil) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
