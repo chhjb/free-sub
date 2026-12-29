@@ -16,23 +16,36 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇭🇰 中国香港 (Hong Kong) 02",
-      "server": "187.54.52.254",
-      "server_port": 15670,
-      "uuid": "601cb3b6-a056-40cb-a8fe-90832111fca2",
+      "server": "87.83.171.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03",
+      "server": "181.215.18.22",
+      "server_port": 443,
+      "uuid": "b0f584cf-d5a1-41db-92a5-aa5b22b24bed",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.lovelive-anime.jp",
+        "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q",
-          "short_id": "d405e0cb146f67f2"
+          "public_key": "nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE",
+          "short_id": "fac2b6838ebd77f9"
         }
       }
     },
@@ -42,7 +55,8 @@
       "outbounds": [
         "auto",
         "🇭🇰 中国香港 (Hong Kong) 01",
-        "🇭🇰 中国香港 (Hong Kong) 02"
+        "🇭🇰 中国香港 (Hong Kong) 02",
+        "🇭🇰 中国香港 (Hong Kong) 03"
       ]
     },
     {
@@ -50,7 +64,8 @@
       "tag": "auto",
       "outbounds": [
         "🇭🇰 中国香港 (Hong Kong) 01",
-        "🇭🇰 中国香港 (Hong Kong) 02"
+        "🇭🇰 中国香港 (Hong Kong) 02",
+        "🇭🇰 中国香港 (Hong Kong) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
