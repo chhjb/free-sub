@@ -5,7 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01
-  server: 141.164.54.56
+  server: 141.164.37.134
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 02
+  server: 158.247.197.93
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 03
+  server: 158.247.197.93
   port: 52014
   udp: true
   type: vless
@@ -17,32 +31,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 02
-  server: 89.19.49.175
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
-    short-id: f0b83ca39040cf62
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 03
-  server: 64.176.226.66
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 04
-  server: 141.164.34.105
+  server: 158.247.225.206
   port: 1270
   udp: true
   type: vmess

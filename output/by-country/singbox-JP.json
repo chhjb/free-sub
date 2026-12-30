@@ -4,85 +4,55 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 01",
-      "server": "129.225.216.246",
-      "server_port": 2053,
-      "uuid": "bbeb1d86-f4a6-46c3-adcb-e67290d95ad7",
+      "server": "8.216.16.98",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 02",
+      "server": "82.47.148.25",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM",
-          "short_id": "4cec9735d61bb53e"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 02",
-      "server": "43.130.226.85",
-      "server_port": 443,
-      "method": "aes-256-gcm",
-      "password": "Asd1234567@"
     },
     {
       "type": "vless",
       "tag": "🇯🇵 日本 (Japan) 03",
-      "server": "139.162.91.182",
+      "server": "172.66.47.161",
       "server_port": 443,
-      "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
+      "uuid": "cf2f070b-5bac-4fed-8e93-73b29eae513f",
       "tls": {
         "enabled": true,
-        "server_name": "itunes.apple.com",
+        "server_name": "web-k3f9x2.pages.dev",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU",
-          "short_id": "db1a5f5e"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/ws",
+        "path": "/video/GERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAw9VT1cAAB1UU1QcVAIEEk4PRQ0TFw8OVVFTFUU=",
         "headers": {
-          "Host": "itunes.apple.com"
+          "Host": "web-k3f9x2.pages.dev"
         }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 04",
-      "server": "82.47.148.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 05",
-      "server": "163.8.44.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
@@ -92,9 +62,7 @@
         "auto",
         "🇯🇵 日本 (Japan) 01",
         "🇯🇵 日本 (Japan) 02",
-        "🇯🇵 日本 (Japan) 03",
-        "🇯🇵 日本 (Japan) 04",
-        "🇯🇵 日本 (Japan) 05"
+        "🇯🇵 日本 (Japan) 03"
       ]
     },
     {
@@ -103,9 +71,7 @@
       "outbounds": [
         "🇯🇵 日本 (Japan) 01",
         "🇯🇵 日本 (Japan) 02",
-        "🇯🇵 日本 (Japan) 03",
-        "🇯🇵 日本 (Japan) 04",
-        "🇯🇵 日本 (Japan) 05"
+        "🇯🇵 日本 (Japan) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

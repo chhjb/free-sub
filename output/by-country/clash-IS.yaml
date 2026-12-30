@@ -4,34 +4,37 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇾 马来西亚 (Malaysia) 01
-  server: 152.233.3.33
+- name: 🇮🇸 冰岛 (Iceland) 01
+  server: 158.173.199.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇾 马来西亚 (Malaysia) 02
-  server: 47.250.135.244
-  port: 10000
+- name: 🇮🇸 冰岛 (Iceland) 02
+  server: 158.173.199.17
+  port: 1270
   udp: true
   type: vmess
-  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇲🇾 马来西亚 (Malaysia) 01
-  - 🇲🇾 马来西亚 (Malaysia) 02
+  - 🇮🇸 冰岛 (Iceland) 01
+  - 🇮🇸 冰岛 (Iceland) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇾 马来西亚 (Malaysia) 01
-  - 🇲🇾 马来西亚 (Malaysia) 02
+  - 🇮🇸 冰岛 (Iceland) 01
+  - 🇮🇸 冰岛 (Iceland) 02
 rules:
 - MATCH,PROXIES
