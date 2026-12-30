@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇳🇴 挪威 (Norway) 01",
-      "server": "84.75.165.16",
+      "tag": "🇮🇩 印尼 (Indonesia) 01",
+      "server": "87.229.48.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -25,18 +25,41 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇮🇩 印尼 (Indonesia) 02",
+      "server": "103.77.106.197",
+      "server_port": 443,
+      "uuid": "ca89d559-5459-4bce-8ace-dd46bc72c7e7",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE",
+          "short_id": "d89f9c220834f97d"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 挪威 (Norway) 01"
+        "🇮🇩 印尼 (Indonesia) 01",
+        "🇮🇩 印尼 (Indonesia) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 挪威 (Norway) 01"
+        "🇮🇩 印尼 (Indonesia) 01",
+        "🇮🇩 印尼 (Indonesia) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
