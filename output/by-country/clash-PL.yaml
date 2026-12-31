@@ -5,20 +5,33 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 178.95.224.16
-  port: 52014
+  server: 151.115.88.57
+  port: 6613
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: consequaturvk.biz
   client-fingerprint: chrome
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 188.132.174.143
+  server: 151.115.89.182
+  port: 6679
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: utks.nl
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 03
+  server: 109.66.98.207
   port: 443
   udp: true
   type: vless
@@ -28,7 +41,7 @@ proxies:
     public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
     short-id: 943707aa6d8f9300
   servername: dc56f0g.pl6.hopnode.icu
-  client-fingerprint: edge
+  client-fingerprint: random
   network: grpc
   grpc-opts:
     grpc-service-name: f285e2f0f29d
@@ -39,6 +52,7 @@ proxy-groups:
   - AUTO
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
+  - 🇵🇱 波兰 (Poland) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -46,5 +60,6 @@ proxy-groups:
   proxies:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
+  - 🇵🇱 波兰 (Poland) 03
 rules:
 - MATCH,PROXIES

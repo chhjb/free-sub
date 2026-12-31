@@ -5,85 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01
-  server: 82.47.148.25
-  port: 52014
+  server: 96.62.214.20
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: de992a29-f171-457c-9ef3-ee6c74c55097
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 02
-  server: 178.83.114.79
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 03
-  server: 8.216.5.89
-  port: 5555
+    public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
+    short-id: 4c9c63a5f4c30175
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 02
+  server: 136.176.200.18
+  port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 04
-  server: 38.207.136.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇮🇩 印尼 (Indonesia) 05
-  server: 87.229.48.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 06
-  server: japan.447503467.xyz
-  port: 20000
-  udp: true
-  type: vless
-  uuid: 094fc5a0-dfbd-4327-917e-3d0b50efb662
-  tls: true
-  reality-opts:
-    public-key: IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8
-    short-id: 37a9409c
-  servername: www.intel.com
-  client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 07
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 127.0.0.1
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 08
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 03
   server: 138.2.73.238
   port: 50160
   udp: true
@@ -91,28 +32,93 @@ proxies:
   password: f87376e17da040ed04c9665ce8972930
   sni: 138.2.73.238
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 09
-  server: 68.183.227.180
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 10
-  server: 146.235.18.14
-  port: 47776
+- name: 🇯🇵 日本 (Japan) 04
+  server: node1.565651.xyz
+  port: 2053
   udp: true
   type: vless
-  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
+  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
-    short-id: d819a4be9016
-  servername: yahoo.com
+    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+    short-id: 4cec9735d61bb53e
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 11
-  server: 158.247.225.206
+- name: 🇯🇵 日本 (Japan) 05
+  server: fuji.etherhub.cc
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+    short-id: bd6f67b6b2152b45
+  servername: fuji.etherhub.cc
+  client-fingerprint: firefox
+- name: 🇹🇼 中国台湾 (Taiwan) 06
+  server: 136.176.200.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 07
+  server: 160.187.100.109
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 08
+  server: 140.245.39.199
+  port: 443
+  udp: true
+  type: vless
+  uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: of.interviewpig.xyz
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 09
+  server: 15.235.212.184
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 10
+  server: 141.164.54.56
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 11
+  server: 149.88.106.69
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+- name: 🇰🇷 韩国 (South Korea) 12
+  server: 158.247.218.240
   port: 1270
   udp: true
   type: vmess
@@ -122,7 +128,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 12
+- name: 🇸🇬 新加坡 (Singapore) 13
+  server: 178.83.114.53
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 14
   server: 103.77.106.197
   port: 443
   udp: true
@@ -135,110 +152,65 @@ proxies:
     short-id: d89f9c220834f97d
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 13
-  server: 64.176.226.66
-  port: 1270
+- name: 🇹🇭 泰国 (Thailand) 15
+  server: 8.213.195.38
+  port: 31674
   udp: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
   alterId: 0
   cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 14
-  server: 178.83.114.42
-  port: 11371
+  network: ws
+  ws-opts:
+    path: /111
+- name: 🇭🇰 中国香港 (Hong Kong) 16
+  server: 185.199.71.118
+  port: 555
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇻🇳 越南 (Vietnam) 15
-  server: 171.244.3.2
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇻🇳 越南 (Vietnam) 16
-  server: 171.244.3.2
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇼 中国台湾 (Taiwan) 17
-  server: 35.229.169.241
-  port: 443
-  udp: true
-  type: vless
-  uuid: 027a77be-3507-48c5-bf61-ff4c38cdb5e0
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE
-    short-id: 4f7bc5f8990f34c1
-  servername: www.intel.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: MAYI9GDAAX7wRA8m3vAYrYsRQ5b5h6WBeh2lkEgzNFA=:rXzaiTc3E5Lxrm1R/BA/9zjfjY3ge5N8F/tJbA0SnRA=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇯🇵 日本 (Japan) 01
-  - 🇸🇬 新加坡 (Singapore) 02
-  - 🇯🇵 日本 (Japan) 03
+  - 🇹🇼 中国台湾 (Taiwan) 02
+  - 🇸🇬 新加坡 (Singapore) 03
   - 🇯🇵 日本 (Japan) 04
-  - 🇮🇩 印尼 (Indonesia) 05
-  - 🇯🇵 日本 (Japan) 06
+  - 🇯🇵 日本 (Japan) 05
+  - 🇹🇼 中国台湾 (Taiwan) 06
   - 🇹🇼 中国台湾 (Taiwan) 07
   - 🇸🇬 新加坡 (Singapore) 08
   - 🇸🇬 新加坡 (Singapore) 09
-  - 🇸🇬 新加坡 (Singapore) 10
-  - 🇰🇷 韩国 (South Korea) 11
-  - 🇮🇩 印尼 (Indonesia) 12
-  - 🇰🇷 韩国 (South Korea) 13
-  - 🇸🇬 新加坡 (Singapore) 14
-  - 🇻🇳 越南 (Vietnam) 15
-  - 🇻🇳 越南 (Vietnam) 16
-  - 🇹🇼 中国台湾 (Taiwan) 17
+  - 🇰🇷 韩国 (South Korea) 10
+  - 🇸🇬 新加坡 (Singapore) 11
+  - 🇰🇷 韩国 (South Korea) 12
+  - 🇸🇬 新加坡 (Singapore) 13
+  - 🇮🇩 印尼 (Indonesia) 14
+  - 🇹🇭 泰国 (Thailand) 15
+  - 🇭🇰 中国香港 (Hong Kong) 16
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇯🇵 日本 (Japan) 01
-  - 🇸🇬 新加坡 (Singapore) 02
-  - 🇯🇵 日本 (Japan) 03
+  - 🇹🇼 中国台湾 (Taiwan) 02
+  - 🇸🇬 新加坡 (Singapore) 03
   - 🇯🇵 日本 (Japan) 04
-  - 🇮🇩 印尼 (Indonesia) 05
-  - 🇯🇵 日本 (Japan) 06
+  - 🇯🇵 日本 (Japan) 05
+  - 🇹🇼 中国台湾 (Taiwan) 06
   - 🇹🇼 中国台湾 (Taiwan) 07
   - 🇸🇬 新加坡 (Singapore) 08
   - 🇸🇬 新加坡 (Singapore) 09
-  - 🇸🇬 新加坡 (Singapore) 10
-  - 🇰🇷 韩国 (South Korea) 11
-  - 🇮🇩 印尼 (Indonesia) 12
-  - 🇰🇷 韩国 (South Korea) 13
-  - 🇸🇬 新加坡 (Singapore) 14
-  - 🇻🇳 越南 (Vietnam) 15
-  - 🇻🇳 越南 (Vietnam) 16
-  - 🇹🇼 中国台湾 (Taiwan) 17
+  - 🇰🇷 韩国 (South Korea) 10
+  - 🇸🇬 新加坡 (Singapore) 11
+  - 🇰🇷 韩国 (South Korea) 12
+  - 🇸🇬 新加坡 (Singapore) 13
+  - 🇮🇩 印尼 (Indonesia) 14
+  - 🇹🇭 泰国 (Thailand) 15
+  - 🇭🇰 中国香港 (Hong Kong) 16
 rules:
 - MATCH,PROXIES
