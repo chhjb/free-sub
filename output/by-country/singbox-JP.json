@@ -4,8 +4,66 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 01",
+      "server": "163.8.44.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 02",
+      "server": "duocomic-jp.mm22.top",
+      "server_port": 443,
+      "uuid": "f3312930-94f3-4d0c-8bdf-5f6a5e8690d3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "duocomic-jp.mm22.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eL_Kr5APctalrAYi5ybd3KMPvA_yHJWcYfrC87JulF0",
+          "short_id": "a9ddb62f53deec98"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 03",
+      "server": "82.47.148.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 04",
+      "server": "116.206.92.180",
+      "server_port": 443,
+      "uuid": "a7e26545-0fb8-4d50-94bc-3740d57a33e8",
+      "security": "auto"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 05",
       "server": "82.47.148.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -17,23 +75,53 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 06",
+      "server": "163.8.44.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 02",
-      "server": "177.3.88.104",
-      "server_port": 46977,
-      "uuid": "5ace207a-c6e5-4d76-9341-c0726e628fe1",
+      "tag": "🇯🇵 日本 (Japan) 07",
+      "server": "31.57.172.21",
+      "server_port": 39919,
+      "uuid": "7c0d912b-586e-44c9-8f94-f717ce61baf3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.amazon.com",
+        "server_name": "jp.ajmyxx.cn",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 08",
+      "server": "31.57.172.21",
+      "server_port": 11518,
+      "uuid": "7c0d912b-586e-44c9-8f94-f717ce61baf3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "download-installer.cdn.mozilla.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0",
-          "short_id": ""
+          "public_key": "Lsls8fGM5mZOXmVha-0AlSZWacHoHf63vSIeWPzzxls",
+          "short_id": "6ba85179e30d4fc2"
         }
       }
     },
@@ -43,7 +131,13 @@
       "outbounds": [
         "auto",
         "🇯🇵 日本 (Japan) 01",
-        "🇯🇵 日本 (Japan) 02"
+        "🇯🇵 日本 (Japan) 02",
+        "🇯🇵 日本 (Japan) 03",
+        "🇯🇵 日本 (Japan) 04",
+        "🇯🇵 日本 (Japan) 05",
+        "🇯🇵 日本 (Japan) 06",
+        "🇯🇵 日本 (Japan) 07",
+        "🇯🇵 日本 (Japan) 08"
       ]
     },
     {
@@ -51,7 +145,13 @@
       "tag": "auto",
       "outbounds": [
         "🇯🇵 日本 (Japan) 01",
-        "🇯🇵 日本 (Japan) 02"
+        "🇯🇵 日本 (Japan) 02",
+        "🇯🇵 日本 (Japan) 03",
+        "🇯🇵 日本 (Japan) 04",
+        "🇯🇵 日本 (Japan) 05",
+        "🇯🇵 日本 (Japan) 06",
+        "🇯🇵 日本 (Japan) 07",
+        "🇯🇵 日本 (Japan) 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

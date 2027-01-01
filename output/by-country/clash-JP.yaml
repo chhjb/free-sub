@@ -5,6 +5,47 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01
+  server: 163.8.44.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 02
+  server: duocomic-jp.mm22.top
+  port: 443
+  udp: true
+  type: vless
+  uuid: f3312930-94f3-4d0c-8bdf-5f6a5e8690d3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: eL_Kr5APctalrAYi5ybd3KMPvA_yHJWcYfrC87JulF0
+    short-id: a9ddb62f53deec98
+  servername: duocomic-jp.mm22.top
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 03
+  server: 82.47.148.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 04
+  server: 116.206.92.180
+  port: 443
+  udp: true
+  type: vmess
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  alterId: 0
+  cipher: auto
+- name: 🇯🇵 日本 (Japan) 05
   server: 82.47.148.8
   port: 1270
   udp: true
@@ -15,18 +56,41 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 02
-  server: 177.3.88.104
-  port: 46977
+- name: 🇯🇵 日本 (Japan) 06
+  server: 163.8.44.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 07
+  server: 31.57.172.21
+  port: 39919
   udp: true
   type: vless
-  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
+  uuid: 7c0d912b-586e-44c9-8f94-f717ce61baf3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: jp.ajmyxx.cn
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 08
+  server: 31.57.172.21
+  port: 11518
+  udp: true
+  type: vless
+  uuid: 7c0d912b-586e-44c9-8f94-f717ce61baf3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-  servername: www.amazon.com
-  client-fingerprint: chrome
+    public-key: Lsls8fGM5mZOXmVha-0AlSZWacHoHf63vSIeWPzzxls
+    short-id: 6ba85179e30d4fc2
+  servername: download-installer.cdn.mozilla.net
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -34,6 +98,12 @@ proxy-groups:
   - AUTO
   - 🇯🇵 日本 (Japan) 01
   - 🇯🇵 日本 (Japan) 02
+  - 🇯🇵 日本 (Japan) 03
+  - 🇯🇵 日本 (Japan) 04
+  - 🇯🇵 日本 (Japan) 05
+  - 🇯🇵 日本 (Japan) 06
+  - 🇯🇵 日本 (Japan) 07
+  - 🇯🇵 日本 (Japan) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -41,5 +111,11 @@ proxy-groups:
   proxies:
   - 🇯🇵 日本 (Japan) 01
   - 🇯🇵 日本 (Japan) 02
+  - 🇯🇵 日本 (Japan) 03
+  - 🇯🇵 日本 (Japan) 04
+  - 🇯🇵 日本 (Japan) 05
+  - 🇯🇵 日本 (Japan) 06
+  - 🇯🇵 日本 (Japan) 07
+  - 🇯🇵 日本 (Japan) 08
 rules:
 - MATCH,PROXIES
