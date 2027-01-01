@@ -5,20 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01
-  server: 116.206.92.180
-  port: 443
+  server: 82.47.148.8
+  port: 1270
   udp: true
   type: vmess
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇯🇵 日本 (Japan) 02
-  server: 64.176.58.253
-  port: 8444
+  server: 177.3.88.104
+  port: 46977
   udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: VIJ+wuvgdM65pBsmgo4DzA==
+  type: vless
+  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
+  servername: www.amazon.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

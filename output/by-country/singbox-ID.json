@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇧🇷 巴西 (Brazil) 01",
-      "server": "151.244.213.25",
+      "tag": "🇮🇩 印尼 (Indonesia) 01",
+      "server": "87.229.48.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -26,8 +26,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 02",
-      "server": "151.244.213.35",
+      "tag": "🇮🇩 印尼 (Indonesia) 02",
+      "server": "87.229.48.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -42,16 +42,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇷 巴西 (Brazil) 01",
-        "🇧🇷 巴西 (Brazil) 02"
+        "🇮🇩 印尼 (Indonesia) 01",
+        "🇮🇩 印尼 (Indonesia) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇷 巴西 (Brazil) 01",
-        "🇧🇷 巴西 (Brazil) 02"
+        "🇮🇩 印尼 (Indonesia) 01",
+        "🇮🇩 印尼 (Indonesia) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇷 巴西 (Brazil) 01
-  server: 151.244.213.25
+- name: 🇹🇭 泰国 (Thailand) 01
+  server: 82.110.49.7
   port: 52014
   udp: true
   type: vless
@@ -16,10 +16,10 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇧🇷 巴西 (Brazil) 02
-  server: 151.244.213.35
-  port: 1270
+  client-fingerprint: firefox
+- name: 🇹🇭 泰国 (Thailand) 02
+  server: 82.110.49.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -33,14 +33,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇧🇷 巴西 (Brazil) 01
-  - 🇧🇷 巴西 (Brazil) 02
+  - 🇹🇭 泰国 (Thailand) 01
+  - 🇹🇭 泰国 (Thailand) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇷 巴西 (Brazil) 01
-  - 🇧🇷 巴西 (Brazil) 02
+  - 🇹🇭 泰国 (Thailand) 01
+  - 🇹🇭 泰国 (Thailand) 02
 rules:
 - MATCH,PROXIES
