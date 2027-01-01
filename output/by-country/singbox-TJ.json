@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇪🇬 埃及 (Egypt) 01",
-      "server": "87.83.235.7",
+      "tag": "🇹🇯 TJ 01",
+      "server": "186.241.190.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -26,8 +26,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇪🇬 埃及 (Egypt) 02",
-      "server": "87.83.235.6",
+      "tag": "🇹🇯 TJ 02",
+      "server": "186.241.190.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -39,9 +39,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇪🇬 埃及 (Egypt) 03",
-      "server": "87.83.235.17",
-      "server_port": 1270,
+      "tag": "🇹🇯 TJ 03",
+      "server": "186.241.190.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -55,18 +55,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇬 埃及 (Egypt) 01",
-        "🇪🇬 埃及 (Egypt) 02",
-        "🇪🇬 埃及 (Egypt) 03"
+        "🇹🇯 TJ 01",
+        "🇹🇯 TJ 02",
+        "🇹🇯 TJ 03"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇬 埃及 (Egypt) 01",
-        "🇪🇬 埃及 (Egypt) 02",
-        "🇪🇬 埃及 (Egypt) 03"
+        "🇹🇯 TJ 01",
+        "🇹🇯 TJ 02",
+        "🇹🇯 TJ 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

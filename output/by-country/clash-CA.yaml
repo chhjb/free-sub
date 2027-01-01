@@ -5,28 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01
-  server: 178.93.212.99
+  server: 178.93.212.45
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇦 加拿大 (Canada) 02
-  server: 178.93.212.126
+  server: 178.93.212.234
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇦 加拿大 (Canada) 03
-  server: ca-mn-002.superfast-vpn.com
-  port: 31358
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: Dy541HxbJNx1Dymsz9Zmz7vFgR8i3o446hD8sxOKdh8=
-- name: 🇨🇦 加拿大 (Canada) 04
-  server: 178.93.212.43
+  server: 178.93.212.97
   port: 52014
   udp: true
   type: vless
@@ -37,7 +30,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇨🇦 加拿大 (Canada) 04
+  server: 178.93.212.196
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇨🇦 加拿大 (Canada) 05
   server: 178.93.212.232
   port: 52014
@@ -52,7 +58,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇨🇦 加拿大 (Canada) 06
-  server: 178.93.212.61
+  server: 178.93.212.88
   port: 52014
   udp: true
   type: vless
@@ -65,31 +71,34 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇨🇦 加拿大 (Canada) 07
-  server: 66.70.179.198
-  port: 2053
+  server: 178.93.212.25
+  port: 52014
   udp: true
   type: vless
-  uuid: 05d8f66a-f739-4a4d-9ce3-d769b8f8ec93
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
-    short-id: d9706edfd06bbdd1
-  servername: www.google.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇨🇦 加拿大 (Canada) 08
-  server: 178.93.212.8
-  port: 1270
+  server: 79.141.167.137
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: f04d31ee-b6f8-41e3-9465-d91d5713f68d
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: IB0cimaWIrzQla0Lz2jPyQQkoSx7d99kU5TxMroOqVg
+    short-id: 52b943d92ae0740f
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 - name: 🇨🇦 加拿大 (Canada) 09
-  server: 178.93.212.152
-  port: 1270
+  server: 178.93.212.222
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -99,16 +108,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇨🇦 加拿大 (Canada) 10
-  server: 178.93.212.89
-  port: 1270
+  server: ca.vpn.guardxvpn.com
+  port: 22000
   udp: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: c1742547-b479-4af2-b037-af7756734ca3
   alterId: 0
   cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vynox-ca-vmess-86cc9aaf
 proxy-groups:
 - name: PROXIES
   type: select

@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇿🇦 南非 (South Africa) 01
-  server: 102.209.116.7
+- name: 🇹🇯 TJ 01
+  server: 186.241.190.16
   port: 52014
   udp: true
   type: vless
@@ -16,10 +16,10 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇿🇦 南非 (South Africa) 02
-  server: 217.217.207.17
-  port: 1270
+  client-fingerprint: chrome
+- name: 🇹🇯 TJ 02
+  server: 186.241.190.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -28,8 +28,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇿🇦 南非 (South Africa) 03
-  server: 217.217.207.6
+- name: 🇹🇯 TJ 03
+  server: 186.241.190.6
   port: 11371
   udp: true
   type: vmess
@@ -44,16 +44,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇿🇦 南非 (South Africa) 01
-  - 🇿🇦 南非 (South Africa) 02
-  - 🇿🇦 南非 (South Africa) 03
+  - 🇹🇯 TJ 01
+  - 🇹🇯 TJ 02
+  - 🇹🇯 TJ 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇿🇦 南非 (South Africa) 01
-  - 🇿🇦 南非 (South Africa) 02
-  - 🇿🇦 南非 (South Africa) 03
+  - 🇹🇯 TJ 01
+  - 🇹🇯 TJ 02
+  - 🇹🇯 TJ 03
 rules:
 - MATCH,PROXIES

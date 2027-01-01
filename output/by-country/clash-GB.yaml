@@ -5,59 +5,36 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01
-  server: 45.43.75.165
-  port: 443
+  server: 38.114.120.154
+  port: 19999
   udp: true
-  type: vless
-  uuid: cc86a20a-0eb2-433c-bb2c-a4bf0bf4b2d8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: H3p7T8-YsWTBLOHSgMEnvA9kJeJb4lPJA552ATNcuig
-    short-id: f5bb54654868998e
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 02
-  server: 38.114.120.78
-  port: 52014
+  server: 172.99.190.111
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 03
-  server: 87.82.61.7
-  port: 52014
+  server: 23.81.37.216
+  port: 2443
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  type: hysteria2
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: wa.freeguard.org
+  skip-cert-verify: false
 - name: 🇬🇧 英国 (United Kingdom) 04
-  server: 38.114.120.160
-  port: 52014
+  server: 149.7.16.30
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 05
-  server: 38.114.120.212
+  server: 38.114.120.5
   port: 52014
   udp: true
   type: vless
@@ -70,7 +47,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇬🇧 英国 (United Kingdom) 06
-  server: 172.99.190.137
+  server: 38.114.120.4
   port: 52014
   udp: true
   type: vless
@@ -81,9 +58,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇬🇧 英国 (United Kingdom) 07
-  server: 149.7.16.86
+  server: 149.7.16.52
   port: 52014
   udp: true
   type: vless
@@ -94,9 +71,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇬🇧 英国 (United Kingdom) 08
-  server: 87.83.1.7
+  server: 142.202.51.47
   port: 52014
   udp: true
   type: vless
@@ -109,7 +86,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇬🇧 英国 (United Kingdom) 09
-  server: 172.99.190.221
+  server: 38.114.120.242
   port: 52014
   udp: true
   type: vless
@@ -120,9 +97,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇬🇧 英国 (United Kingdom) 10
-  server: 142.202.51.73
+  server: 38.114.120.210
   port: 52014
   udp: true
   type: vless
@@ -148,7 +125,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇬🇧 英国 (United Kingdom) 12
-  server: 136.176.68.252
+  server: 87.83.1.34
   port: 52014
   udp: true
   type: vless
@@ -159,9 +136,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇬🇧 英国 (United Kingdom) 13
-  server: 142.202.51.27
+  server: 172.99.190.19
   port: 52014
   udp: true
   type: vless
@@ -174,7 +151,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇬🇧 英国 (United Kingdom) 14
-  server: 87.85.245.7
+  server: 38.114.120.130
   port: 52014
   udp: true
   type: vless
@@ -185,63 +162,34 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇬🇧 英国 (United Kingdom) 15
-  server: 172.99.190.148
-  port: 1270
+  server: 172.99.190.221
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇬🇧 英国 (United Kingdom) 16
-  server: 38.114.120.97
-  port: 1270
+  server: 38.114.120.8
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇬🇧 英国 (United Kingdom) 17
-  server: 94.72.103.74
-  port: 38766
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: wRJe7c11If9sLogomKgIRHDu+ekNwwUWJIfK1KigJlA=
-- name: 🇬🇧 英国 (United Kingdom) 18
-  server: 142.202.51.32
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 19
-  server: 142.202.51.47
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 20
   server: 83.245.45.7
   port: 52014
   udp: true
@@ -254,9 +202,9 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 21
-  server: 87.83.1.24
-  port: 11371
+- name: 🇬🇧 英国 (United Kingdom) 18
+  server: 38.114.120.242
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -265,8 +213,45 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 19
+  server: 38.114.120.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 20
+  server: 172.99.190.21
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇬🇧 英国 (United Kingdom) 21
+  server: 38.114.120.35
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇬🇧 英国 (United Kingdom) 22
-  server: 87.82.61.80
+  server: 38.114.120.100
   port: 1270
   udp: true
   type: vmess
@@ -277,20 +262,44 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇬🇧 英国 (United Kingdom) 23
-  server: 38.114.120.16
-  port: 52014
+  server: 38.114.120.97
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇬🇧 英国 (United Kingdom) 24
-  server: 142.202.51.42
+  server: 5da348t.fi21.h1clayd.shop
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YTIQithMLctGvyJ_jWKFwogPPLql_i0Sp9eD5-wlRnA
+    short-id: 25df9556b53873fd
+  servername: 5da348t.fi21.h1clayd.shop
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 25
+  server: 94.72.103.74
+  port: 443
+  udp: true
+  type: vless
+  uuid: a7802920-63a6-4831-a658-ba7195d9f740
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: WrBkBmfLYre9Rz7jo7ZsXm7TWKWa8kYC7V__ZbOd-gs
+    short-id: 08acdb68
+  servername: www.googletagmanager.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 26
+  server: leviko-gb5946.shopingggg.ir
   port: 52014
   udp: true
   type: vless
@@ -301,7 +310,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -331,6 +340,8 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 22
   - 🇬🇧 英国 (United Kingdom) 23
   - 🇬🇧 英国 (United Kingdom) 24
+  - 🇬🇧 英国 (United Kingdom) 25
+  - 🇬🇧 英国 (United Kingdom) 26
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -360,5 +371,7 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 22
   - 🇬🇧 英国 (United Kingdom) 23
   - 🇬🇧 英国 (United Kingdom) 24
+  - 🇬🇧 英国 (United Kingdom) 25
+  - 🇬🇧 英国 (United Kingdom) 26
 rules:
 - MATCH,PROXIES
