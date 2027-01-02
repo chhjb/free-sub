@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇳🇴 挪威 (Norway) 01",
-      "server": "84.75.165.7",
+      "tag": "🇮🇩 印尼 (Indonesia) 01",
+      "server": "87.229.48.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -26,9 +26,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇳🇴 挪威 (Norway) 02",
-      "server": "84.75.165.24",
-      "server_port": 11371,
+      "tag": "🇮🇩 印尼 (Indonesia) 02",
+      "server": "87.229.48.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -39,8 +39,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇳🇴 挪威 (Norway) 03",
-      "server": "82.40.51.17",
+      "tag": "🇮🇩 印尼 (Indonesia) 03",
+      "server": "87.229.48.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -55,18 +55,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 挪威 (Norway) 01",
-        "🇳🇴 挪威 (Norway) 02",
-        "🇳🇴 挪威 (Norway) 03"
+        "🇮🇩 印尼 (Indonesia) 01",
+        "🇮🇩 印尼 (Indonesia) 02",
+        "🇮🇩 印尼 (Indonesia) 03"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 挪威 (Norway) 01",
-        "🇳🇴 挪威 (Norway) 02",
-        "🇳🇴 挪威 (Norway) 03"
+        "🇮🇩 印尼 (Indonesia) 01",
+        "🇮🇩 印尼 (Indonesia) 02",
+        "🇮🇩 印尼 (Indonesia) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

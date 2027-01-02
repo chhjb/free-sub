@@ -4,34 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01
-  server: 35.213.73.162
-  port: 443
-  udp: true
-  type: vless
-  uuid: 42fef488-b331-4982-9ac3-5fd7c99488e4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY
-    short-id: a93c74ba2bd41e5f
-  servername: www.microsoft.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 02
-  server: 161.33.59.19
-  port: 443
-  udp: true
-  type: vless
-  uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
-    short-id: e295fe30ac8e9c41
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 03
-  server: 167.88.61.227
+- name: 🇺🇸 美国 (United States) 01
+  server: 172.111.38.94
   port: 52014
   udp: true
   type: vless
@@ -43,162 +17,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇺🇸 美国 (United States) 04
-  server: 166.88.33.87
-  port: 443
-  udp: true
-  type: vless
-  uuid: 67dbe120-bfd4-40bc-9504-0f5f5dd2cd81
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vya7OaWTyHkxehr3TRKEB7lmOLkd-c7ROrK1ZLXr4HE
-    short-id: eab10c60ac53977a
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 05
-  server: 195.123.240.202
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4bd9a50d-204f-4df6-a8a8-120f4c4d0e61
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: aHhylDmJKn--tWe46ToBKG37oQcAIkK1LEqMUv271ls
-    short-id: b62a206e928f79e5
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 06
-  server: 96.62.214.20
-  port: 443
-  udp: true
-  type: vless
-  uuid: de992a29-f171-457c-9ef3-ee6c74c55097
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
-    short-id: 4c9c63a5f4c30175
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 07
-  server: node1.565651.xyz
-  port: 2053
-  udp: true
-  type: vless
-  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
-    short-id: 4cec9735d61bb53e
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 08
-  server: 5.34.177.164
-  port: 443
-  udp: true
-  type: vless
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA
-    short-id: b2efed6d157e7bb0
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 09
-  server: 89.19.49.175
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
-    short-id: f0b83ca39040cf62
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 10
-  server: 2.27.197.1
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
-  tls: true
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-  servername: 1.1.1.1
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 11
-  server: vpn2.emmiolapi.site
-  port: 443
-  udp: true
-  type: vless
-  uuid: 96acd1f8-8225-4694-82ec-7018285c800d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: etu3nw9EUlN4zZNQUy_S6e6SWH0XboXoCPIq_XLnwn8
-    short-id: 4786fc78d7727096
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇲🇽 墨西哥 (Mexico) 12
-  server: 151.242.20.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇲🇽 墨西哥 (Mexico) 13
-  server: 151.242.20.34
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇨🇦 加拿大 (Canada) 14
-  server: 178.93.212.214
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇨🇦 加拿大 (Canada) 15
-  server: 178.93.212.106
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 16
+- name: 🇨🇦 加拿大 (Canada) 02
   server: 178.93.212.142
   port: 52014
   udp: true
@@ -211,7 +30,124 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 17
+- name: 🇨🇦 加拿大 (Canada) 03
+  server: 178.93.212.115
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 美国 (United States) 04
+  server: 162.251.61.109
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 美国 (United States) 05
+  server: 169.197.140.144
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 06
+  server: 38.64.138.142
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 美国 (United States) 07
+  server: 69.33.238.34
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 08
+  server: 178.93.212.151
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇦 加拿大 (Canada) 09
+  server: 178.93.212.160
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 10
+  server: 161.33.59.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: e295fe30ac8e9c41
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 11
+  server: 82.47.148.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 12
   server: 144.31.179.104
   port: 443
   udp: true
@@ -224,8 +160,21 @@ proxies:
     short-id: a010989006a71b7d
   servername: api.orechkin.store
   client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 18
-  server: 151.247.78.16
+- name: 🇯🇵 日本 (Japan) 13
+  server: 158.101.151.157
+  port: 443
+  udp: true
+  type: vless
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 14
+  server: 151.247.44.16
   port: 52014
   udp: true
   type: vless
@@ -237,8 +186,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇪🇸 西班牙 (Spain) 19
-  server: 151.247.78.79
+- name: 🇸🇬 新加坡 (Singapore) 15
+  server: 91.124.168.16
   port: 52014
   udp: true
   type: vless
@@ -250,8 +199,21 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇪🇸 西班牙 (Spain) 20
-  server: 93.177.115.70
+- name: 🇸🇬 新加坡 (Singapore) 16
+  server: 66.90.116.78
+  port: 443
+  udp: true
+  type: vless
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇧🇪 比利时 (Belgium) 17
+  server: 188.191.111.7
   port: 52014
   udp: true
   type: vless
@@ -263,37 +225,63 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 21
-  server: 8.216.9.190
-  port: 5555
+- name: 🇦🇹 奥地利 (Austria) 18
+  server: 82.110.60.61
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇨🇦 加拿大 (Canada) 22
-  server: 178.93.212.188
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 19
+  server: 38.114.120.130
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 20
+  server: leviko-gb5039.shopingggg.ir
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 21
+  server: 202.146.222.54
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇳🇬 尼日利亚 (Nigeria) 22
+  server: 103.97.91.17
+  port: 2443
+  udp: true
+  type: hysteria2
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: la.freeguard.org
   skip-cert-verify: false
 - name: 🇨🇦 加拿大 (Canada) 23
-  server: 178.93.212.51
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 24
-  server: 151.244.213.35
+  server: 178.93.212.197
   port: 1270
   udp: true
   type: vmess
@@ -303,8 +291,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇲🇩 摩尔多瓦 (Moldova) 25
-  server: 158.173.196.81
+- name: 🇭🇰 中国香港 (Hong Kong) 24
+  server: 87.83.171.8
   port: 1270
   udp: true
   type: vmess
@@ -314,8 +302,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 26
-  server: 82.110.60.33
+- name: 🇹🇼 中国台湾 (Taiwan) 25
+  server: 136.176.200.15
   port: 11371
   udp: true
   type: vmess
@@ -325,8 +313,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇸 西班牙 (Spain) 27
-  server: 93.177.115.42
+- name: 🇭🇰 中国香港 (Hong Kong) 26
+  server: 151.247.44.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 27
+  server: 151.247.44.6
   port: 11371
   udp: true
   type: vmess
@@ -336,8 +335,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇸 西班牙 (Spain) 28
-  server: 93.177.115.78
+- name: 🇸🇬 新加坡 (Singapore) 28
+  server: 178.83.114.105
   port: 11371
   udp: true
   type: vmess
@@ -347,8 +346,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇴 挪威 (Norway) 29
-  server: 84.75.165.24
+- name: 🇸🇬 新加坡 (Singapore) 29
+  server: 178.83.114.35
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 30
+  server: 178.83.114.78
   port: 11371
   udp: true
   type: vmess
@@ -358,55 +368,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 30
-  server: 87.83.171.18
-  port: 19999
+- name: 🇰🇷 韩国 (South Korea) 31
+  server: 158.247.239.153
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇴 哥伦比亚 (Colombia) 31
-  server: 78.105.114.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 32
-  server: 82.152.192.38
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 33
-  server: 151.245.115.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇿 新西兰 (New Zealand) 34
-  server: 62.93.164.113
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 35
-  server: 82.153.62.69
+  server: 188.191.111.36
   port: 11371
   udp: true
   type: vmess
@@ -416,30 +390,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 36
-  server: 151.242.31.150
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 37
-  server: 158.173.197.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 38
-  server: 82.152.192.45
+- name: 🇸🇪 瑞典 (Sweden) 33
+  server: 151.247.88.53
   port: 1270
   udp: true
   type: vmess
@@ -449,8 +401,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇸 冰岛 (Iceland) 39
-  server: 158.173.199.6
+- name: 🇸🇪 瑞典 (Sweden) 34
+  server: 151.247.88.24
   port: 11371
   udp: true
   type: vmess
@@ -460,29 +412,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 40
-  server: 82.152.192.209
-  port: 1270
+- name: 🇦🇲 亚美尼亚 (Armenia) 35
+  server: 13.143.171.36
+  port: 8443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
+  type: trojan
+  password: hgjkkjk66-vpnjantit.com
+  sni: be1.vpnjantit.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 41
-  server: 82.152.192.249
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 42
+- name: 🇧🇪 比利时 (Belgium) 36
   server: 188.191.111.58
   port: 1270
   udp: true
@@ -493,8 +431,37 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 43
-  server: 155.117.141.8
+- name: 🇩🇪 德国 (Germany) 37
+  server: 82.153.62.151
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇴 哥伦比亚 (Colombia) 38
+  server: 78.105.114.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 39
+  server: 151.247.88.60
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 40
+  server: 87.229.48.8
   port: 1270
   udp: true
   type: vmess
@@ -504,85 +471,143 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 44
-  server: 87.82.61.18
+- name: 🇬🇧 英国 (United Kingdom) 41
+  server: 142.202.51.94
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 45
-  server: 95.155.131.18
+- name: 🇮🇩 印尼 (Indonesia) 42
+  server: 87.229.48.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇭 菲律宾 (Philippines) 43
+  server: 217.119.143.8
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 44
+  server: 79.127.169.139
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 45
+  server: 52.18.192.112
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: lNIprZ7dw/sFCyr5bKcYqpx8x3R7UiuNaL3gcWSdvFk=
 - name: 🇫🇷 法国 (France) 46
-  server: 172.99.189.226
+  server: 172.99.189.21
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 47
-  server: 47.245.177.97
-  port: 443
+- name: 🇫🇷 法国 (France) 47
+  server: 167.17.64.253
+  port: 19999
   udp: true
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 48
-  server: 47.87.184.147
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-- name: 🇳🇱 荷兰 (Netherlands) 49
-  server: 217.217.212.27
+  server: 151.242.31.63
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 50
-  server: 91.134.54.237
+- name: 🇯🇵 日本 (Japan) 49
+  server: 47.91.15.111
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇰🇷 韩国 (South Korea) 50
+  server: 141.164.37.134
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 51
-  server: 46.105.222.157
+- name: 🇰🇷 韩国 (South Korea) 51
+  server: 49.254.204.133
+  port: 1774
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 1234!@#$
+- name: 🇸🇪 瑞典 (Sweden) 52
+  server: 151.247.88.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 52
-  server: 87.83.1.18
+- name: 🇵🇱 波兰 (Poland) 53
+  server: 84.20.4.84
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 53
-  server: 141.94.154.95
+- name: 🇳🇱 荷兰 (Netherlands) 54
+  server: 217.217.212.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 54
-  server: 202.50.253.72
-  port: 2999
+- name: 🇱🇰 斯里兰卡 (Sri Lanka) 55
+  server: 95.134.118.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 56
+  server: 188.191.111.38
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 57
+  server: 82.38.31.220
+  port: 8080
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 55
-  server: 45.159.13.18
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇩🇪 德国 (Germany) 58
+  server: 82.153.62.63
   port: 19999
   udp: true
   type: ss
@@ -593,120 +618,126 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01
-  - 🇯🇵 日本 (Japan) 02
-  - 🇺🇸 美国 (United States) 03
+  - 🇺🇸 美国 (United States) 01
+  - 🇨🇦 加拿大 (Canada) 02
+  - 🇨🇦 加拿大 (Canada) 03
   - 🇺🇸 美国 (United States) 04
   - 🇺🇸 美国 (United States) 05
-  - 🇯🇵 日本 (Japan) 06
-  - 🇯🇵 日本 (Japan) 07
-  - 🇸🇬 新加坡 (Singapore) 08
-  - 🇰🇷 韩国 (South Korea) 09
-  - 🇺🇸 美国 (United States) 10
-  - 🇺🇸 美国 (United States) 11
-  - 🇲🇽 墨西哥 (Mexico) 12
-  - 🇲🇽 墨西哥 (Mexico) 13
-  - 🇨🇦 加拿大 (Canada) 14
-  - 🇨🇦 加拿大 (Canada) 15
-  - 🇨🇦 加拿大 (Canada) 16
-  - 🇸🇪 瑞典 (Sweden) 17
-  - 🇪🇸 西班牙 (Spain) 18
-  - 🇪🇸 西班牙 (Spain) 19
-  - 🇪🇸 西班牙 (Spain) 20
-  - 🇯🇵 日本 (Japan) 21
-  - 🇨🇦 加拿大 (Canada) 22
+  - 🇺🇸 美国 (United States) 06
+  - 🇺🇸 美国 (United States) 07
+  - 🇨🇦 加拿大 (Canada) 08
+  - 🇨🇦 加拿大 (Canada) 09
+  - 🇯🇵 日本 (Japan) 10
+  - 🇯🇵 日本 (Japan) 11
+  - 🇸🇪 瑞典 (Sweden) 12
+  - 🇯🇵 日本 (Japan) 13
+  - 🇭🇰 中国香港 (Hong Kong) 14
+  - 🇸🇬 新加坡 (Singapore) 15
+  - 🇸🇬 新加坡 (Singapore) 16
+  - 🇧🇪 比利时 (Belgium) 17
+  - 🇦🇹 奥地利 (Austria) 18
+  - 🇬🇧 英国 (United Kingdom) 19
+  - 🇬🇧 英国 (United Kingdom) 20
+  - 🇭🇰 中国香港 (Hong Kong) 21
+  - 🇳🇬 尼日利亚 (Nigeria) 22
   - 🇨🇦 加拿大 (Canada) 23
-  - 🇧🇷 巴西 (Brazil) 24
-  - 🇲🇩 摩尔多瓦 (Moldova) 25
-  - 🇦🇹 奥地利 (Austria) 26
-  - 🇪🇸 西班牙 (Spain) 27
-  - 🇪🇸 西班牙 (Spain) 28
-  - 🇳🇴 挪威 (Norway) 29
-  - 🇭🇰 中国香港 (Hong Kong) 30
-  - 🇨🇴 哥伦比亚 (Colombia) 31
+  - 🇭🇰 中国香港 (Hong Kong) 24
+  - 🇹🇼 中国台湾 (Taiwan) 25
+  - 🇭🇰 中国香港 (Hong Kong) 26
+  - 🇭🇰 中国香港 (Hong Kong) 27
+  - 🇸🇬 新加坡 (Singapore) 28
+  - 🇸🇬 新加坡 (Singapore) 29
+  - 🇸🇬 新加坡 (Singapore) 30
+  - 🇰🇷 韩国 (South Korea) 31
   - 🇧🇪 比利时 (Belgium) 32
-  - 🇧🇷 巴西 (Brazil) 33
-  - 🇳🇿 新西兰 (New Zealand) 34
-  - 🇩🇪 德国 (Germany) 35
-  - 🇩🇪 德国 (Germany) 36
-  - 🇪🇪 爱沙尼亚 (Estonia) 37
-  - 🇧🇪 比利时 (Belgium) 38
-  - 🇮🇸 冰岛 (Iceland) 39
-  - 🇧🇪 比利时 (Belgium) 40
-  - 🇧🇪 比利时 (Belgium) 41
-  - 🇧🇪 比利时 (Belgium) 42
-  - 🇮🇳 印度 (India) 43
-  - 🇬🇧 英国 (United Kingdom) 44
-  - 🇳🇱 荷兰 (Netherlands) 45
+  - 🇸🇪 瑞典 (Sweden) 33
+  - 🇸🇪 瑞典 (Sweden) 34
+  - 🇦🇲 亚美尼亚 (Armenia) 35
+  - 🇧🇪 比利时 (Belgium) 36
+  - 🇩🇪 德国 (Germany) 37
+  - 🇨🇴 哥伦比亚 (Colombia) 38
+  - 🇸🇪 瑞典 (Sweden) 39
+  - 🇮🇩 印尼 (Indonesia) 40
+  - 🇬🇧 英国 (United Kingdom) 41
+  - 🇮🇩 印尼 (Indonesia) 42
+  - 🇵🇭 菲律宾 (Philippines) 43
+  - 🇫🇷 法国 (France) 44
+  - 🇩🇪 德国 (Germany) 45
   - 🇫🇷 法国 (France) 46
-  - 🇩🇪 德国 (Germany) 47
+  - 🇫🇷 法国 (France) 47
   - 🇩🇪 德国 (Germany) 48
-  - 🇳🇱 荷兰 (Netherlands) 49
-  - 🇫🇷 法国 (France) 50
-  - 🇫🇷 法国 (France) 51
-  - 🇬🇧 英国 (United Kingdom) 52
-  - 🇫🇷 法国 (France) 53
-  - 🇮🇹 意大利 (Italy) 54
-  - 🇸🇪 瑞典 (Sweden) 55
+  - 🇯🇵 日本 (Japan) 49
+  - 🇰🇷 韩国 (South Korea) 50
+  - 🇰🇷 韩国 (South Korea) 51
+  - 🇸🇪 瑞典 (Sweden) 52
+  - 🇵🇱 波兰 (Poland) 53
+  - 🇳🇱 荷兰 (Netherlands) 54
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 55
+  - 🇧🇪 比利时 (Belgium) 56
+  - 🇳🇱 荷兰 (Netherlands) 57
+  - 🇩🇪 德国 (Germany) 58
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01
-  - 🇯🇵 日本 (Japan) 02
-  - 🇺🇸 美国 (United States) 03
+  - 🇺🇸 美国 (United States) 01
+  - 🇨🇦 加拿大 (Canada) 02
+  - 🇨🇦 加拿大 (Canada) 03
   - 🇺🇸 美国 (United States) 04
   - 🇺🇸 美国 (United States) 05
-  - 🇯🇵 日本 (Japan) 06
-  - 🇯🇵 日本 (Japan) 07
-  - 🇸🇬 新加坡 (Singapore) 08
-  - 🇰🇷 韩国 (South Korea) 09
-  - 🇺🇸 美国 (United States) 10
-  - 🇺🇸 美国 (United States) 11
-  - 🇲🇽 墨西哥 (Mexico) 12
-  - 🇲🇽 墨西哥 (Mexico) 13
-  - 🇨🇦 加拿大 (Canada) 14
-  - 🇨🇦 加拿大 (Canada) 15
-  - 🇨🇦 加拿大 (Canada) 16
-  - 🇸🇪 瑞典 (Sweden) 17
-  - 🇪🇸 西班牙 (Spain) 18
-  - 🇪🇸 西班牙 (Spain) 19
-  - 🇪🇸 西班牙 (Spain) 20
-  - 🇯🇵 日本 (Japan) 21
-  - 🇨🇦 加拿大 (Canada) 22
+  - 🇺🇸 美国 (United States) 06
+  - 🇺🇸 美国 (United States) 07
+  - 🇨🇦 加拿大 (Canada) 08
+  - 🇨🇦 加拿大 (Canada) 09
+  - 🇯🇵 日本 (Japan) 10
+  - 🇯🇵 日本 (Japan) 11
+  - 🇸🇪 瑞典 (Sweden) 12
+  - 🇯🇵 日本 (Japan) 13
+  - 🇭🇰 中国香港 (Hong Kong) 14
+  - 🇸🇬 新加坡 (Singapore) 15
+  - 🇸🇬 新加坡 (Singapore) 16
+  - 🇧🇪 比利时 (Belgium) 17
+  - 🇦🇹 奥地利 (Austria) 18
+  - 🇬🇧 英国 (United Kingdom) 19
+  - 🇬🇧 英国 (United Kingdom) 20
+  - 🇭🇰 中国香港 (Hong Kong) 21
+  - 🇳🇬 尼日利亚 (Nigeria) 22
   - 🇨🇦 加拿大 (Canada) 23
-  - 🇧🇷 巴西 (Brazil) 24
-  - 🇲🇩 摩尔多瓦 (Moldova) 25
-  - 🇦🇹 奥地利 (Austria) 26
-  - 🇪🇸 西班牙 (Spain) 27
-  - 🇪🇸 西班牙 (Spain) 28
-  - 🇳🇴 挪威 (Norway) 29
-  - 🇭🇰 中国香港 (Hong Kong) 30
-  - 🇨🇴 哥伦比亚 (Colombia) 31
+  - 🇭🇰 中国香港 (Hong Kong) 24
+  - 🇹🇼 中国台湾 (Taiwan) 25
+  - 🇭🇰 中国香港 (Hong Kong) 26
+  - 🇭🇰 中国香港 (Hong Kong) 27
+  - 🇸🇬 新加坡 (Singapore) 28
+  - 🇸🇬 新加坡 (Singapore) 29
+  - 🇸🇬 新加坡 (Singapore) 30
+  - 🇰🇷 韩国 (South Korea) 31
   - 🇧🇪 比利时 (Belgium) 32
-  - 🇧🇷 巴西 (Brazil) 33
-  - 🇳🇿 新西兰 (New Zealand) 34
-  - 🇩🇪 德国 (Germany) 35
-  - 🇩🇪 德国 (Germany) 36
-  - 🇪🇪 爱沙尼亚 (Estonia) 37
-  - 🇧🇪 比利时 (Belgium) 38
-  - 🇮🇸 冰岛 (Iceland) 39
-  - 🇧🇪 比利时 (Belgium) 40
-  - 🇧🇪 比利时 (Belgium) 41
-  - 🇧🇪 比利时 (Belgium) 42
-  - 🇮🇳 印度 (India) 43
-  - 🇬🇧 英国 (United Kingdom) 44
-  - 🇳🇱 荷兰 (Netherlands) 45
+  - 🇸🇪 瑞典 (Sweden) 33
+  - 🇸🇪 瑞典 (Sweden) 34
+  - 🇦🇲 亚美尼亚 (Armenia) 35
+  - 🇧🇪 比利时 (Belgium) 36
+  - 🇩🇪 德国 (Germany) 37
+  - 🇨🇴 哥伦比亚 (Colombia) 38
+  - 🇸🇪 瑞典 (Sweden) 39
+  - 🇮🇩 印尼 (Indonesia) 40
+  - 🇬🇧 英国 (United Kingdom) 41
+  - 🇮🇩 印尼 (Indonesia) 42
+  - 🇵🇭 菲律宾 (Philippines) 43
+  - 🇫🇷 法国 (France) 44
+  - 🇩🇪 德国 (Germany) 45
   - 🇫🇷 法国 (France) 46
-  - 🇩🇪 德国 (Germany) 47
+  - 🇫🇷 法国 (France) 47
   - 🇩🇪 德国 (Germany) 48
-  - 🇳🇱 荷兰 (Netherlands) 49
-  - 🇫🇷 法国 (France) 50
-  - 🇫🇷 法国 (France) 51
-  - 🇬🇧 英国 (United Kingdom) 52
-  - 🇫🇷 法国 (France) 53
-  - 🇮🇹 意大利 (Italy) 54
-  - 🇸🇪 瑞典 (Sweden) 55
+  - 🇯🇵 日本 (Japan) 49
+  - 🇰🇷 韩国 (South Korea) 50
+  - 🇰🇷 韩国 (South Korea) 51
+  - 🇸🇪 瑞典 (Sweden) 52
+  - 🇵🇱 波兰 (Poland) 53
+  - 🇳🇱 荷兰 (Netherlands) 54
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 55
+  - 🇧🇪 比利时 (Belgium) 56
+  - 🇳🇱 荷兰 (Netherlands) 57
+  - 🇩🇪 德国 (Germany) 58
 rules:
 - MATCH,PROXIES

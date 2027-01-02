@@ -6,33 +6,17 @@
     {
       "type": "shadowsocks",
       "tag": "🇳🇱 荷兰 (Netherlands) 01",
-      "server": "95.155.131.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇳🇱 荷兰 (Netherlands) 02",
-      "server": "217.217.212.27",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇳🇱 荷兰 (Netherlands) 03",
-      "server": "217.217.212.18",
+      "server": "217.217.212.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🇳🇱 荷兰 (Netherlands) 04",
-      "server": "144.31.173.194",
+      "tag": "🇳🇱 荷兰 (Netherlands) 02",
+      "server": "150.251.142.38",
       "server_port": 8443,
-      "uuid": "f05abbe5-07a0-423b-b80f-a68bafda56e0",
+      "uuid": "ca4edf7b-ae98-46c3-8e80-43aa87e10481",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -49,59 +33,36 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇳🇱 荷兰 (Netherlands) 05",
-      "server": "82.23.165.79",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇳🇱 荷兰 (Netherlands) 06",
-      "server": "95.155.131.159",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇳🇱 荷兰 (Netherlands) 07",
-      "server": "82.38.31.193",
+      "tag": "🇳🇱 荷兰 (Netherlands) 03",
+      "server": "82.38.31.220",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "type": "vmess",
-      "tag": "🇳🇱 荷兰 (Netherlands) 08",
-      "server": "188.221.171.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇳🇱 荷兰 (Netherlands) 04",
+      "server": "153.70.230.18",
+      "server_port": 443,
+      "uuid": "ad2a3c5f-689a-437a-beae-768e96757c3f",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "media11139cff.juivert.ir",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇳🇱 荷兰 (Netherlands) 05",
+      "server": "213.109.147.121",
+      "server_port": 21853,
+      "method": "chacha20-ietf-poly1305",
+      "password": "bAXUAxdMDugtgSGpm2JAzD"
     },
     {
       "type": "selector",
@@ -112,10 +73,7 @@
         "🇳🇱 荷兰 (Netherlands) 02",
         "🇳🇱 荷兰 (Netherlands) 03",
         "🇳🇱 荷兰 (Netherlands) 04",
-        "🇳🇱 荷兰 (Netherlands) 05",
-        "🇳🇱 荷兰 (Netherlands) 06",
-        "🇳🇱 荷兰 (Netherlands) 07",
-        "🇳🇱 荷兰 (Netherlands) 08"
+        "🇳🇱 荷兰 (Netherlands) 05"
       ]
     },
     {
@@ -126,10 +84,7 @@
         "🇳🇱 荷兰 (Netherlands) 02",
         "🇳🇱 荷兰 (Netherlands) 03",
         "🇳🇱 荷兰 (Netherlands) 04",
-        "🇳🇱 荷兰 (Netherlands) 05",
-        "🇳🇱 荷兰 (Netherlands) 06",
-        "🇳🇱 荷兰 (Netherlands) 07",
-        "🇳🇱 荷兰 (Netherlands) 08"
+        "🇳🇱 荷兰 (Netherlands) 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
