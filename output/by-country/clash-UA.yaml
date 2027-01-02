@@ -4,15 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇭 菲律宾 (Philippines) 01
-  server: 217.119.143.20
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇭 菲律宾 (Philippines) 02
-  server: 217.119.143.8
+- name: 🇺🇦 乌克兰 (Ukraine) 01
+  server: 178.93.231.6
   port: 11371
   udp: true
   type: vmess
@@ -27,14 +20,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇵🇭 菲律宾 (Philippines) 01
-  - 🇵🇭 菲律宾 (Philippines) 02
+  - 🇺🇦 乌克兰 (Ukraine) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇭 菲律宾 (Philippines) 01
-  - 🇵🇭 菲律宾 (Philippines) 02
+  - 🇺🇦 乌克兰 (Ukraine) 01
 rules:
 - MATCH,PROXIES

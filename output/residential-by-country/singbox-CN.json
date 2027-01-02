@@ -5,22 +5,27 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 01",
-      "server": "144.31.150.13",
+      "tag": "🇨🇳 CN 01 (移动家宽)",
+      "server": "188.114.99.0",
       "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "flow": "xtls-rprx-vision",
+      "uuid": "9983627b-bb13-483d-b789-05024496a239",
       "tls": {
         "enabled": true,
-        "server_name": "fi-outgress.cdn.msemse.ru",
+        "server_name": "tjc.ensf.top",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww",
-          "short_id": "56cf3d9448b626bf"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v1/tjc_payment_intent",
+        "headers": {
+          "Host": "tjc.ensf.top"
         }
       }
     },
@@ -29,14 +34,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 芬兰 (Finland) 01"
+        "🇨🇳 CN 01 (移动家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 芬兰 (Finland) 01"
+        "🇨🇳 CN 01 (移动家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
